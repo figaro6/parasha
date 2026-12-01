@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "series": 9,
+   "slug": "vayeshev",
+   "date": "2026-12-05",
+   "he": "וישב",
+   "fr": "Vayéchev",
+   "file": "data/09-vayeshev.json",
+   "pdf": {
+    "he": "pdf/quiz-09-vayeshev-he.pdf?v=202612011300",
+    "fr": "pdf/quiz-09-vayeshev-fr.pdf?v=202612011300"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-09-vayeshev-he-qcm.pdf?v=202612011300",
+    "fr": "pdf/quiz-09-vayeshev-fr-qcm.pdf?v=202612011300"
+   }
+  },
+  {
    "series": 8,
    "slug": "vayishlach",
    "date": "2026-11-28",

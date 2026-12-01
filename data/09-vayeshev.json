@@ -1,0 +1,1198 @@
+{
+ "series": 9,
+ "slug": "vayeshev",
+ "date": "2026-12-05",
+ "print_mc": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  8,
+  10,
+  13,
+  15,
+  17,
+  26,
+  35,
+  46
+ ],
+ "year_he": "ה'תשפ\"ז",
+ "year": "5787",
+ "he": {
+  "parasha": "וישב",
+  "kicker": "חידון לשולחן השבת",
+  "title": "יוסף <em>והחלומות</em>!",
+  "emoji": "🌾 ☀️ 🌙 ⭐ 🧥 🕳️ 🌿 🍇 🍞 ⛓️",
+  "sub": "50 שאלות · 5 שלבים · לגילאי 5 עד 10 – וכל המשפחה",
+  "how": [
+   "אבא או אמא מקריאים את השאלה, והילדים עונים לפי התור – מהקטן לגדול.",
+   "בכל שלב השאלות קצת יותר קשות. כל שלב שווה יותר נקודות!",
+   "הקטנים יכולים לנסות גם שאלות של הגדולים – ואפשר לתת להם רמז 😉",
+   "בסוף סופרים נקודות – והאלוף בוחר מי מקבל את הקינוח ראשון! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "ניצנים",
+    "age": "לקטנטנים (גילאי 5–6) · נקודה אחת לכל תשובה"
+   },
+   {
+    "name": "חוקרים צעירים",
+    "age": "גילאי 6–7 · 2 נקודות לכל תשובה"
+   },
+   {
+    "name": "בלשי הפרשה",
+    "age": "גילאי 7–8 · 3 נקודות לכל תשובה"
+   },
+   {
+    "name": "חכמי השולחן",
+    "age": "גילאי 8–9 · 4 נקודות לכל תשובה"
+   },
+   {
+    "name": "אלופי הפרשה",
+    "age": "גילאי 9–10 · 5 נקודות לכל תשובה"
+   }
+  ],
+  "bye": "שבת שלום ומבורך! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "בן כמה היה יוסף כשהפרשה מתחילה?",
+    "opts": [
+     "13",
+     "17",
+     "20"
+    ],
+    "a": "בן 17",
+    "x": "\"<he>יוֹסֵף בֶּן שְׁבַע עֶשְׂרֵה שָׁנָה הָיָה רֹעֶה אֶת אֶחָיו בַּצֹּאן</he>\" – נער צעיר, ובכל זאת כבר אחראי על הצאן יחד עם אחיו הגדולים.",
+    "c": 1
+   },
+   {
+    "q": "עם אילו אחים רעה יוסף את הצאן?",
+    "opts": [
+     "עם בני לאה",
+     "עם בני בלהה וזלפה",
+     "לבד, בלי אחיו"
+    ],
+    "a": "עם בני בלהה וזלפה",
+    "x": "בני לאה זלזלו בבני השפחות – ויוסף בחר דווקא להתחבר אליהם ולקרב אותם. 💙 מי שמרגיש קצת \"בצד\" – כדאי שיהיה לו חבר כמו יוסף.",
+    "c": 1
+   },
+   {
+    "q": "בחלום הראשון יוסף ראה אלומות בשדה. מה עשו האלומות של האחים?",
+    "opts": [
+     "הסתובבו סביב האלומה שלו והשתחוו לה",
+     "נפלו ונרמסו ברוח",
+     "נשרפו בשמש החמה"
+    ],
+    "a": "הסתובבו סביב האלומה שלו והשתחוו לה 🌾",
+    "x": "\"<he>וְהִנֵּה תְסֻבֶּינָה אֲלֻמֹּתֵיכֶם וַתִּשְׁתַּחֲוֶיןָ לַאֲלֻמָּתִי</he>\". האחים הבינו מיד את הרמז: אתה רוצה למלוך עלינו?!",
+    "c": 0
+   },
+   {
+    "q": "בחלום השני – כמה כוכבים השתחוו ליוסף?",
+    "opts": [
+     "12",
+     "11",
+     "7"
+    ],
+    "a": "11 כוכבים ⭐",
+    "x": "\"<he>וְהִנֵּה הַשֶּׁמֶשׁ וְהַיָּרֵחַ וְאַחַד עָשָׂר כּוֹכָבִים מִשְׁתַּחֲוִים לִי</he>\" – כוכב לכל אחד מאחיו. הפעם החלום כבר לא בשדה – אלא בשמים!",
+    "c": 1
+   },
+   {
+    "q": "למי מכרו האחים את יוסף?",
+    "opts": [
+     "לשיירת ישמעאלים",
+     "לרועים פלשתים",
+     "לסוחרים מאדום"
+    ],
+    "a": "לשיירת ישמעאלים",
+    "x": "האחים ראו שיירה של ישמעאלים שבאה מגלעד בדרך למצרים – ומכרו להם את יוסף. משם הוא עבר מיד ליד, עד שהגיע למצרים.",
+    "c": 0
+   },
+   {
+    "q": "מה עשו האחים מיד אחרי שהשליכו את יוסף לבור?",
+    "opts": [
+     "הלכו לישון בצל",
+     "ישבו לאכול לחם",
+     "חזרו מיד לאביהם"
+    ],
+    "a": "ישבו לאכול לחם",
+    "x": "\"<he>וַיֵּשְׁבוּ לֶאֱכָל לֶחֶם</he>\" – רחוק מהבור, כדי לא לשמוע את צעקותיו. אחיהם בבור, והם יושבים לאכול כאילו כלום לא קרה. 😔 התורה מספרת את זה כדי שנלמד: אסור להישאר אדישים לצער של אחר.",
+    "c": 1
+   },
+   {
+    "q": "בכמה כסף נמכר יוסף?",
+    "opts": [
+     "30 כסף",
+     "20 כסף",
+     "50 כסף"
+    ],
+    "a": "בעשרים כסף",
+    "x": "\"<he>וַיִּמְכְּרוּ אֶת יוֹסֵף לַיִּשְׁמְעֵאלִים בְּעֶשְׂרִים כָּסֶף</he>\" – מחיר נמוך מאוד בשביל נער כמו יוסף.",
+    "c": 1
+   },
+   {
+    "q": "יוסף נמכר במצרים לפוטיפר. מה היה התפקיד של פוטיפר?",
+    "opts": [
+     "שר האוצר",
+     "שר הצבא",
+     "שר הטבחים"
+    ],
+    "a": "שר הטבחים",
+    "x": "פוטיפר היה \"<he>שַׂר הַטַּבָּחִים</he>\". יש מפרשים שהיה ממונה על מי שמוציאים להורג, ורש\"י מסביר שהיה ממונה על שוחטי הבהמות של המלך.",
+    "c": 2
+   },
+   {
+    "q": "בבוקר יוסף ראה ששני השרים בבית הסוהר עצובים. מה שאל אותם?",
+    "opts": [
+     "\"מדוע פניכם רעים היום?\"",
+     "\"מה חטאתם לפרעה?\"",
+     "\"מתי תצאו מכאן?\""
+    ],
+    "a": "\"מדוע פניכם רעים היום?\"",
+    "x": "יוסף עצמו היה אסיר, בצרות גדולות – ובכל זאת שם לב שלשניים אחרים עצוב, ושאל אותם מה קרה. 💙 מי ששם לב לאחרים, גם כשקשה לו – הוא צדיק אמיתי.",
+    "c": 0
+   },
+   {
+    "q": "למה כעס פרעה על שר המשקים ועל שר האופים?",
+    "opts": [
+     "הם גנבו מאוצר המלך",
+     "בכוס נמצא זבוב ובלחם נמצא צרור",
+     "הם איחרו למשתה של פרעה"
+    ],
+    "a": "בכוס של פרעה נמצא זבוב, ובלחם שלו נמצא צרור (אבן קטנה)",
+    "x": "פרעה הגיש כוס יין – והנה זבוב בתוכה! ופרעה נגס בלחם – ומצא בתוכו אבן קטנה. שני השרים נזרקו מיד לבית הסוהר.",
+    "c": 1
+   },
+   {
+    "q": "יוסף ידע שאחיו שונאים אותו. כשיעקב קרא לו לצאת אליהם – מה הוא ענה?",
+    "opts": [
+     "\"הנני\"",
+     "\"אני מפחד ללכת לבד\"",
+     "\"שלח איתי את אחד העבדים\""
+    ],
+    "a": "\"הנני\"",
+    "x": "מילה אחת קטנה – ומלאה גבורה: \"<he>הִנֵּנִי</he>\", אני מוכן. יוסף לא התווכח ולא חיפש תירוצים, כדי לקיים את מצוות כיבוד אב. 💙 וחשב: מיראת אבא – האחים לא יפגעו בי.",
+    "c": 0
+   },
+   {
+    "q": "בן כמה היה יעקב כשנולד לו יוסף?",
+    "opts": [
+     "91",
+     "84",
+     "100"
+    ],
+    "a": "בן 91",
+    "x": "יוסף נולד ליעקב בזקנותו, כשהיה בן 91 – ולכן נקרא \"<he>בֶּן זְקֻנִים</he>\". הוא היה הבן הראשון של רחל, האשה האהובה, אחרי שנים רבות של תפילות.",
+    "c": 0
+   },
+   {
+    "q": "לרחל היה בן נוסף, צעיר מיוסף. מי הוא?",
+    "opts": [
+     "זבולון",
+     "נפתלי",
+     "בנימין"
+    ],
+    "a": "בנימין",
+    "x": "בנימין היה הקטן מכל השבטים – והאח היחיד של יוסף מאותה אמא, רחל. ובכל זאת, דווקא יוסף נקרא \"בן זקונים\" – ובהמשך נגלה למה.",
+    "c": 2
+   },
+   {
+    "q": "לאיזו עיר שלח יעקב את יוסף לחפש את אחיו?",
+    "opts": [
+     "לשכם",
+     "לבאר שבע",
+     "לבית אל"
+    ],
+    "a": "לשכם",
+    "x": "יעקב דאג: באזור שכם אנשי המקום יכלו לנקום על מה שקרה שם קודם. לכן שלח את יוסף לבדוק שהכול בשלום.",
+    "c": 0
+   },
+   {
+    "q": "יוסף תעה בשדה, ו\"איש\" מצא אותו והראה לו את הדרך. מי היה האיש לפי רש\"י?",
+    "opts": [
+     "המלאך גבריאל",
+     "רועה מאנשי המקום",
+     "אחד מעבדי יעקב"
+    ],
+    "a": "המלאך גבריאל",
+    "x": "רש\"י: \"<he>זֶה גַּבְרִיאֵל</he>\" – מלאך שנשלח במיוחד כדי להביא את יוסף אל אחיו. כל מה שקרה היה חלק מהתוכנית של ה'.",
+    "c": 0
+   },
+   {
+    "q": "\"והבור ריק אין בו מים\" – מה כן היה בבור, לפי חז\"ל?",
+    "opts": [
+     "בוץ ואבנים חדות",
+     "נחשים ועקרבים",
+     "עצמות של בהמות"
+    ],
+    "a": "נחשים ועקרבים 🐍",
+    "x": "אין בו מים – אבל היה מלא נחשים ועקרבים! ובכל זאת, הקב\"ה עשה נס והם לא נגעו ביוסף לרעה. מי ששומר עליו ה' – שום דבר לא יכול לו.",
+    "c": 1
+   },
+   {
+    "q": "השיירה שהורידה את יוסף למצרים נשאה סחורה מיוחדת. מה היא נשאה?",
+    "opts": [
+     "נפט וזפת",
+     "חיטה ושעורה",
+     "בשמים בעלי ריח טוב"
+    ],
+    "a": "בשמים בעלי ריח טוב",
+    "x": "\"<he>נְכֹאת וּצְרִי וָלֹט</he>\" – בשמים. בדרך כלל שיירות כאלה נשאו נפט וזפת עם ריח רע – אבל הקב\"ה ריחם על יוסף, שלא יסבול בדרך. גם ברגע הכי קשה, ה' שולח \"ריח טוב\" קטן של חסד. 🌿",
+    "c": 2
+   },
+   {
+    "q": "כשיעקב ראה את הכתונת המגואלת בדם – מה הוא אמר?",
+    "opts": [
+     "\"יוסף נפל לבור עמוק!\"",
+     "\"חיה רעה אכלתהו, טרף טרף יוסף!\"",
+     "\"שודדים לקחו את בני!\""
+    ],
+    "a": "\"חיה רעה אכלתהו, טרף טרף יוסף!\"",
+    "x": "יעקב היה בטוח שחיה טורפת אכלה את בנו האהוב. רש\"י מוסיף: ברוח הקודש נצנץ בו רמז נסתר – \"חיה רעה\" היא אשת פוטיפר, שעוד תתנכל ליוסף.",
+    "c": 1
+   },
+   {
+    "q": "יהודה ירד מאת אחיו והלך לגור ליד אדם בשם חירה. באיזה מקום?",
+    "opts": [
+     "צוער",
+     "עדולם",
+     "גרר"
+    ],
+    "a": "בעדולם",
+    "x": "יהודה עזב את אחיו והתיישב ליד \"<he>אִישׁ עֲדֻלָּמִי וּשְׁמוֹ חִירָה</he>\", ושם גידל צאן בשותפות איתו.",
+    "c": 1
+   },
+   {
+    "q": "יוסף ברח מאשת פוטיפר ולא הסכים לעשות מה שאסור. מה נשאר בידה?",
+    "opts": [
+     "מקל הרועים שלו",
+     "הטבעת שלו",
+     "הבגד שלו"
+    ],
+    "a": "הבגד שלו",
+    "x": "\"<he>וַיַּעֲזֹב בִּגְדוֹ בְּיָדָהּ וַיָּנָס וַיֵּצֵא הַחוּצָה</he>\" – יוסף העדיף לאבד את הבגד, ואפילו להיכנס לכלא – ובלבד שלא לחטוא. 💪",
+    "c": 2
+   },
+   {
+    "q": "\"אלה תולדות יעקב\" – ומיד התורה מזכירה רק את יוסף. מה אחת הסיבות לכך לפי חז\"ל?",
+    "opts": [
+     "כי יוסף היה הבכור של יעקב",
+     "כל מה שקרה ליעקב – קרה גם ליוסף",
+     "כי יוסף היה הגבוה מכל אחיו"
+    ],
+    "a": "כל מה שקרה ליעקב – קרה גם ליוסף",
+    "x": "כמו יעקב, יוסף היה שנוא על אחיו, אחיו רצו להרוג אותו, ושניהם נולדו לאמהות שהיו עקרות. חז\"ל מונים עשרות דברים דומים בחייהם. ועוד סיבה: פניו של יוסף היו דומות מאוד לפני יעקב.",
+    "c": 1
+   },
+   {
+    "q": "\"ולא יכלו דברו לשלום\" – חז\"ל מוצאים בפסוק הזה דווקא שבח לאחים. איזה?",
+    "opts": [
+     "שלא דיברו אחד בפה ואחד בלב",
+     "שלא דיברו לשון הרע על יוסף",
+     "ששמרו על שתיקה מכבוד לאביהם"
+    ],
+    "a": "שלא דיברו אחד בפה ואחד בלב",
+    "x": "האחים לא העמידו פנים: הם לא הראו ליוסף פנים מחייכות כשבליבם כעסו עליו. גם כשטועים – חשוב להיות אמיתיים ולא צבועים.",
+    "c": 0
+   },
+   {
+    "q": "על החלום השני יעקב אמר: \"הבוא נבוא אני ואמך?\" – אבל רחל כבר נפטרה! מה הבין יעקב מכך?",
+    "opts": [
+     "שאין חלום בלי דברים בטלים – וחיכה שיתקיים",
+     "שכל החלום הוא דמיון בלבד",
+     "שיוסף המציא את החלום"
+    ],
+    "a": "שאין חלום בלי דברים בטלים – ובכל זאת חיכה שיתקיים",
+    "x": "חז\"ל: \"<he>אִי אֶפְשָׁר לַחֲלוֹם בְּלֹא דְבָרִים בְּטֵלִים</he>\". יעקב גער ביוסף כדי שהאחים לא יקנאו – אבל \"<he>וְאָבִיו שָׁמַר אֶת הַדָּבָר</he>\": בליבו חיכה וקיווה שהחלום יתגשם.",
+    "c": 0
+   },
+   {
+    "q": "\"הנה בעל החלומות הלזה בא\" – מי אמר את המשפט הזה, לפי תרגום יונתן?",
+    "opts": [
+     "דן ונפתלי",
+     "יששכר וזבולון",
+     "שמעון ולוי"
+    ],
+    "a": "שמעון ולוי",
+    "x": "שמעון ולוי – אותם שני אחים שפעלו בכוח בשכם – הם שראו את יוסף מרחוק והתחילו לתכנן נגדו.",
+    "c": 2
+   },
+   {
+    "q": "לתמר נולדו תאומים. מאחד מהם יצאה שושלת חשובה מאוד לעם ישראל. מי בא ממנו?",
+    "opts": [
+     "משה ואהרן",
+     "יהושע בן נון",
+     "דוד המלך – וממנו משיח"
+    ],
+    "a": "דוד המלך – וממנו משיח",
+    "x": "מפרץ יצאו נחשון בן עמינדב, בועז, ישי, דוד המלך ושלמה בנו – ובסוף גם משיח בן דוד, שאנחנו מחכים לו בכל יום. ✨ מתוך סיפור קשה ומסובך – ה' מצמיח את הגאולה.",
+    "c": 2
+   },
+   {
+    "q": "ראובן לא היה עם האחים כשמכרו את יוסף. איפה היה לפי רש\"י?",
+    "opts": [
+     "עסוק בשק ובתענית – עושה תשובה",
+     "רעה את הצאן במקום רחוק",
+     "הלך לקנות אוכל בעיר"
+    ],
+    "a": "עסוק בשק ובתענית – עושה תשובה",
+    "x": "רש\"י: ראובן היה עסוק בתשובה על כך שהעביר בעבר את מיטת אביו. כשחזר לבור כדי להציל את יוסף – כבר לא מצא אותו, וקרע את בגדיו בצער. 💔",
+    "c": 0
+   },
+   {
+    "q": "יעקב התאבל על יוסף 22 שנה. למה דווקא מספר כזה, לפי חז\"ל?",
+    "opts": [
+     "כמספר האותיות באלף־בית",
+     "כנגד 22 השנים שלא קיים כיבוד אב ואם",
+     "כי זה הגיל שבו נולד יוסף לרחל"
+    ],
+    "a": "כנגד 22 השנים שלא קיים מצוות כיבוד אב ואם",
+    "x": "20 שנה אצל לבן, ועוד שנתיים בדרך חזרה – יעקב היה רחוק מהוריו ולא יכול היה לכבד אותם. מידה כנגד מידה: 22 שנה רחוק מבנו. 💙 כמה חשובה המצווה לכבד את ההורים!",
+    "c": 1
+   },
+   {
+    "q": "גם בבית הסוהר יוסף לא נשבר ולא התעצב. איזה כינוי קיבל לפי המדרש?",
+    "opts": [
+     "\"גבר קפוז\" – איש קופץ",
+     "\"בעל השמחות\"",
+     "\"האסיר הנאמן\""
+    ],
+    "a": "\"גבר קפוז\" – איש קופץ",
+    "x": "המדרש מספר שבכל יום יוסף רקד, שר ושיבח את הקב\"ה – עד שקראו לו \"<he>גֶּבֶר קָפוּז</he>\". 🎶 אמונה אמיתית היא לשמוח גם כשהכול נראה חשוך.",
+    "c": 0
+   },
+   {
+    "q": "רבי אלעזר בן עזריה לומד מסיפור הכתונת של יוסף שיעור חשוב לכל הורה. מהו?",
+    "opts": [
+     "לא לקנות בגדים יקרים לילדים",
+     "לא להעדיף ילד אחד על פני אחיו",
+     "לא לשלוח ילד לבד לדרך"
+    ],
+    "a": "לא להעדיף ילד אחד על פני אחיו",
+    "x": "\"<he>צָרִיךְ אָדָם שֶׁלֹּא לְשַׁנּוֹת בֵּן מִבָּנָיו</he>\" – בגלל בגד אחד מיוחד שקיבל יוסף, התחילה שנאה גדולה. גם דבר קטן יכול לעורר קנאה בין אחים – ולכן צריך לתת לכל ילד להרגיש אהוב.",
+    "c": 1
+   },
+   {
+    "q": "פוטיפר רצה לבדוק אם ה' באמת עם יוסף. מה קרה, לפי המדרש?",
+    "opts": [
+     "השמש נעצרה בשמים",
+     "יוסף ידע לקרוא את מחשבותיו",
+     "המים שיוסף הביא הפכו ליין"
+    ],
+    "a": "ביקש מים ושינה ליין – והמים שבידי יוסף הפכו ליין!",
+    "x": "פוטיפר ראה שיוסף תמיד ממלמל תפילות. הוא ביקש כוס מים, ובזמן שיוסף הלך – שינה את בקשתו ליין. ה' עשה נס, והמים בכוס הפכו ליין משובח. כך הבין פוטיפר: \"<he>כִּי ה' אִתּוֹ</he>\".",
+    "c": 2
+   },
+   {
+    "q": "חז\"ל דורשים \"בן זקונים\" מלשון \"זקן – זה שקנה חכמה\". מה העביר יעקב ליוסף?",
+    "opts": [
+     "את סודות רעיית הצאן שלמד אצל לבן",
+     "את כל התורה שלמד בישיבת שם ועבר",
+     "את הברכות שקיבל מיצחק"
+    ],
+    "a": "את כל התורה שלמד בישיבת שם ועבר",
+    "x": "יעקב למד 14 שנה בישיבת שם ועבר – ואת כל החכמה הזאת מסר דווקא ליוסף. האהבה של יעקב ליוסף לא הייתה רק בגלל שהיה קטן – אלא כי ראה בו את ממשיך דרכו בתורה. 📜",
+    "c": 1
+   },
+   {
+    "q": "לפי המדרש, לכתונת הפסים הייתה היסטוריה ארוכה. של מי היא הייתה בהתחלה?",
+    "opts": [
+     "של נח, מהתיבה",
+     "של אברהם אבינו",
+     "של אדם הראשון"
+    ],
+    "a": "של אדם הראשון – הקב\"ה עשה אותה",
+    "x": "המדרש: הקב\"ה עשה את הכתונת לאדם הראשון; משם הגיעה לנמרוד, עשו לקח אותה ממנו (\"<he>בִּגְדֵי עֵשָׂו הַחֲמֻדֹת</he>\"), ויעקב לבש אותה כשקיבל את הברכות. ועכשיו – היא עוברת ליוסף. 🧥",
+    "c": 2
+   },
+   {
+    "q": "פוטיפר רצה להרוג את יוסף – אבל השאיר אותו בחיים. מי הצילה אותו, לפי ילקוט שמעוני?",
+    "opts": [
+     "שפחה מצרית שראתה הכול",
+     "יועץ חכם של פרעה",
+     "אסנת, בתו – שסיפרה לו את האמת"
+    ],
+    "a": "אסנת, בתו של פוטיפר – שסיפרה לאביה את האמת",
+    "x": "ילקוט שמעוני: אסנת נשבעה לאביה וסיפרה לו מה קרה באמת – ובזכות זה זכתה להינשא ליוסף. מי שעומד לצד האמת, גם כשקשה – זוכה בסוף לשכר גדול.",
+    "c": 2
+   },
+   {
+    "q": "כתוב \"וישלחהו מעמק חברון\". מה דרשו חז\"ל במילים \"עמק חברון\"?",
+    "opts": [
+     "מהעצה העמוקה של אברהם הקבור בחברון",
+     "כי יעקב גר בבקעה שמתחת לעיר",
+     "כי יוסף יצא לדרך עמוק בלילה"
+    ],
+    "a": "מהעצה העמוקה של אברהם, הצדיק הקבור בחברון",
+    "x": "חז\"ל: \"מעמק\" – מהעצה ה\"עמוקה\" שה' אמר לאברהם בברית בין הבתרים: \"<he>גֵּר יִהְיֶה זַרְעֲךָ</he>\". השליחות הקטנה של יוסף הייתה תחילת הדרך של עם ישראל למצרים – ולגאולה. 🌄",
+    "c": 0
+   },
+   {
+    "q": "ה\"איש\" אמר ליוסף: \"נסעו מזה, כי שמעתי אמרים נלכה דתינה\". מה רמז בשם \"דותינה\", לפי חז\"ל?",
+    "opts": [
+     "שהם הלכו להתפלל במקום קדוש",
+     "שהם החליטו לחזור הביתה",
+     "שהם מחפשים \"דתות\" – נימוקים להמיתו"
+    ],
+    "a": "שהם מחפשים \"דתות\" – נימוקים לפי הדין כדי להמיתו",
+    "x": "\"נסעו מזה\" – התרחקו מן האחווה. \"דותינה\" – הם מחפשים \"דתות\", טענות משפטיות, כדי לפגוע בך. רמז ליוסף להיזהר… אבל הוא בכל זאת הלך – כי אבא שלח אותו.",
+    "c": 2
+   },
+   {
+    "q": "המדרש מסביר שהאחים טבלו את הכתונת דווקא בדם של גדי עזים – \"מידה כנגד מידה\". על מה?",
+    "opts": [
+     "יעקב רעה עזים אצל לבן 20 שנה",
+     "יעקב רימה את אביו בעורות גדיי העזים",
+     "עשו היה צייד של עזים"
+    ],
+    "a": "יעקב \"רימה\" את אביו בעורות גדיי העזים",
+    "x": "כשיעקב קיבל את הברכות, רבקה הלבישה אותו בעורות גדיי עזים. עכשיו, דם של גדי עזים מטעה אותו עצמו. ורש\"י מוסיף טעם פשוט: דם השעיר דומה לדם האדם.",
+    "c": 1
+   },
+   {
+    "q": "יוסף היה יפה תואר – אז למה נמכר בזול כל כך? מה מסביר מדרש תנחומא?",
+    "opts": [
+     "האחים מיהרו ולא התמקחו",
+     "הקונים חשבו שהוא חולה",
+     "מרוב פחד בבור – פניו הוריקו"
+    ],
+    "a": "מרוב פחד בבור – פניו הוריקו ואיבדו את זיוום",
+    "x": "הפחד בבור היה כל כך גדול, שהזיו של יוסף נעלם ופניו הוריקו – והסוחרים לא העריכו אותו כראוי. והמדרש מוסיף: בכסף הזה קנו האחים נעליים. 😔",
+    "c": 2
+   },
+   {
+    "q": "\"וימאן להתנחם\" – יעקב לא הצליח להתנחם על יוסף. מה ההסבר של חז\"ל?",
+    "opts": [
+     "כי הכתונת הזכירה לו את יוסף בכל יום",
+     "כי לא קבר את יוסף בעצמו",
+     "על מת נגזר שיישכח – ויוסף היה חי"
+    ],
+    "a": "על מת יש גזירה שנשכח מהלב – ויוסף היה חי, לכן לא נשכח",
+    "x": "הקב\"ה גזר שאחרי זמן, המת נשכח מהלב – כדי שאפשר יהיה להמשיך לחיות. אבל יוסף היה בחיים! לכן הגזירה לא חלה עליו, ויעקב לא שכח אותו לרגע. 💙",
+    "c": 2
+   },
+   {
+    "q": "\"וירד יהודה מאת אחיו\" – החזקוני מוסיף טעם לכך שיהודה עזב. מהו?",
+    "opts": [
+     "רצה להתעשר במסחר",
+     "לא יכול היה לראות את צער אביו",
+     "רב עם ראובן על הבכורה"
+    ],
+    "a": "הוא לא יכול היה לראות את צער אביו",
+    "x": "האחים האשימו את יהודה: אילו היית אומר להחזיר את יוסף – היינו שומעים לך. והחזקוני מוסיף: יהודה לא יכול היה להסתכל על אביו הבוכה כל יום. 💔 כשאדם מרגיש אשמה – קשה לו להישאר מול מי שנפגע.",
+    "c": 1
+   },
+   {
+    "q": "רש\"י: כשיוסף הצליח בבית פוטיפר, התחיל לסלסל בשערו. מה אמר לו הקב\"ה?",
+    "opts": [
+     "\"אביך מתאבל – ואתה מסלסל בשערך?!\"",
+     "\"חזור מיד לארץ כנען!\"",
+     "\"אל תסמוך על פוטיפר!\""
+    ],
+    "a": "\"אביך מתאבל – ואתה מסלסל בשערך?!\"",
+    "x": "הקב\"ה אמר: אביך יושב ומתאבל עליך, ואתה עסוק ביופי שלך? ושלח לו ניסיון קשה. 💡 גם כשטוב לנו – לא שוכחים את מי שמצטער בשבילנו.",
+    "c": 0
+   },
+   {
+    "q": "\"וישב יעקב\" – אחרי עשו, לבן, מות רחל ומעשה שכם, יעקב ביקש לשבת סוף סוף בשלווה. מה אומרים חז\"ל על בקשה כזו של צדיק?",
+    "opts": [
+     "שצריך לשבת בשלווה רק בארץ ישראל",
+     "השלווה של הצדיקים שמורה להם לעולם הבא",
+     "שהשלווה מגיעה רק אחרי שמתחתנים כל הילדים"
+    ],
+    "a": "הצדיקים לא מקבלים שלווה בעולם הזה – השלווה שלהם שמורה לעולם הבא",
+    "x": "חז\"ל: \"<he>לֹא דַּיָּם לַצַּדִּיקִים מַה שֶּׁמְּתֻקָּן לָהֶם לָעוֹלָם הַבָּא, אֶלָּא שֶׁמְּבַקְּשִׁים לֵישֵׁב בְּשַׁלְוָה בָּעוֹלָם הַזֶּה?</he>\". העולם הזה הוא מקום של עבודה וניסיונות – ודווקא דרכם הצדיק גדל. ומיד מתחיל הניסיון הקשה מכולם: צער יוסף. 💎",
+    "c": 1
+   },
+   {
+    "q": "\"ונראה מה יהיו חלומותיו\" – רש\"י אומר שאת סוף הפסוק לא אמרו האחים. מי אמר אותו, ומה הכוונה?",
+    "opts": [
+     "ראובן, שרצה להציל את יוסף",
+     "יוסף עצמו, מתוך הבור",
+     "רוח הקודש: \"נראה דבר מי יקום – שלכם או שלי\""
+    ],
+    "a": "רוח הקודש: \"נראה דבר מי יקום – שלכם או שלי\"",
+    "x": "האחים אמרו: נהרוג אותו ונראה מה יהיה עם החלומות. ורוח הקודש עונה: נראה דבר מי יתקיים! 👑 בני אדם יכולים לתכנן, אבל בסוף – רק התוכנית של ה' מתקיימת.",
+    "c": 2
+   },
+   {
+    "q": "האחים הפשיטו מיוסף שתי כתונות – את כתונת הפסים ועוד בגד. הכלי יקר מסביר למה היו עליו שתיהן. מה ההסבר?",
+    "opts": [
+     "לבש אותה מתחת לבגד – כדי להסתיר אותה מאחיו",
+     "לבש שתי כתונות כי היה קר בלילה",
+     "אביו ביקש שישמור עליה מכל משמר"
+    ],
+    "a": "יוסף לבש את כתונת הפסים מתחת לבגד הרגיל – כדי להסתיר אותה מאחיו",
+    "x": "יוסף ידע שהכתונת המיוחדת מעוררת קנאה – ולכן כשהלך אל אחיו, הסתיר אותה מתחת לבגד רגיל. כמה רגישות! 💙 (והאור החיים מסביר אחרת: מרוב כעס, האחים קרעו ממנו גם את הבגד התחתון.)",
+    "c": 0
+   },
+   {
+    "q": "רש\"י: יוסף נענש \"מידה כנגד מידה\" על מה שסיפר לאביו על אחיו. הוא אמר שהם קוראים לבני השפחות \"עבדים\" – מה קרה לו בעקבות זה?",
+    "opts": [
+     "הוא עצמו נמכר לעבד",
+     "הוא נזרק לבור ריק",
+     "הוא נשכח בבית הסוהר"
+    ],
+    "a": "הוא עצמו נמכר לעבד",
+    "x": "\"<he>לְעֶבֶד נִמְכַּר יוֹסֵף</he>\". יוסף חשב שהוא אומר אמת, אבל הדיבור על אחיו גרם לו בסוף לטעום בעצמו את מה שהאשים אותם בו. 💡 לפני שמספרים משהו רע על אחרים – כדאי לחשוב פעמיים.",
+    "c": 0
+   },
+   {
+    "q": "התלמוד הירושלמי מחבר בין מכירת יוסף לבין מצווה שאנחנו מקיימים עד היום. איזו?",
+    "opts": [
+     "מחצית השקל",
+     "מעשר כספים",
+     "פדיון הבן"
+    ],
+    "a": "פדיון הבן – 5 סלעים, שהם 20 כסף",
+    "x": "האחים מכרו את הבכור של רחל בעשרים כסף – ולכן כל אב פודה את בנו הבכור בחמישה סלעים, שהם בדיוק עשרים כסף. 🕊️ כל פדיון הבן מזכיר לנו את הכאב של מכירת יוסף.",
+    "c": 2
+   },
+   {
+    "q": "רש\"י מביא שהיה ליעקב \"סימן\" מפי הגבורה, ולכן חשש כל כך כשנעלם יוסף. מה היה הסימן?",
+    "opts": [
+     "אם אף אחד מבניו לא ימות בחייו – לא יראה גיהנם",
+     "אם יבנה מזבח בכל מקום – יוסף יחזור",
+     "אם יתפלל עליהם בכל יום – כולם יישמרו"
+    ],
+    "a": "אם אף אחד מבניו לא ימות בחייו – מובטח לו שלא יראה גיהנם",
+    "x": "\"<he>כִּי אֵרֵד אֶל בְּנִי אָבֵל שְׁאֹלָה</he>\" – יעקב חשב שיוסף מת, ולכן פחד שנפגעה ההבטחה. כי בניו – השבטים – הם כל מפעל חייו, יסוד עם ישראל. 🏛️",
+    "c": 0
+   },
+   {
+    "q": "מה עזר ליוסף לעמוד ברגע הכי קשה של הניסיון בבית פוטיפר, לפי רש\"י?",
+    "opts": [
+     "קול מלאך קרא לו מהשמים",
+     "הוא נזכר בחלומות שלו",
+     "דמות דיוקנו של אביו נראתה לו"
+    ],
+    "a": "דמות דיוקנו של אביו נראתה לו בחלון",
+    "x": "רש\"י: דמות פניו של יעקב נראתה ליוסף – והזכירה לו מי הוא ומאיזה בית הוא בא. 💙 כשקשה לנו – לחשוב \"מה אבא ואמא היו אומרים?\" יכול לתת כוח לעשות את הדבר הנכון.",
+    "c": 2
+   },
+   {
+    "q": "בעלי התוספות (דעת זקנים): בזכות מילה אחת בסיפור של יוסף – נקרע ים סוף. איזו מילה?",
+    "opts": [
+     "\"וַיָּנָס\" – \"הים ראה וינס\"",
+     "\"וַיִּבְךְּ\" – כשיעקב בכה עליו",
+     "\"וַיְמָאֵן\" – כשסירב לאשת פוטיפר"
+    ],
+    "a": "\"וַיָּנָס\" – \"הַיָּם רָאָה וַיָּנֹס\"",
+    "x": "יוסף \"<he>וַיָּנָס וַיֵּצֵא הַחוּצָה</he>\" כדי לא לחטוא. מאות שנים אחר כך, כשהגיעו בני ישראל לים – \"<he>הַיָּם רָאָה וַיָּנֹס</he>\": מה ראה? את ארונו של יוסף! 🌊 מעשה אחד של קדושה יכול להציל דורות שלמים.",
+    "c": 0
+   },
+   {
+    "q": "מושב זקנים: איך ידע יוסף שחלום שר המשקים טוב – וחלום שר האופים רע?",
+    "opts": [
+     "שר המשקים היה צדיק ושר האופים רשע",
+     "לגפן יש שורש וקיום – ולמאפה אין",
+     "שר האופים סיפר את החלום בלי לחייך"
+    ],
+    "a": "לגפן יש שורש וקיום בארץ – ולמאפה אין קיום",
+    "x": "שר המשקים ראה גפן – צמח חי עם שורשים, שמתחדש ומתחזק. שר האופים ראה מאפה – דבר שאם שמים אותו במחסן, מתעפש ומתקלקל. יוסף הבין: האחד יקום, השני לא. 🍇🍞 יוסף לא ניחש – הוא הקשיב היטב לפרטים.",
+    "c": 1
+   },
+   {
+    "q": "יוסף ביקש משר המשקים: \"כי אם זכרתני אתך... והזכרתני אל פרעה\". אבל שר המשקים שכח אותו. למה, לפי חז\"ל, גרם הקב\"ה לשכחה הזאת?",
+    "opts": [
+     "כי לא נתן לשר המשקים מתנה",
+     "כי שר המשקים פחד מפרעה",
+     "כי ביקש עזרה מבן אדם, ועוד פעמיים – ונשאר עוד שנתיים"
+    ],
+    "a": "כי יוסף שם את מבטחו בבן אדם – ובלשון כפולה; לכן נשאר עוד שנתיים בכלא",
+    "x": "יוסף היה צדיק במדרגה גבוהה מאוד של אמונה – והיה עליו לבטוח רק בה'. אבל ברגע אחד הוא ביקש עזרה מבן אדם, ועוד פעמיים: \"<he>זְכַרְתַּנִי... וְהִזְכַּרְתַּנִי</he>\". ולכן – עוד שנתיים בבית הסוהר, אחת כנגד כל בקשה. 💎 דמיינו את יוסף, יום אחרי יום, מחכה שישחררו אותו… ואף אחד לא בא. אבל דווקא בשנים האלה, יוסף למד את השיעור הכי חשוב: הישועה מגיעה מה' לבדו – ובזמן הנכון. ואנחנו? מותר להשתדל, אבל הלב צריך לבטוח רק בה'. 🙏",
+    "c": 2
+   }
+  ]
+ },
+ "fr": {
+  "parasha": "Vayéchev",
+  "kicker": "Quiz pour la table du Chabbat",
+  "title": "Yossef et ses <em>rêves</em> !",
+  "emoji": "🌾 ☀️ 🌙 ⭐ 🧥 🕳️ 🌿 🍇 🍞 ⛓️",
+  "sub": "50 questions · 5 niveaux · de 5 à 10 ans – et toute la famille",
+  "how": [
+   "Papa ou maman lit la question, et les enfants répondent chacun à leur tour – du plus petit au plus grand.",
+   "À chaque niveau, les questions sont un peu plus difficiles. Chaque niveau rapporte plus de points !",
+   "Les petits peuvent aussi essayer les questions des grands – et on peut leur donner un indice 😉",
+   "À la fin, on compte les points – et le champion choisit qui reçoit le dessert en premier ! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "Bourgeons",
+    "age": "Les tout-petits (5–6 ans) · 1 point par réponse"
+   },
+   {
+    "name": "Jeunes chercheurs",
+    "age": "6–7 ans · 2 points par réponse"
+   },
+   {
+    "name": "Détectives de la paracha",
+    "age": "7–8 ans · 3 points par réponse"
+   },
+   {
+    "name": "Les sages de la table",
+    "age": "8–9 ans · 4 points par réponse"
+   },
+   {
+    "name": "Champions de la paracha",
+    "age": "9–10 ans · 5 points par réponse"
+   }
+  ],
+  "bye": "Chabbat Chalom OuMévorakh ! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "Quel âge avait Yossef au début de la paracha ?",
+    "opts": [
+     "13 ans",
+     "17 ans",
+     "20 ans"
+    ],
+    "a": "17 ans",
+    "x": "« <he>יוֹסֵף בֶּן שְׁבַע עֶשְׂרֵה שָׁנָה הָיָה רֹעֶה אֶת אֶחָיו בַּצֹּאן</he> » – un jeune homme, et pourtant déjà responsable du troupeau avec ses grands frères.",
+    "c": 1
+   },
+   {
+    "q": "Avec quels frères Yossef faisait-il paître le troupeau ?",
+    "opts": [
+     "Avec les fils de Léa",
+     "Avec les fils de Bilha et Zilpa",
+     "Seul, sans ses frères"
+    ],
+    "a": "Avec les fils de Bilha et Zilpa",
+    "x": "Les fils de Léa méprisaient les fils des servantes – et Yossef a justement choisi de se lier à eux et de les rapprocher. 💙 Celui qui se sent un peu « à l'écart » mérite un ami comme Yossef.",
+    "c": 1
+   },
+   {
+    "q": "Dans le premier rêve, Yossef a vu des gerbes dans un champ. Qu'ont fait les gerbes de ses frères ?",
+    "opts": [
+     "Elles ont entouré sa gerbe et se sont prosternées",
+     "Le vent les a renversées",
+     "Le soleil les a brûlées"
+    ],
+    "a": "Elles ont entouré sa gerbe et se sont prosternées devant elle 🌾",
+    "x": "« <he>וְהִנֵּה תְסֻבֶּינָה אֲלֻמֹּתֵיכֶם וַתִּשְׁתַּחֲוֶיןָ לַאֲלֻמָּתִי</he> ». Les frères ont tout de suite compris l'allusion : tu veux régner sur nous ?!",
+    "c": 0
+   },
+   {
+    "q": "Dans le second rêve – combien d'étoiles se sont prosternées devant Yossef ?",
+    "opts": [
+     "12",
+     "11",
+     "7"
+    ],
+    "a": "11 étoiles ⭐",
+    "x": "« <he>וְהִנֵּה הַשֶּׁמֶשׁ וְהַיָּרֵחַ וְאַחַד עָשָׂר כּוֹכָבִים מִשְׁתַּחֲוִים לִי</he> » – une étoile pour chacun de ses frères. Cette fois le rêve n'est plus dans un champ – mais dans le ciel !",
+    "c": 1
+   },
+   {
+    "q": "À qui les frères ont-ils vendu Yossef ?",
+    "opts": [
+     "À une caravane d'Ichmaélites",
+     "À des bergers philistins",
+     "À des marchands d'Edom"
+    ],
+    "a": "À une caravane d'Ichmaélites",
+    "x": "Les frères ont vu une caravane d'Ichmaélites qui venait de Guilad en route vers l'Égypte – et leur ont vendu Yossef. De là, il est passé de main en main jusqu'à arriver en Égypte.",
+    "c": 0
+   },
+   {
+    "q": "Qu'ont fait les frères juste après avoir jeté Yossef dans le puits ?",
+    "opts": [
+     "Ils sont allés dormir à l'ombre",
+     "Ils se sont assis pour manger du pain",
+     "Ils sont rentrés chez leur père"
+    ],
+    "a": "Ils se sont assis pour manger du pain",
+    "x": "« <he>וַיֵּשְׁבוּ לֶאֱכָל לֶחֶם</he> » – loin du puits, pour ne pas entendre ses cris. Leur frère est au fond du puits, et ils s'assoient pour manger comme si de rien n'était. 😔 La Torah le raconte pour nous apprendre : on ne reste jamais indifférent à la peine d'un autre.",
+    "c": 1
+   },
+   {
+    "q": "Pour combien d'argent Yossef a-t-il été vendu ?",
+    "opts": [
+     "30 pièces d'argent",
+     "20 pièces d'argent",
+     "50 pièces d'argent"
+    ],
+    "a": "Vingt pièces d'argent",
+    "x": "« <he>וַיִּמְכְּרוּ אֶת יוֹסֵף לַיִּשְׁמְעֵאלִים בְּעֶשְׂרִים כָּסֶף</he> » – un prix très bas pour un garçon comme Yossef.",
+    "c": 1
+   },
+   {
+    "q": "En Égypte, Yossef a été vendu à Potifar. Quelle était la fonction de Potifar ?",
+    "opts": [
+     "Chef du trésor",
+     "Chef de l'armée",
+     "Chef des « tabba'him »"
+    ],
+    "a": "Chef des « tabba'him »",
+    "x": "Potifar était « <he>שַׂר הַטַּבָּחִים</he> ». Certains commentateurs disent qu'il était responsable des exécutions, et Rachi explique qu'il dirigeait ceux qui abattaient les bêtes du roi.",
+    "c": 2
+   },
+   {
+    "q": "Au matin, Yossef a vu que les deux ministres en prison étaient tristes. Que leur a-t-il demandé ?",
+    "opts": [
+     "« Pourquoi avez-vous mauvaise mine aujourd'hui ? »",
+     "« Quelle faute avez-vous commise ? »",
+     "« Quand sortirez-vous d'ici ? »"
+    ],
+    "a": "« Pourquoi avez-vous mauvaise mine aujourd'hui ? »",
+    "x": "Yossef lui-même était prisonnier, en grande détresse – et pourtant il a remarqué que deux autres étaient tristes, et leur a demandé ce qui se passait. 💙 Celui qui fait attention aux autres, même quand c'est dur pour lui – c'est un vrai tsadik.",
+    "c": 0
+   },
+   {
+    "q": "Pourquoi Pharaon s'est-il fâché contre le chef des échansons et le chef des boulangers ?",
+    "opts": [
+     "Ils avaient volé le trésor du roi",
+     "Une mouche dans sa coupe et un caillou dans son pain",
+     "Ils étaient en retard au festin de Pharaon"
+    ],
+    "a": "Une mouche dans sa coupe, et un caillou dans son pain",
+    "x": "Pharaon porte sa coupe de vin – et voilà une mouche dedans ! Il croque dans son pain – et trouve un petit caillou. Les deux ministres sont aussitôt jetés en prison.",
+    "c": 1
+   },
+   {
+    "q": "Yossef savait que ses frères le détestaient. Quand Yaakov l'a appelé pour aller vers eux – qu'a-t-il répondu ?",
+    "opts": [
+     "« Hinéni » – me voici",
+     "« J'ai peur d'y aller seul »",
+     "« Envoie un serviteur avec moi »"
+    ],
+    "a": "« Hinéni » – me voici",
+    "x": "Un seul petit mot – plein de courage : « <he>הִנֵּנִי</he> », je suis prêt. Yossef n'a pas discuté ni cherché d'excuses, pour accomplir la mitsva d'honorer son père. 💙 Et il pensait : par crainte de papa, mes frères ne me feront pas de mal.",
+    "c": 0
+   },
+   {
+    "q": "Quel âge avait Yaakov à la naissance de Yossef ?",
+    "opts": [
+     "91 ans",
+     "84 ans",
+     "100 ans"
+    ],
+    "a": "91 ans",
+    "x": "Yossef est né quand Yaakov était âgé, à 91 ans – d'où son nom de « <he>בֶּן זְקֻנִים</he> », fils de la vieillesse. C'était le premier fils de Ra'hel, l'épouse aimée, après de longues années de prières.",
+    "c": 0
+   },
+   {
+    "q": "Ra'hel avait un autre fils, plus jeune que Yossef. Qui est-ce ?",
+    "opts": [
+     "Zevouloun",
+     "Naftali",
+     "Binyamin"
+    ],
+    "a": "Binyamin",
+    "x": "Binyamin était le plus jeune de toutes les tribus – et le seul frère de Yossef de la même mère, Ra'hel. Et pourtant, c'est Yossef qu'on appelle « ben zekounim » – nous verrons plus loin pourquoi.",
+    "c": 2
+   },
+   {
+    "q": "Dans quelle ville Yaakov a-t-il envoyé Yossef chercher ses frères ?",
+    "opts": [
+     "À Chekhem",
+     "À Béer Chéva",
+     "À Beth-El"
+    ],
+    "a": "À Chekhem",
+    "x": "Yaakov s'inquiétait : dans la région de Chekhem, les habitants pouvaient vouloir se venger de ce qui s'y était passé auparavant. Il a donc envoyé Yossef vérifier que tout allait bien.",
+    "c": 0
+   },
+   {
+    "q": "Yossef errait dans les champs, et « un homme » l'a trouvé et lui a montré le chemin. Qui était cet homme selon Rachi ?",
+    "opts": [
+     "L'ange Gavriel",
+     "Un berger de l'endroit",
+     "Un des serviteurs de Yaakov"
+    ],
+    "a": "L'ange Gavriel",
+    "x": "Rachi : « <he>זֶה גַּבְרִיאֵל</he> » – un ange envoyé spécialement pour conduire Yossef jusqu'à ses frères. Tout ce qui s'est passé faisait partie du plan d'Hachem.",
+    "c": 0
+   },
+   {
+    "q": "« Le puits était vide, il n'y avait pas d'eau » – qu'y avait-il alors dans le puits, selon nos Sages ?",
+    "opts": [
+     "De la boue et des pierres tranchantes",
+     "Des serpents et des scorpions",
+     "Des os d'animaux"
+    ],
+    "a": "Des serpents et des scorpions 🐍",
+    "x": "Pas d'eau – mais plein de serpents et de scorpions ! Et pourtant, Hachem a fait un miracle et ils n'ont fait aucun mal à Yossef. Celui qu'Hachem protège – rien ne peut l'atteindre.",
+    "c": 1
+   },
+   {
+    "q": "La caravane qui a emmené Yossef en Égypte transportait une marchandise spéciale. Laquelle ?",
+    "opts": [
+     "Du pétrole et du goudron",
+     "Du blé et de l'orge",
+     "Des épices au bon parfum"
+    ],
+    "a": "Des épices au bon parfum",
+    "x": "« <he>נְכֹאת וּצְרִי וָלֹט</he> » – des aromates. D'habitude, ces caravanes transportaient du pétrole et du goudron à l'odeur forte – mais Hachem a eu pitié de Yossef, pour qu'il ne souffre pas en route. Même au moment le plus dur, Hachem envoie un petit « parfum » de bonté. 🌿",
+    "c": 2
+   },
+   {
+    "q": "Quand Yaakov a vu la tunique tachée de sang – qu'a-t-il dit ?",
+    "opts": [
+     "« Yossef est tombé dans un puits profond ! »",
+     "« Une bête féroce l'a dévoré ! »",
+     "« Des brigands ont enlevé mon fils ! »"
+    ],
+    "a": "« Une bête féroce l'a dévoré, Yossef a été déchiré ! »",
+    "x": "Yaakov était sûr qu'un fauve avait dévoré son fils bien-aimé. Rachi ajoute : par inspiration divine, une allusion cachée lui est apparue – la « bête féroce », c'est la femme de Potifar, qui s'en prendrait un jour à Yossef.",
+    "c": 1
+   },
+   {
+    "q": "Yéhouda a quitté ses frères pour s'installer près d'un homme nommé 'Hira. Où ?",
+    "opts": [
+     "Tsoar",
+     "Adoulam",
+     "Guerar"
+    ],
+    "a": "À Adoulam",
+    "x": "Yéhouda a quitté ses frères et s'est installé près « d'un homme d'Adoulam nommé 'Hira », avec qui il élevait des moutons en association.",
+    "c": 1
+   },
+   {
+    "q": "Yossef a fui la femme de Potifar et a refusé de faire ce qui est interdit. Qu'est-il resté dans sa main ?",
+    "opts": [
+     "Son bâton de berger",
+     "Sa bague",
+     "Son vêtement"
+    ],
+    "a": "Son vêtement",
+    "x": "« <he>וַיַּעֲזֹב בִּגְדוֹ בְּיָדָהּ וַיָּנָס וַיֵּצֵא הַחוּצָה</he> » – Yossef a préféré perdre son vêtement, et même finir en prison – plutôt que de fauter. 💪",
+    "c": 2
+   },
+   {
+    "q": "« Voici l'histoire de Yaakov » – et aussitôt, la Torah ne parle que de Yossef. Quelle est l'une des raisons selon nos Sages ?",
+    "opts": [
+     "Parce que Yossef était l'aîné de Yaakov",
+     "Tout ce qui est arrivé à Yaakov est arrivé à Yossef",
+     "Parce que Yossef était le plus grand des frères"
+    ],
+    "a": "Tout ce qui est arrivé à Yaakov est arrivé aussi à Yossef",
+    "x": "Comme Yaakov, Yossef était détesté par ses frères, ses frères voulaient le tuer, et tous deux sont nés de mères qui avaient été stériles. Nos Sages comptent des dizaines de ressemblances entre leurs vies. Autre raison : le visage de Yossef ressemblait beaucoup à celui de Yaakov.",
+    "c": 1
+   },
+   {
+    "q": "« Ils ne pouvaient lui parler paisiblement » – nos Sages voient justement dans ce verset un éloge des frères. Lequel ?",
+    "opts": [
+     "Ils n'étaient pas hypocrites : ce qu'ils pensaient, ils le disaient",
+     "Ils ne disaient pas de médisance sur Yossef",
+     "Ils se taisaient par respect pour leur père"
+    ],
+    "a": "Ils ne disaient pas une chose avec la bouche et une autre avec le cœur",
+    "x": "Les frères ne faisaient pas semblant : ils ne montraient pas un visage souriant à Yossef alors que leur cœur était en colère. Même quand on se trompe – il est important d'être sincère et pas hypocrite.",
+    "c": 0
+   },
+   {
+    "q": "Sur le second rêve, Yaakov a dit : « Viendrons-nous, moi et ta mère ? » – mais Ra'hel était déjà décédée ! Qu'en a compris Yaakov ?",
+    "opts": [
+     "Pas de rêve sans détails inutiles – et il a attendu qu'il se réalise",
+     "Que tout le rêve n'était qu'imagination",
+     "Que Yossef avait inventé ce rêve"
+    ],
+    "a": "Qu'il n'y a pas de rêve sans détails inutiles – et il a attendu qu'il se réalise",
+    "x": "Nos Sages : « <he>אִי אֶפְשָׁר לַחֲלוֹם בְּלֹא דְבָרִים בְּטֵלִים</he> » <tr>– « il n'y a pas de rêve sans quelques éléments vains »</tr>. Yaakov a grondé Yossef pour que les frères ne soient pas jaloux – mais « <he>וְאָבִיו שָׁמַר אֶת הַדָּבָר</he> » : dans son cœur, il attendait que le rêve se réalise.",
+    "c": 0
+   },
+   {
+    "q": "« Voici venir le maître des rêves » – qui a dit cette phrase, selon le Targoum Yonatan ?",
+    "opts": [
+     "Dan et Naftali",
+     "Issakhar et Zevouloun",
+     "Chimon et Lévi"
+    ],
+    "a": "Chimon et Lévi",
+    "x": "Chimon et Lévi – ces deux frères qui avaient agi par la force à Chekhem – ce sont eux qui ont vu Yossef de loin et ont commencé à comploter contre lui.",
+    "c": 2
+   },
+   {
+    "q": "Tamar a eu des jumeaux. De l'un d'eux est issue une dynastie très importante pour Israël. Qui en descend ?",
+    "opts": [
+     "Moché et Aharon",
+     "Yéhochoua bin Noun",
+     "Le roi David – et de lui, le Machia'h"
+    ],
+    "a": "Le roi David – et de lui, le Machia'h",
+    "x": "De Pérets sont issus Na'hchon fils d'Aminadav, Boaz, Ichaï, le roi David et son fils Chlomo – et à la fin le Machia'h fils de David, que nous attendons chaque jour. ✨ D'une histoire difficile et compliquée – Hachem fait germer la délivrance.",
+    "c": 2
+   },
+   {
+    "q": "Réouven n'était pas avec ses frères quand ils ont vendu Yossef. Où était-il selon Rachi ?",
+    "opts": [
+     "Il jeûnait et faisait téchouva",
+     "Il gardait le troupeau loin de là",
+     "Il était parti acheter de la nourriture"
+    ],
+    "a": "Occupé à jeûner, vêtu d'un sac – il faisait téchouva",
+    "x": "Rachi : Réouven faisait téchouva pour avoir autrefois déplacé le lit de son père. Quand il est revenu au puits pour sauver Yossef – il ne l'a plus trouvé, et a déchiré ses vêtements de douleur. 💔",
+    "c": 0
+   },
+   {
+    "q": "Yaakov a porté le deuil de Yossef pendant 22 ans. Pourquoi ce nombre, selon nos Sages ?",
+    "opts": [
+     "Comme les lettres de l'alphabet hébreu",
+     "Face aux 22 années sans honorer ses parents",
+     "C'est l'âge de Ra'hel à la naissance de Yossef"
+    ],
+    "a": "Face aux 22 années où il n'a pas pu honorer ses parents",
+    "x": "20 ans chez Lavan, et 2 ans sur le chemin du retour – Yaakov était loin de ses parents et ne pouvait pas les honorer. Mesure pour mesure : 22 ans loin de son fils. 💙 Combien la mitsva d'honorer ses parents est importante !",
+    "c": 1
+   },
+   {
+    "q": "Même en prison, Yossef ne s'est pas effondré ni attristé. Quel surnom a-t-il reçu selon le Midrach ?",
+    "opts": [
+     "« Guéver kafouz » – l'homme qui saute",
+     "« Le maître des joies »",
+     "« Le prisonnier fidèle »"
+    ],
+    "a": "« Guéver kafouz » – l'homme qui saute",
+    "x": "Le Midrach raconte que chaque jour, Yossef dansait, chantait et louait Hachem – au point qu'on l'a surnommé « <he>גֶּבֶר קָפוּז</he> ». 🎶 La vraie émouna, c'est être joyeux même quand tout semble sombre.",
+    "c": 0
+   },
+   {
+    "q": "Rabbi Elazar ben Azaria tire de l'histoire de la tunique de Yossef une leçon importante pour tous les parents. Laquelle ?",
+    "opts": [
+     "Ne pas acheter de vêtements chers aux enfants",
+     "Ne pas favoriser un enfant par rapport à ses frères",
+     "Ne pas envoyer un enfant seul sur la route"
+    ],
+    "a": "Ne pas favoriser un enfant par rapport à ses frères",
+    "x": "« <he>צָרִיךְ אָדָם שֶׁלֹּא לְשַׁנּוֹת בֵּן מִבָּנָיו</he> » <tr>– « un homme ne doit pas distinguer un fils parmi ses enfants »</tr> – à cause d'un seul vêtement spécial reçu par Yossef, une grande haine a commencé. Même une petite chose peut éveiller la jalousie entre frères – c'est pourquoi chaque enfant doit se sentir aimé.",
+    "c": 1
+   },
+   {
+    "q": "Potifar voulait vérifier si Hachem était vraiment avec Yossef. Que s'est-il passé, selon le Midrach ?",
+    "opts": [
+     "Le soleil s'est arrêté dans le ciel",
+     "Yossef savait lire dans ses pensées",
+     "L'eau apportée par Yossef est devenue du vin"
+    ],
+    "a": "Il a demandé de l'eau puis du vin – et l'eau dans les mains de Yossef est devenue du vin !",
+    "x": "Potifar voyait Yossef toujours murmurer des prières. Il lui a demandé un verre d'eau, et pendant que Yossef y allait – il a changé sa demande pour du vin. Hachem a fait un miracle, et l'eau est devenue un vin excellent. Potifar a compris : « Hachem est avec lui ».",
+    "c": 2
+   },
+   {
+    "q": "Nos Sages expliquent « ben zekounim » à partir de « zakèn – celui qui a acquis la sagesse ». Qu'a transmis Yaakov à Yossef ?",
+    "opts": [
+     "Les secrets de l'élevage appris chez Lavan",
+     "Toute la Torah étudiée chez Chem et Ever",
+     "Les bénédictions reçues de Yits'hak"
+    ],
+    "a": "Toute la Torah qu'il avait étudiée à la yéchiva de Chem et Ever",
+    "x": "Yaakov avait étudié 14 ans à la yéchiva de Chem et Ever – et toute cette sagesse, il l'a transmise justement à Yossef. L'amour de Yaakov pour Yossef ne venait pas seulement de ce qu'il était jeune – mais parce qu'il voyait en lui le continuateur de sa Torah. 📜",
+    "c": 1
+   },
+   {
+    "q": "Selon le Midrach, la tunique rayée avait une longue histoire. À qui appartenait-elle au départ ?",
+    "opts": [
+     "À Noa'h, depuis l'arche",
+     "À Avraham",
+     "À Adam"
+    ],
+    "a": "À Adam – Hachem l'avait faite pour lui",
+    "x": "Le Midrach : Hachem a fait la tunique pour Adam ; elle est passée ensuite à Nimrod, Essav la lui a prise (« les beaux habits d'Essav »), et Yaakov la portait quand il a reçu les bénédictions. Et maintenant – elle passe à Yossef. 🧥",
+    "c": 2
+   },
+   {
+    "q": "Potifar voulait tuer Yossef – mais l'a laissé en vie. Qui l'a sauvé, selon le Yalkout Chimoni ?",
+    "opts": [
+     "Une servante égyptienne qui avait tout vu",
+     "Un sage conseiller de Pharaon",
+     "Osnat, sa fille – qui lui a dit la vérité"
+    ],
+    "a": "Osnat, la fille de Potifar – qui a dit la vérité à son père",
+    "x": "Yalkout Chimoni : Osnat a juré à son père et lui a raconté ce qui s'était vraiment passé – et grâce à cela, elle a mérité d'épouser Yossef. Celui qui se tient du côté de la vérité, même quand c'est difficile – reçoit à la fin une grande récompense.",
+    "c": 2
+   },
+   {
+    "q": "Il est écrit « il l'envoya de la vallée (émek) de 'Hévron ». Comment nos Sages expliquent-ils les mots « émek 'Hévron » ?",
+    "opts": [
+     "Du dessein profond annoncé à Avraham",
+     "Yaakov habitait dans la vallée sous la ville",
+     "Yossef est parti en pleine nuit"
+    ],
+    "a": "Du dessein profond (amok) annoncé à Avraham, le tsadik enterré à 'Hévron",
+    "x": "Nos Sages : « émek » – du dessein « profond » qu'Hachem avait annoncé à Avraham à l'alliance entre les morceaux : « <he>גֵּר יִהְיֶה זַרְעֲךָ</he> » <tr>– « ta descendance sera étrangère »</tr>. La petite mission de Yossef était le début du chemin d'Israël vers l'Égypte – et vers la délivrance. 🌄",
+    "c": 0
+   },
+   {
+    "q": "« L'homme » a dit à Yossef : « Ils sont partis d'ici, car je les ai entendus dire : allons à Dotan ». Quelle allusion dans le nom « Dotaïna », selon nos Sages ?",
+    "opts": [
+     "Ils étaient allés prier dans un lieu saint",
+     "Ils avaient décidé de rentrer à la maison",
+     "Ils cherchaient des « datot » – des prétextes pour le condamner"
+    ],
+    "a": "Ils cherchaient des « datot » – des prétextes juridiques pour le condamner",
+    "x": "« Ils sont partis d'ici » – ils se sont éloignés de la fraternité. « Dotaïna » – ils cherchent des « datot », des arguments de loi, pour te faire du mal. Une allusion pour avertir Yossef… mais il y est allé quand même – parce que son père l'avait envoyé.",
+    "c": 2
+   },
+   {
+    "q": "Le Midrach explique que les frères ont trempé la tunique justement dans le sang d'un chevreau – « mesure pour mesure ». Pour quoi ?",
+    "opts": [
+     "Yaakov avait gardé des chèvres 20 ans chez Lavan",
+     "Yaakov avait trompé son père avec des peaux de chevreaux",
+     "Essav chassait les chèvres sauvages"
+    ],
+    "a": "Yaakov avait « trompé » son père avec les peaux de chevreaux",
+    "x": "Quand Yaakov a reçu les bénédictions, Rivka l'avait couvert de peaux de chevreaux. Maintenant, le sang d'un chevreau le trompe lui-même. Et Rachi ajoute une raison simple : le sang du bouc ressemble à celui de l'homme.",
+    "c": 1
+   },
+   {
+    "q": "Yossef était très beau – alors pourquoi a-t-il été vendu si peu cher ? Qu'explique le Midrach Tan'houma ?",
+    "opts": [
+     "Les frères étaient pressés et n'ont pas négocié",
+     "Les acheteurs le croyaient malade",
+     "La peur l'avait rendu pâle et sans éclat"
+    ],
+    "a": "À cause de la peur dans le puits – son visage était devenu verdâtre et avait perdu son éclat",
+    "x": "La peur dans le puits était si grande que l'éclat de Yossef avait disparu et son visage était devenu verdâtre – les marchands ne l'ont pas estimé à sa valeur. Et le Midrach ajoute : avec cet argent, les frères se sont acheté des chaussures. 😔",
+    "c": 2
+   },
+   {
+    "q": "« Il refusa d'être consolé » – Yaakov n'arrivait pas à se consoler pour Yossef. Quelle est l'explication de nos Sages ?",
+    "opts": [
+     "La tunique lui rappelait Yossef chaque jour",
+     "Il n'avait pas pu enterrer Yossef lui-même",
+     "Un mort s'oublie – mais Yossef était vivant"
+    ],
+    "a": "Un mort finit par être oublié du cœur – mais Yossef était vivant, donc il n'était pas oublié",
+    "x": "Hachem a décrété qu'avec le temps, un défunt s'efface du cœur – pour qu'on puisse continuer à vivre. Mais Yossef était en vie ! Ce décret ne s'appliquait donc pas, et Yaakov ne l'a pas oublié un seul instant. 💙",
+    "c": 2
+   },
+   {
+    "q": "« Yéhouda descendit de chez ses frères » – le 'Hizkouni ajoute une raison au départ de Yéhouda. Laquelle ?",
+    "opts": [
+     "Il voulait s'enrichir dans le commerce",
+     "Il ne supportait pas de voir la douleur de son père",
+     "Il se disputait avec Réouven sur l'aînesse"
+    ],
+    "a": "Il ne pouvait pas supporter de voir la douleur de son père",
+    "x": "Les frères ont accusé Yéhouda : si tu avais dit de ramener Yossef – nous t'aurions écouté. Et le 'Hizkouni ajoute : Yéhouda ne pouvait plus regarder son père pleurer chaque jour. 💔 Quand on se sent coupable – il est dur de rester face à celui qui souffre.",
+    "c": 1
+   },
+   {
+    "q": "Rachi : quand Yossef a réussi chez Potifar, il a commencé à soigner sa coiffure. Qu'a dit Hachem ?",
+    "opts": [
+     "« Ton père est en deuil – et toi, tu te coiffes ?! »",
+     "« Retourne tout de suite en Canaan ! »",
+     "« Ne fais pas confiance à Potifar ! »"
+    ],
+    "a": "« Ton père est en deuil – et toi, tu te coiffes ?! »",
+    "x": "Hachem a dit : ton père est assis et pleure pour toi, et toi, tu t'occupes de ta beauté ? Et il lui a envoyé une épreuve difficile. 💡 Même quand tout va bien pour nous – on n'oublie pas celui qui souffre à cause de nous.",
+    "c": 0
+   },
+   {
+    "q": "« Yaakov s'installa » – après Essav, Lavan, la mort de Ra'hel et Chekhem, Yaakov voulait enfin vivre dans la tranquillité. Que disent nos Sages d'une telle demande de la part d'un tsadik ?",
+    "opts": [
+     "On ne trouve la paix qu'en Erets Israël",
+     "Leur tranquillité est réservée au monde futur",
+     "La paix ne vient qu'après avoir marié tous ses enfants"
+    ],
+    "a": "Les tsadikim n'ont pas la tranquillité dans ce monde – elle leur est réservée pour le monde futur",
+    "x": "Nos Sages : « Ne suffit-il pas aux justes ce qui leur est préparé dans le monde futur, qu'ils demandent aussi la tranquillité dans ce monde ? » Ce monde est un lieu de travail et d'épreuves – et c'est justement par elles que le tsadik grandit. Et aussitôt commence l'épreuve la plus dure : la perte de Yossef. 💎",
+    "c": 1
+   },
+   {
+    "q": "« Nous verrons ce que deviendront ses rêves » – Rachi dit que la fin de ce verset n'a pas été dite par les frères. Qui l'a dite, et que signifie-t-elle ?",
+    "opts": [
+     "Réouven, qui voulait sauver Yossef",
+     "Yossef lui-même, du fond du puits",
+     "L'esprit saint : « Nous verrons quelle parole s'accomplira »"
+    ],
+    "a": "L'esprit saint : « Nous verrons quelle parole s'accomplira – la vôtre ou la Mienne »",
+    "x": "Les frères disaient : tuons-le et voyons ce que deviendront ses rêves. Et l'esprit saint répond : nous verrons quelle parole se réalisera ! 👑 Les hommes peuvent faire des plans, mais à la fin – seul le plan d'Hachem s'accomplit.",
+    "c": 2
+   },
+   {
+    "q": "Les frères ont enlevé à Yossef deux tuniques – la tunique rayée et un autre vêtement. Le Kli Yakar explique pourquoi il portait les deux. Quelle est l'explication ?",
+    "opts": [
+     "Il la portait dessous pour la cacher à ses frères",
+     "Il avait froid la nuit et portait deux tuniques",
+     "Son père lui avait demandé de la protéger"
+    ],
+    "a": "Yossef portait la tunique rayée sous son vêtement ordinaire – pour la cacher à ses frères",
+    "x": "Yossef savait que la tunique spéciale éveillait la jalousie – alors en allant vers ses frères, il l'a cachée sous un vêtement ordinaire. Quelle délicatesse ! 💙 (Le Or Ha'haïm explique autrement : dans leur colère, les frères lui ont arraché aussi le vêtement de dessous.)",
+    "c": 0
+   },
+   {
+    "q": "Rachi : Yossef a été puni « mesure pour mesure » pour ce qu'il avait raconté à son père sur ses frères. Il disait qu'ils appelaient les fils des servantes « esclaves » – qu'en est-il résulté pour lui ?",
+    "opts": [
+     "Il a lui-même été vendu comme esclave",
+     "Il a été jeté dans un puits vide",
+     "Il a été oublié en prison"
+    ],
+    "a": "Il a lui-même été vendu comme esclave",
+    "x": "« <he>לְעֶבֶד נִמְכַּר יוֹסֵף</he> » <tr>– « Yossef fut vendu comme esclave »</tr>. Yossef pensait dire la vérité, mais ses paroles sur ses frères lui ont fait goûter lui-même ce dont il les accusait. 💡 Avant de dire du mal des autres – mieux vaut réfléchir deux fois.",
+    "c": 0
+   },
+   {
+    "q": "Le Talmud de Jérusalem relie la vente de Yossef à une mitsva que nous pratiquons encore aujourd'hui. Laquelle ?",
+    "opts": [
+     "Le demi-chékel",
+     "Le maasser (dîme de l'argent)",
+     "Le pidyon haben (rachat du premier-né)"
+    ],
+    "a": "Le pidyon haben – 5 sela'im, soit 20 pièces d'argent",
+    "x": "Les frères ont vendu l'aîné de Ra'hel pour vingt pièces d'argent – c'est pourquoi chaque père rachète son fils aîné avec cinq sela'im, soit exactement vingt pièces. 🕊️ Chaque pidyon haben nous rappelle la douleur de la vente de Yossef.",
+    "c": 2
+   },
+   {
+    "q": "Rachi rapporte que Yaakov avait reçu un « signe » d'Hachem, c'est pourquoi il était si inquiet à la disparition de Yossef. Quel était ce signe ?",
+    "opts": [
+     "Si aucun de ses fils ne mourait – pas de Guéhinam",
+     "S'il bâtissait un autel partout – Yossef reviendrait",
+     "S'il priait pour eux chaque jour – tous seraient protégés"
+    ],
+    "a": "Si aucun de ses fils ne mourait de son vivant – il était assuré de ne pas voir le Guéhinam",
+    "x": "« <he>כִּי אֵרֵד אֶל בְּנִי אָבֵל שְׁאֹלָה</he> » <tr>– « je descendrai en deuil vers mon fils dans la tombe »</tr> – Yaakov croyait Yossef mort, et craignait donc que la promesse soit perdue. Car ses fils – les tribus – sont l'œuvre de toute sa vie, la base du peuple d'Israël. 🏛️",
+    "c": 0
+   },
+   {
+    "q": "Qu'est-ce qui a aidé Yossef à tenir au moment le plus dur de l'épreuve chez Potifar, selon Rachi ?",
+    "opts": [
+     "La voix d'un ange venue du ciel",
+     "Le souvenir de ses rêves",
+     "L'image du visage de son père"
+    ],
+    "a": "L'image du visage de son père lui est apparue à la fenêtre",
+    "x": "Rachi : l'image du visage de Yaakov est apparue à Yossef – et lui a rappelé qui il était et de quelle maison il venait. 💙 Quand c'est difficile – penser « qu'auraient dit papa et maman ? » peut donner la force de faire ce qui est juste.",
+    "c": 2
+   },
+   {
+    "q": "Les Baalé Hatossafot (Daat Zekénim) : grâce à un seul mot de l'histoire de Yossef – la mer Rouge s'est ouverte. Lequel ?",
+    "opts": [
+     "« Vayanos » – « la mer vit et s'enfuit »",
+     "« Vayévk » – quand Yaakov l'a pleuré",
+     "« Vayémaèn » – quand il a refusé"
+    ],
+    "a": "« Vayanos » (il s'enfuit) – « la mer vit et s'enfuit »",
+    "x": "Yossef « <he>וַיָּנָס וַיֵּצֵא הַחוּצָה</he> » <tr>– « s'enfuit et sortit »</tr> pour ne pas fauter. Des siècles plus tard, quand les enfants d'Israël sont arrivés à la mer – « <he>הַיָּם רָאָה וַיָּנֹס</he> » <tr>– « la mer vit et s'enfuit »</tr> : qu'a-t-elle vu ? Le cercueil de Yossef ! 🌊 Un seul acte de sainteté peut sauver des générations entières.",
+    "c": 0
+   },
+   {
+    "q": "Mochav Zekénim : comment Yossef a-t-il su que le rêve de l'échanson était bon – et celui du boulanger mauvais ?",
+    "opts": [
+     "L'échanson était juste et le boulanger méchant",
+     "La vigne a des racines et dure – la pâtisserie non",
+     "Le boulanger a raconté son rêve sans sourire"
+    ],
+    "a": "La vigne a des racines et dure – une pâtisserie ne dure pas",
+    "x": "L'échanson a vu une vigne – une plante vivante avec des racines, qui se renouvelle et se renforce. Le boulanger a vu des pâtisseries – qui, rangées dans une réserve, moisissent et s'abîment. Yossef a compris : l'un se relèvera, l'autre non. 🍇🍞 Yossef ne devinait pas – il écoutait attentivement chaque détail.",
+    "c": 1
+   },
+   {
+    "q": "Yossef a demandé à l'échanson : « Souviens-toi de moi… et rappelle-moi au souvenir de Pharaon ». Mais l'échanson l'a oublié. Pourquoi, selon nos Sages, Hachem a-t-Il provoqué cet oubli ?",
+    "opts": [
+     "Il n'avait pas offert de cadeau à l'échanson",
+     "L'échanson avait peur de Pharaon",
+     "Il a demandé l'aide d'un homme, deux fois – deux ans de plus"
+    ],
+    "a": "Parce que Yossef avait mis sa confiance dans un homme – et doublement ; il est donc resté deux ans de plus en prison",
+    "x": "Yossef était un tsadik d'un très haut niveau de émouna – il devait n'avoir confiance qu'en Hachem. Mais à un moment, il a demandé l'aide d'un homme, et deux fois : « <he>זְכַרְתַּנִי... וְהִזְכַּרְתַּנִי</he> ». Alors – deux ans de plus en prison, un pour chaque demande. 💎 Imaginez Yossef, jour après jour, attendant qu'on vienne le libérer… et personne ne vient. Mais c'est justement pendant ces années qu'il a appris la leçon la plus importante : le salut vient d'Hachem seul – au bon moment. Et nous ? On a le droit de faire des efforts, mais le cœur doit faire confiance à Hachem seul. 🙏",
+    "c": 2
+   }
+  ]
+ }
+}
