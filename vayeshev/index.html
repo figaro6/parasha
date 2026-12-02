@@ -196,7 +196,7 @@ for(var i=0;i<20;i++){var n=document.createElement('i');n.textContent=e[i%e.leng
 n.style.left=Math.random()*100+'%';n.style.fontSize=(20+Math.random()*18)+'px';
 n.style.animationDuration=(12+Math.random()*10)+'s';n.style.animationDelay=(-Math.random()*20)+'s';s.appendChild(n);}})();
 
-// ---- music: original Hanukkah nigun, composed for this page ----
+// ---- music: Hanukkah song supplied by the page owner (rights confirmed by him) ----
 var au=new Audio('music.mp3');au.loop=true;au.preload='auto';au.volume=0.9;
 function mark(on){playing=on;mb.className=on?'on':'';mb.textContent=lab()}
 function startMusic(){var p;try{p=au.play()}catch(x){return Promise.reject(x)}
