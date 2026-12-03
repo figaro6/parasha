@@ -430,14 +430,14 @@
     "c": 0
    },
    {
-    "q": "ה\"איש\" אמר ליוסף: \"נסעו מזה, כי שמעתי אמרים נלכה דתינה\". מה רמז בשם \"דותינה\", לפי חז\"ל?",
+    "q": "\"ויבך אותו אביו\" – רש\"י אומר שיצחק בכה עם יעקב, אבל לא התאבל על יוסף. למה?",
     "opts": [
-     "שהם הלכו להתפלל במקום קדוש",
-     "שהם החליטו לחזור הביתה",
-     "שהם מחפשים \"דתות\" – נימוקים להמיתו"
+     "כי לא ראה את הכתונת בעיניו",
+     "כי האבלות נמשכת רק שבעה ימים",
+     "כי ידע שיוסף חי – ובכה על צערו של יעקב"
     ],
-    "a": "שהם מחפשים \"דתות\" – נימוקים לפי הדין כדי להמיתו",
-    "x": "\"נסעו מזה\" – התרחקו מן האחווה. \"דותינה\" – הם מחפשים \"דתות\", טענות משפטיות, כדי לפגוע בך. רמז ליוסף להיזהר… אבל הוא בכל זאת הלך – כי אבא שלח אותו.",
+    "a": "כי ידע שיוסף חי – ובכה רק בגלל הצער של יעקב",
+    "x": "רש\"י: יצחק ידע שיוסף בחיים, ולכן לא נהג אבלות. אבל כשראה את בנו יעקב שבור מצער – בכה איתו. 💙 גם כשאנחנו יודעים שהכול יסתדר, אפשר וצריך להשתתף בכאב של מי שסובל.",
     "c": 2
    },
    {
@@ -584,15 +584,9 @@
     "c": 0
    },
    {
-    "q": "מושב זקנים: איך ידע יוסף שחלום שר המשקים טוב – וחלום שר האופים רע?",
-    "opts": [
-     "שר המשקים היה צדיק ושר האופים רשע",
-     "לגפן יש שורש וקיום – ולמאפה אין",
-     "שר האופים סיפר את החלום בלי לחייך"
-    ],
-    "a": "לגפן יש שורש וקיום בארץ – ולמאפה אין קיום",
-    "x": "שר המשקים ראה גפן – צמח חי עם שורשים, שמתחדש ומתחזק. שר האופים ראה מאפה – דבר שאם שמים אותו במחסן, מתעפש ומתקלקל. יוסף הבין: האחד יקום, השני לא. 🍇🍞 יוסף לא ניחש – הוא הקשיב היטב לפרטים.",
-    "c": 1
+    "q": "חידה מפי ר' אלעזר מאדאר (מתוך \"בית נאמן\"): היכן בפרשה יש שלוש מילים רצופות – הראשונה בלשון עבר, השנייה בהווה והשלישית בעתיד?",
+    "a": "\"כי שמעתי אומרים נלכה דותינה\" – שמעתי (עבר), אומרים (הווה), נלכה (עתיד)",
+    "x": "\"<he>כִּי שָׁמַעְתִּי אֹמְרִים נֵלְכָה דֹּתָיְנָה</he>\" – כך אמר ה\"איש\" ליוסף כשחיפש את אחיו. שלוש מילים רצופות: \"שמעתי\" – עבר, \"אומרים\" – הווה, \"נלכה\" – עתיד. 🧩 כל הזמנים במשפט אחד קצר! חידה שמלמדת אותנו לקרוא את התורה לאט – בכל מילה מסתתר אוצר."
    },
    {
     "q": "יוסף ביקש משר המשקים: \"כי אם זכרתני אתך... והזכרתני אל פרעה\". אבל שר המשקים שכח אותו. למה, לפי חז\"ל, גרם הקב\"ה לשכחה הזאת?",
@@ -1018,14 +1012,14 @@
     "c": 0
    },
    {
-    "q": "« L'homme » a dit à Yossef : « Ils sont partis d'ici, car je les ai entendus dire : allons à Dotan ». Quelle allusion dans le nom « Dotaïna », selon nos Sages ?",
+    "q": "« Son père le pleura » – Rachi dit que Yits'hak pleurait avec Yaakov, mais ne portait pas le deuil de Yossef. Pourquoi ?",
     "opts": [
-     "Ils étaient allés prier dans un lieu saint",
-     "Ils avaient décidé de rentrer à la maison",
-     "Ils cherchaient des « datot » – des prétextes pour le condamner"
+     "Il n'avait pas vu la tunique de ses yeux",
+     "Le deuil ne dure que sept jours",
+     "Il savait Yossef vivant – il pleurait la peine de Yaakov"
     ],
-    "a": "Ils cherchaient des « datot » – des prétextes juridiques pour le condamner",
-    "x": "« Ils sont partis d'ici » – ils se sont éloignés de la fraternité. « Dotaïna » – ils cherchent des « datot », des arguments de loi, pour te faire du mal. Une allusion pour avertir Yossef… mais il y est allé quand même – parce que son père l'avait envoyé.",
+    "a": "Parce qu'il savait que Yossef était vivant – il pleurait seulement à cause de la peine de Yaakov",
+    "x": "Rachi : Yits'hak savait que Yossef était en vie, il n'a donc pas porté le deuil. Mais en voyant son fils Yaakov brisé de chagrin – il a pleuré avec lui. 💙 Même quand on sait que tout finira bien, on peut et on doit partager la douleur de celui qui souffre.",
     "c": 2
    },
    {
@@ -1172,15 +1166,9 @@
     "c": 0
    },
    {
-    "q": "Mochav Zekénim : comment Yossef a-t-il su que le rêve de l'échanson était bon – et celui du boulanger mauvais ?",
-    "opts": [
-     "L'échanson était juste et le boulanger méchant",
-     "La vigne a des racines et dure – la pâtisserie non",
-     "Le boulanger a raconté son rêve sans sourire"
-    ],
-    "a": "La vigne a des racines et dure – une pâtisserie ne dure pas",
-    "x": "L'échanson a vu une vigne – une plante vivante avec des racines, qui se renouvelle et se renforce. Le boulanger a vu des pâtisseries – qui, rangées dans une réserve, moisissent et s'abîment. Yossef a compris : l'un se relèvera, l'autre non. 🍇🍞 Yossef ne devinait pas – il écoutait attentivement chaque détail.",
-    "c": 1
+    "q": "Énigme de Rav Elazar Madar (tirée de « Beit Neéman ») : où se trouvent dans la paracha trois mots consécutifs – le premier au passé, le deuxième au présent et le troisième au futur ?",
+    "a": "« Ki chamati omrim nelkha Dotaïna » – chamati (passé), omrim (présent), nelkha (futur)",
+    "x": "« <he>כִּי שָׁמַעְתִּי אֹמְרִים נֵלְכָה דֹּתָיְנָה</he> » <tr>– « car j'ai entendu (passé) qu'ils disent (présent) : allons (futur) à Dotan »</tr> – c'est ce que « l'homme » a dit à Yossef qui cherchait ses frères. Trois mots à la suite : passé, présent, futur. 🧩 Tous les temps dans une seule petite phrase ! Une énigme qui nous apprend à lire la Torah lentement – chaque mot cache un trésor."
    },
    {
     "q": "Yossef a demandé à l'échanson : « Souviens-toi de moi… et rappelle-moi au souvenir de Pharaon ». Mais l'échanson l'a oublié. Pourquoi, selon nos Sages, Hachem a-t-Il provoqué cet oubli ?",
