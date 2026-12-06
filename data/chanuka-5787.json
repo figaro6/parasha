@@ -1,0 +1,1406 @@
+{
+ "series": "🕎",
+ "slug": "chanuka",
+ "date": "2026-12-06",
+ "print_mc": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  8,
+  10,
+  13,
+  15,
+  17,
+  26,
+  35,
+  46
+ ],
+ "year_he": "ה'תשפ\"ז",
+ "year": "5787",
+ "he": {
+  "parasha": "חנוכה",
+  "kicker": "חידון לערב הדלקת נרות",
+  "title": "נרות של <em>גבורה</em>!",
+  "emoji": "🕎 🔥 ✨ ⚔️ 🛡️ 📜 🎶 🌟 💪 🍩",
+  "sub": "50 שאלות · 5 שלבים · ובקובץ ה־PDF: עוד 20 שאלות בונוס לתותחים 🔥",
+  "how": [
+   "אבא או אמא מקריאים את השאלה, והילדים עונים לפי התור – מהקטן לגדול.",
+   "בכל שלב השאלות קצת יותר קשות. כל שלב שווה יותר נקודות!",
+   "הקטנים יכולים לנסות גם שאלות של הגדולים – ואפשר לתת להם רמז 😉",
+   "בסוף סופרים נקודות – והאלוף בוחר מי מקבל את הסופגנייה הראשונה! 🍩"
+  ],
+  "levels": [
+   {
+    "name": "ניצנים",
+    "age": "לקטנטנים (גילאי 5–6) · נקודה אחת לכל תשובה"
+   },
+   {
+    "name": "חוקרים צעירים",
+    "age": "גילאי 6–7 · 2 נקודות לכל תשובה"
+   },
+   {
+    "name": "בלשי החג",
+    "age": "גילאי 7–8 · 3 נקודות לכל תשובה"
+   },
+   {
+    "name": "חכמי החנוכה",
+    "age": "גילאי 8–9 · 4 נקודות לכל תשובה"
+   },
+   {
+    "name": "אלופי האור",
+    "age": "גילאי 9–10 · 5 נקודות לכל תשובה"
+   }
+  ],
+  "bye": "חנוכה שמח! 🕎🍩",
+  "questions": [
+   {
+    "q": "לאיזה כפר קטן עזב מתתיהו את ירושלים, יחד עם בניו?",
+    "opts": [
+     "מודיעין",
+     "חברון",
+     "בית לחם"
+    ],
+    "a": "למודיעין",
+    "x": "כשהיוונים חיללו את בית המקדש, מתתיהו לא יכול היה להישאר בירושלים ולראות את זה. הוא עבר עם בניו לכפר הקטן מודיעין, בהרי יהודה – ודווקא משם, מכפר קטן, התחיל האור הגדול. 🕯️",
+    "c": 0
+   },
+   {
+    "q": "למה נוהגים לאכול בחנוכה סופגניות ולביבות מטוגנות בשמן?",
+    "opts": [
+     "כי בחורף צריך אוכל חם",
+     "זכר לנס שהיה בשמן",
+     "כי כך אכלו החיילים במערות"
+    ],
+    "a": "זכר לנס שהיה בשמן של המנורה",
+    "x": "כל ביס בסופגנייה מזכיר לנו את הנס! 🍩 ויש גם שנוהגים לאכול בחנוכה מאכלי חלב.",
+    "c": 1
+   },
+   {
+    "q": "כמה בנים היו למתתיהו?",
+    "opts": [
+     "3",
+     "12",
+     "5"
+    ],
+    "a": "חמישה",
+    "x": "יוחנן, שמעון, יהודה, אלעזר ויונתן – חמישה אחים גיבורים וצדיקים, שעמדו יחד לצד אביהם. 💪",
+    "c": 2
+   },
+   {
+    "q": "מתתיהו קרא לכל מי שהתורה יקרה לו להצטרף אליו. מה הוא קרא?",
+    "opts": [
+     "\"קומו ונלכה!\"",
+     "\"מי לה' אליי!\"",
+     "\"חזק ואמץ!\""
+    ],
+    "a": "\"מי לה' אליי!\"",
+    "x": "קריאה קצרה וחזקה: מי שאוהב את ה' ואת התורה – שיבוא איתי! מאז, הקריאה הזאת היא סמל לגבורה יהודית. 📣",
+    "c": 1
+   },
+   {
+    "q": "כמה נרות מדליקים בלילה הראשון של חנוכה (מלבד השמש)?",
+    "opts": [
+     "1",
+     "2",
+     "3"
+    ],
+    "a": "נר אחד",
+    "x": "בלילה הראשון – נר אחד, ובכל לילה מוסיפים עוד נר, והאור הולך ומתגבר. ✨",
+    "c": 0
+   },
+   {
+    "q": "מה עשו היוונים לכל השמן שהיה בבית המקדש?",
+    "opts": [
+     "שפכו אותו לנהר",
+     "לקחו אותו לארמון המלך",
+     "פתחו את הכדים וטימאו אותו"
+    ],
+    "a": "פתחו את הכדים וטימאו אותו",
+    "x": "היוונים ידעו שאת המנורה מדליקים רק בשמן טהור. הם לא שברו את הכדים – אלא פתחו אותם וטימאו את השמן בכוונה, כדי שלא יוכלו להדליק את המנורה בקדושה.",
+    "c": 2
+   },
+   {
+    "q": "כמה ימים דלקה המנורה בנס?",
+    "opts": [
+     "7",
+     "8",
+     "10"
+    ],
+    "a": "שמונה ימים",
+    "x": "לכן אנחנו מדליקים נרות חנוכה שמונה ימים – נר נוסף בכל ערב, והאור הולך וגדל! 🕎",
+    "c": 1
+   },
+   {
+    "q": "איזו תוספת מיוחדת אומרים בחנוכה בתפילת העמידה ובברכת המזון?",
+    "opts": [
+     "\"יעלה ויבוא\"",
+     "\"עננו\"",
+     "\"על הניסים\""
+    ],
+    "a": "\"על הניסים\"",
+    "x": "ב\"על הניסים\" אנחנו מודים לה' על הניסים והגבורות שעשה לאבותינו. כדאי להתפלל מתוך סידור – כדי לא לשכוח! 📖",
+    "c": 2
+   },
+   {
+    "q": "באיזה תאריך חנכו החשמונאים את המזבח החדש?",
+    "opts": [
+     "ט\"ו בשבט",
+     "א' בניסן",
+     "כ\"ה בכסלו"
+    ],
+    "a": "כ\"ה בכסלו",
+    "x": "בדיוק באותו תאריך שבו היוונים טימאו את בית המקדש כמה שנים קודם – ועכשיו הכול התהפך לטובה! 🙌",
+    "c": 2
+   },
+   {
+    "q": "האם ילד יכול להדליק נרות חנוכה לבד?",
+    "opts": [
+     "כן, בכל מקום שירצה",
+     "רק בהשגחה של מבוגר",
+     "רק אם הוא מעל גיל 13"
+    ],
+    "a": "רק בהשגחה של מבוגר",
+    "x": "מצווה חשובה – אבל גם בטיחות! מדליקים רק בתוך חנוכייה, על משטח שלא נדלק, רחוק מווילונות, ולא משאירים נרות דולקים בלי השגחה. 🧯",
+    "c": 1
+   },
+   {
+    "q": "היוונים אסרו לקדש את החודש. מה הם עשו כדי שהחכמים לא יוכלו לצאת ולקדש אותו?",
+    "opts": [
+     "הציבו שומרים בראשי ההרים ובדרכים",
+     "שרפו את כל לוחות השנה",
+     "סגרו את שערי ירושלים בלילה"
+    ],
+    "a": "הציבו שומרים בראשי ההרים ובדרכים",
+    "x": "הם רצו לבלבל את הלוח העברי – כדי שלא יהיו ראש חודש וחגים! אבל החכמים המשיכו לחשב את הזמנים בסתר, ומסרו אותם מדור לדור. 🌙",
+    "c": 0
+   },
+   {
+    "q": "באיזה צד של הפתח מניחים את החנוכייה, ולמה?",
+    "opts": [
+     "מימין – ליד המזוזה",
+     "באמצע הפתח",
+     "משמאל – והמזוזה מימין"
+    ],
+    "a": "משמאל לנכנס – כך המזוזה מימין והנרות משמאל",
+    "x": "כשנכנסים ויוצאים – מוקפים במצוות מכל הצדדים! 🚪 גם מי שמדליק בתוך הבית מניח את החנוכייה בטפח הסמוך לפתח.",
+    "c": 2
+   },
+   {
+    "q": "היוונים רצו שהחקלאים יכתבו על קרני השור \"אין לנו חלק באלוקי ישראל\". מה עשו היהודים?",
+    "opts": [
+     "כתבו – אבל בסתר מחקו",
+     "מכרו את השוורים וחרשו בידיים",
+     "הפסיקו לגמרי לעבוד בשדה"
+    ],
+    "a": "מכרו את השוורים – וחרשו את השדות בידיים",
+    "x": "השור היה כלי העבודה הכי חשוב של החקלאי! אבל היהודים העדיפו עבודה קשה בידיים – ובלבד שלא להכריז דבר כזה נורא. 💪",
+    "c": 1
+   },
+   {
+    "q": "אלעזר הזקן, בן 90, נדרש לאכול מאכלים אסורים. היוונים אמרו לו: רק תעמיד פנים שאתה אוכל. מה הוא עשה?",
+    "opts": [
+     "סירב בתוקף – כדי לא להטעות את הצעירים",
+     "הסכים, וחזר בתשובה למחרת",
+     "ברח בלילה למצרים"
+    ],
+    "a": "סירב בתוקף – כדי לא להטעות את הצעירים",
+    "x": "אלעזר אמר: אם אני, הזקן, אעמיד פנים – הצעירים יחשבו שמותר לעזוב את התורה. הוא מסר את נפשו כדי ללמד את כולם נאמנות אמיתית. 💎",
+    "c": 0
+   },
+   {
+    "q": "האם גם נשים חייבות בהדלקת נרות חנוכה? למה?",
+    "opts": [
+     "לא – רק הגברים חייבים",
+     "כן – כי גם הן היו באותו הנס",
+     "רק אם אין גבר בבית"
+    ],
+    "a": "כן – כי גם הן היו באותו הנס",
+    "x": "גזירות היוונים חלו גם על הנשים, שלא ישמרו תורה ומצוות – ולכן גם הן חייבות. כשהבעל מדליק, הוא מוציא את כל בני הבית ידי חובה. 💙",
+    "c": 1
+   },
+   {
+    "q": "חנה דיברה עם בנה הקטן מול המלך. באיזו שפה דיברה, כדי שהמלך לא יבין?",
+    "opts": [
+     "ביוונית",
+     "בלשון הקודש",
+     "בלחישה בלי מילים"
+    ],
+    "a": "בלשון הקודש",
+    "x": "המלך חשב שהיא משכנעת את הילד להיכנע – אבל היא חיזקה אותו בלשון הקודש, שהמלך לא הבין! 💙",
+    "c": 1
+   },
+   {
+    "q": "המלך זרק את הטבעת שלו על הרצפה, וביקש מהילד הקטן רק להרים אותה. למה הילד סירב?",
+    "opts": [
+     "כי הטבעת הייתה כבדה מדי",
+     "כי פחד שיאשימו אותו בגניבה",
+     "כדי שלא יחשבו שהוא משתחווה למלך"
+    ],
+    "a": "כדי שאף אחד לא יחשוב שהוא משתחווה למלך",
+    "x": "כולם היו רואים את הילד מתכופף מול המלך – וחושבים שהוא משתחווה לו! הילד החכם הבין מיד את התרגיל. 🧠",
+    "c": 2
+   },
+   {
+    "q": "באיזה שמן הכי מהודר להדליק נרות חנוכה?",
+    "opts": [
+     "שמן קנולה",
+     "שמן זית",
+     "שמן מבושם"
+    ],
+    "a": "שמן זית",
+    "x": "כל השמנים כשרים, אבל שמן זית הוא \"מצווה מן המובחר\": האור שלו צלול ביותר, והנס עצמו נעשה בשמן זית. 🫒",
+    "c": 1
+   },
+   {
+    "q": "אחרי שיהודה המכבי ניצח את אפולוניוס – מה הוא לקח ממנו?",
+    "opts": [
+     "את החרב שלו",
+     "את הסוס שלו",
+     "את הכתר שלו"
+    ],
+    "a": "את החרב שלו",
+    "x": "יהודה לקח את החרב של אפולוניוס ונלחם בה בכל המלחמות שאחר כך – כסמל לישועה שה' שלח לעמו. ⚔️",
+    "c": 0
+   },
+   {
+    "q": "מתי מדליקים נרות חנוכה, לפי מנהג הספרדים?",
+    "opts": [
+     "בחצות היום",
+     "מיד כשמתעוררים בבוקר",
+     "בצאת הכוכבים"
+    ],
+    "a": "בצאת הכוכבים",
+    "x": "בסביבות השעה חמש אחר הצהריים. מי שלא הספיק – יכול להדליק עם ברכה כל הלילה, עד עלות השחר. אבל עדיף מוקדם ככל האפשר! ⭐",
+    "c": 2
+   },
+   {
+    "q": "המלך היווני קרא לעצמו \"אפיפנס\" – \"המפואר\". איך כינו אותו העם בסתר?",
+    "opts": [
+     "\"הקטן\" – בגלל קומתו",
+     "\"הכועס\" – כי תמיד צעק",
+     "\"אפימאנס\" – המשוגע"
+    ],
+    "a": "\"אפימאנס\" – המשוגע",
+    "x": "הוא חשב שהוא נהדר ומפואר – אבל העם הבין שמי שנלחם בה' ובתורה הוא בעצם… משוגע! 😄",
+    "c": 2
+   },
+   {
+    "q": "מותר לקרוא ספר לאור נרות החנוכה?",
+    "opts": [
+     "לא – אסור להשתמש באורם",
+     "כן – אם זה ספר קודש",
+     "כן – רק בלילה הראשון"
+    ],
+    "a": "לא – אסור להשתמש באורם, אפילו ללמוד תורה",
+    "x": "הנרות הם כמו מנורת בית המקדש – רק לפרסום הנס, לא לשימוש. בשביל זה מדליקים את ה\"שמש\", ומניחים אותו גבוה יותר: אם משתמשים באור – זה יהיה באורו. 🕯️",
+    "c": 0
+   },
+   {
+    "q": "השם \"מכבי\" הוא ראשי תיבות של פסוק. איזה?",
+    "opts": [
+     "\"מי כמוכה באלים ה'\"",
+     "\"מגן כל בוטחים בו\"",
+     "\"מלך כל בני ישראל\""
+    ],
+    "a": "\"מי כמוכה באלים ה'\"",
+    "x": "מ־כ־ב־י: \"<he>מִי כָמֹכָה בָּאֵלִם ה'</he>\" – מתוך שירת הים. יהודה הזכיר לכולם שהכוח האמיתי הוא של ה'. ✨",
+    "c": 0
+   },
+   {
+    "q": "המפקד גורגיאס יצא בלילה להפתיע את מחנה החשמונאים בהרים. מה הוא מצא כשהגיע?",
+    "opts": [
+     "את יהודה ישן באוהלו",
+     "מחנה מלא לוחמים שחיכו לו",
+     "מחנה ריק – וחשב שהיהודים ברחו"
+    ],
+    "a": "מחנה ריק – וחשב בשמחה שהיהודים ברחו",
+    "x": "יהודה גילה את התוכנית, פינה את המחנה בשקט – והגיע בדיוק אז לשערי המחנה היווני! גורגיאס חשב שניצח… ובאותו זמן הפסיד. 😉",
+    "c": 2
+   },
+   {
+    "q": "בלילה השני מוסיפים נר שמאלה מהנר הראשון. איזה נר מדליקים קודם?",
+    "opts": [
+     "את הנר החדש – השמאלי",
+     "את הנר הימני – של אתמול",
+     "לא משנה, מתחילים מהקרוב"
+    ],
+    "a": "את הנר החדש – השמאלי",
+    "x": "תמיד מתחילים מהנר שנוסף הלילה (השמאלי), וממשיכים ימינה. כך מתחילים בכל ערב מה\"חידוש\" – מהנס החדש של אותו יום! (ובכל מקרה, הסדר לא מעכב.)",
+    "c": 0
+   },
+   {
+    "q": "מה הראו היוונים לפילים, כדי לעורר בהם זעם לפני הקרב?",
+    "opts": [
+     "אש בוערת על המגדלים",
+     "יין אדום ומיץ ענבים ותותים",
+     "ערימות של תבואה"
+    ],
+    "a": "יין אדום ומיץ ענבים ותותים",
+    "x": "הצבע האדום, שנראה כמו דם, היה אמור להרגיז את הפילים ולשלוח אותם בכוח אל הקרב.",
+    "c": 1
+   },
+   {
+    "q": "היוונים ניסו לנצל את השבת ותקפו את היהודים דווקא ביום השבת. מה פסקו מתתיהו ובית דינו?",
+    "opts": [
+     "\"פיקוח נפש דוחה שבת\" – מותר וחובה להילחם",
+     "אסור להילחם – רק להתפלל",
+     "מותר רק לברוח, לא להילחם"
+    ],
+    "a": "\"פיקוח נפש דוחה שבת\" – מותר וחובה להילחם",
+    "x": "התורה ניתנה לחיות בה! כדי להציל חיים מותר – ואף מצווה – להילחם גם בשבת. פסק שהציל את המרד ואת חיי היהודים. ⚖️",
+    "c": 0
+   },
+   {
+    "q": "בערב שבת חנוכה – אילו נרות מדליקים קודם?",
+    "opts": [
+     "נרות שבת – ואחר כך נרות חנוכה",
+     "בערב שבת לא מדליקים נרות חנוכה",
+     "נרות חנוכה – ואחר כך נרות שבת"
+    ],
+    "a": "נרות חנוכה – ואחר כך נרות שבת",
+    "x": "אחרי שמדליקים נרות שבת, השבת כבר נכנסת – ואי אפשר להדליק יותר. לכן מקדימים את נרות חנוכה, כעשרים דקות לפני השקיעה, ומקפידים לשים בהם שמן או נרות גדולים שידלקו זמן רב. 🕯️🕯️",
+    "c": 2
+   },
+   {
+    "q": "בזמן הקרב בבית זכריה, החשמונאים סבלו ממחסור קשה באוכל. למה?",
+    "opts": [
+     "כי הייתה שנת שמיטה",
+     "כי היוונים שרפו את השדות",
+     "כי ארבה אכל את היבול"
+    ],
+    "a": "כי הייתה שנת שמיטה",
+    "x": "בשנת השמיטה הארץ שבתה, ולא זרעו ולא קצרו. היהודים שמרו על המצווה – גם כשזה היה קשה מאוד. 🌾",
+    "c": 0
+   },
+   {
+    "q": "לפחות כמה זמן צריכים הנרות להיות מסוגלים לדלוק בשעת ההדלקה?",
+    "opts": [
+     "חצי שעה",
+     "חמש דקות",
+     "כל הלילה עד הבוקר"
+    ],
+    "a": "חצי שעה",
+    "x": "לכן לא כדאי להדליק בנרות הצבעוניים הדקים, שלפעמים נגמרים מהר – ואז גם הברכה לבטלה וגם לא יוצאים ידי חובה.",
+    "c": 0
+   },
+   {
+    "q": "חז\"ל דורשים את הפסוק \"וחושך על פני תהום\" על אחת המלכויות. על איזו, ולמה?",
+    "opts": [
+     "על מצרים – בגלל מכת החושך",
+     "על בבל – שהחריבה את בית המקדש",
+     "על יוון – שהחשיכה את עיני ישראל בגזרותיה"
+    ],
+    "a": "על יוון – שהחשיכה את עיני ישראל בגזרותיה",
+    "x": "היוונים לא רצו להשמיד את הגוף, כמו המן – אלא לכבות את האור של הנשמה: את התורה והמצוות. לכן הם נקראים \"חושך\" – ולכן התשובה אליהם היא… אור! 🕎",
+    "c": 2
+   },
+   {
+    "q": "בנוסח הספרדים מברכים \"להדליק נר חנוכה\" – בלי המילה \"של\". מה הטעם?",
+    "opts": [
+     "כדי שהברכה תהיה קצרה יותר",
+     "ראשי התיבות נח\"ל – שם קדוש",
+     "כי כך כתוב בתורה"
+    ],
+    "a": "ראשי התיבות נ־ח־ל רומזים לשם קדוש",
+    "x": "ל(הדליק) נ(ר) ח(נוכה) – האותיות נח\"ל, שהן שם קדוש. מי שמוסיף \"של\" מפסיק באמצע. (יש מהאשכנזים שמברכים \"נר של חנוכה\".) כל מילה בברכה – מכוונת! 🔍",
+    "c": 1
+   },
+   {
+    "q": "את המזבח החדש בנו רק מאבנים שלמות, שלא נגע בהן שום כלי ברזל. מה הטעם, לפי חז\"ל?",
+    "opts": [
+     "כי הברזל היה יקר מדי באותה תקופה",
+     "כי ברזל מחליד מהר ליד האש",
+     "הברזל מקצר חיים – והמזבח מאריך חיים"
+    ],
+    "a": "הברזל מקצר את חיי האדם – והמזבח מאריך אותם",
+    "x": "מברזל עושים כלי נשק שמקצרים חיים, ואילו המזבח מביא שלום ומכפר. לא ראוי שמה שמקצר חיים ייגע במה שמאריך חיים! 🕊️",
+    "c": 2
+   },
+   {
+    "q": "ההלכה קובעת \"טומאה הותרה בציבור\" – כשאין ברירה, מותר להדליק גם בשמן שנטמא. אז למה החשמונאים התעקשו על שמן טהור?",
+    "opts": [
+     "כי פחדו מעונש של המלך",
+     "מאהבת המצווה – רצו להתחיל בטהרה מושלמת",
+     "כי השמן הטמא היה מריח רע"
+    ],
+    "a": "מאהבת המצווה – רצו להתחיל את העבודה בטהרה מושלמת",
+    "x": "מבחינת הדין, היה מותר להם! אבל מרוב אהבה ויראת שמים, הם רצו להתחיל את עבודת בית המקדש בטהרה מושלמת – ולכן הדליקו מיד במעט הטהור שהיה להם. ❤️",
+    "c": 1
+   },
+   {
+    "q": "בחנוכה אומרים הלל שלם כל ימי החג – אפילו בפסח לא אומרים הלל שלם בכל הימים! למה?",
+    "opts": [
+     "כי חנוכה חשוב יותר מפסח",
+     "כי בכל יום נוסף נס חדש",
+     "כי בחנוכה אין קריאת התורה"
+    ],
+    "a": "כי בכל יום של חנוכה נוסף נס חדש",
+    "x": "כל ערב השמן דלק עוד יום – נס חדש! ולכן כל יום מקבל הלל שלם בברכה. צריך לומר אותו בכוונה ובשמחה גדולה. 🎉",
+    "c": 1
+   },
+   {
+    "q": "הגמרא מספרת שיוחנן כהן גדול, אביו של מתתיהו, שמע בת קול כשעבד בקודש הקודשים. באיזה יום, ומה היא בישרה?",
+    "opts": [
+     "ביום הכיפורים – שצאצאיו ינצחו את היוונים",
+     "בראש השנה – שהמקדש ייחרב",
+     "בפסח – שמלך יוון ימות במלחמה"
+    ],
+    "a": "ביום הכיפורים – שצאצאיו ינצחו את היוונים",
+    "x": "עוד לפני המלחמה, השמים כבר בישרו את הישועה! וכפי שמובא במפרשים, יוחנן הבין ברוח הקודש מה היוונים יעשו – והכין מראש את מה שיציל את המנורה. ✨",
+    "c": 0
+   },
+   {
+    "q": "גם את בגדי הכהונה שדדו היוונים. כמה בגדים מיוחדים יש לכל כהן רגיל?",
+    "opts": [
+     "2",
+     "4",
+     "6"
+    ],
+    "a": "ארבעה",
+    "x": "ולכהן הגדול – שמונה. החשמונאים הזמינו אורגים נאמנים, והבגדים לא נתפרו כמו בגדים רגילים – אלא נארגו בחוטים, כל בגד מקשה אחת, בדיוק לפי התורה. 🧵",
+    "c": 1
+   },
+   {
+    "q": "בחנוכה קוראים בתורה על קרבנות הנשיאים בחנוכת המשכן. מה הקשר לחנוכה?",
+    "opts": [
+     "המשכן היה מוכן כבר אז – וחנוכתו נדחתה לניסן",
+     "הנשיאים נלחמו ביוונים",
+     "המשכן נבנה בשמונה ימים בדיוק"
+    ],
+    "a": "מלאכת המשכן הושלמה בכ\"ה בכסלו – אבל ה' אמר להמתין עם החנוכה עד ניסן",
+    "x": "המשכן היה מוכן כבר בכ\"ה בכסלו, אבל ה' אמר למשה לחכות לחודש ניסן, החודש שבו נולד יצחק אבינו. 🏛️",
+    "c": 0
+   },
+   {
+    "q": "כשמתתיהו ראה יהודי מתייוון עולה להקריב לעבודה זרה מול כל העם – מה עשה?",
+    "opts": [
+     "עצר את המעשה וניפץ את מזבח האלילים",
+     "הסתובב והלך בשקט",
+     "ביקש מהפקיד לעצור אותו"
+    ],
+    "a": "קפץ, עצר את המעשה וניפץ את מזבח האלילים",
+    "x": "מתתיהו היה זקן – אבל לא חישב חשבונות של רווח והפסד ולא פחד מהחיילים. הקנאה לכבוד ה' נתנה לו כוח של צעיר! 🔥",
+    "c": 0
+   },
+   {
+    "q": "בבית הכנסת מניחים את החנוכייה בצד ימין של ארון הקודש. למה דווקא שם?",
+    "opts": [
+     "כי שם הכי חשוך",
+     "זה צד דרום – כמו המנורה בבית המקדש",
+     "כדי שהרב יראה אותה"
+    ],
+    "a": "זה צד דרום – כמו המנורה בבית המקדש",
+    "x": "בבית המקדש עמדה המנורה בצד דרום. כך גם בבית הכנסת, ה\"מקדש מעט\", החנוכייה מזכירה לנו את המנורה של החשמונאים. ומדליקים שם בין מנחה לערבית, כשיש עשרה אנשים – כדי לפרסם את הנס.",
+    "c": 1
+   },
+   {
+    "q": "בספר \"שפע חיים\" של האדמו\"ר מצאנז מובא חידוש נפלא: היה בחנוכה \"נס כפול\". מה היה הנס השני?",
+    "opts": [
+     "המנורה עצמה נבנתה בנס בלילה אחד",
+     "השמן לא העלה עשן בכלל",
+     "גם הפתילות המעטות דלקו בנס כל הימים"
+    ],
+    "a": "גם הפתילות המעטות שנמצאו עם הפך – דלקו שמונה ימים",
+    "x": "את הפתילות הכינו הכהנים מבגדי כהונה ישנים – אבל היוונים טימאו את כל הבגדים. יחד עם הפך נמצאו גם פתילות טהורות, רק ליום אחד – ובנס הן המשיכו לדלוק כל הימים! 🔥🔥",
+    "c": 2
+   },
+   {
+    "q": "בברכת \"להדליק נר חנוכה\" (עם המילים שלפניה) יש 13 מילים. כנגד מה הן מכוונות?",
+    "opts": [
+     "כנגד י\"ג מידות הרחמים",
+     "כנגד י\"ג שבטי ישראל עם לוי",
+     "כנגד גיל בר מצווה"
+    ],
+    "a": "כנגד י\"ג מידות הרחמים",
+    "x": "וחכמים מוסיפים רמז נפלא: 13 המילים כנגד הפרצות שפרצו היוונים בסורג שבבית המקדש – והחשמונאים גדרו אותן. ועל כל פרצה כזו נקבעה השתחוויה של הודיה לה' על הניצחון! 🙇",
+    "c": 0
+   },
+   {
+    "q": "ספרים קדושים מגלים סוד על פך השמן: הוא לא נוצר בימי החשמונאים, אלא עבר מסע מופלא בין הדורות. מאיזה סיפור בתורה התחיל המסע?",
+    "opts": [
+     "מיעקב אבינו, שחזר לבדו בשביל פכים קטנים",
+     "מאברהם אבינו, באוהל הפתוח לאורחים",
+     "מנח, שהוציא אותו מהתיבה"
+    ],
+    "a": "מיעקב אבינו, שחזר לבדו בלילה מעבר ליבוק בשביל פכים קטנים",
+    "x": "יעקב חזר לבדו בלילה בשביל \"פכים קטנים\" – ומאותו שמן יצק על המצבה בבית אל. משם עבר הפך למשה רבנו, שמשח בו את המשכן, לאליהו, לאלישע… עד שהגיע לחשמונאים! 🏺 מה שנראה \"קטן\" – יכול להאיר דורות.",
+    "c": 0
+   },
+   {
+    "q": "בתוספת לתפילה של פורים אומרים \"כשעמד עליהם המן הרשע\", ובזו של חנוכה – \"כשעמדה מלכות יוון הרשעה על עמך ישראל\". הגאון רבי משולם דוד סולובייצ'יק מסביר את ההבדל. מהו?",
+    "opts": [
+     "בפורים היה מלך אחד ובחנוכה כמה",
+     "בפורים – הגוף, ובחנוכה – הנשמה והיהדות",
+     "בפורים זה היה בחו\"ל ובחנוכה בארץ"
+    ],
+    "a": "בפורים רצו לפגוע בגוף (\"עליהם\"), ובחנוכה – ביהדות ובנשמה (\"על עמך ישראל\")",
+    "x": "המן רצה להרוג את היהודים – סכנה לגוף. היוונים רצו שנשכח את התורה ונהיה כמוהם – סכנה לנשמה, ל\"עמך ישראל\". 💎 לכן בחנוכה חוגגים בהלל ובאור – בשמחה של הנשמה.",
+    "c": 1
+   },
+   {
+    "q": "הפקיד היווני ניסה לשכנע את מתתיהו להיות הראשון להקריב לאליל. מה הציע לו, ומה הייתה תשובתו?",
+    "opts": [
+     "שלום לעם – וענה: \"תן לי לחשוב\"",
+     "עושר וכבוד – וענה: \"נלך בברית אבותינו!\"",
+     "ארמון בירושלים – והסכים בתנאי"
+    ],
+    "a": "עושר וכבוד – וענה: \"אני ובניי ואחיי נלך בברית אבותינו!\"",
+    "x": "היוונים חשבו שבכסף אפשר לקנות כל אדם. מתתיהו ענה: \"גם אם כל העמים יעזבו את תורת אבותיהם – אנחנו לא נסור מדיני התורה ימין ושמאל!\" 🦁 יש דברים שאי אפשר לקנות בשום כסף.",
+    "c": 1
+   },
+   {
+    "q": "אחרי ההדלקה אומרים \"מזמור שיר חנוכת הבית לדוד\". ראשי התיבות מ־ש־ח רומזים לשלוש גזרות של היוונים. אילו?",
+    "opts": [
+     "מנורה, שמן, חנוכייה",
+     "משה, שמואל, חזקיה",
+     "מילה, שבת, חודש"
+    ],
+    "a": "מילה, שבת, חודש",
+    "x": "מ(ילה), ש(בת), ח(ודש) – שלוש המצוות שהיוונים ניסו לבטל, ועכשיו אנחנו שרים עליהן בשמחה! ועוד רמז: \"משחה\" – באותיות של \"שמחה\" – רומזת לשמן. 🎶",
+    "c": 2
+   },
+   {
+    "q": "בקרב בבית זכריה, אלעזר החורני בחר דווקא פיל אחד מבין כולם. איזה, ולמה?",
+    "opts": [
+     "הקטן ביותר – כי היה הכי קל לנצח",
+     "הפיל שעמד בקצה – כי היה רחוק מהחיילים",
+     "הגבוה ביותר, בשריון מלכותי – חשב שהמלך עליו"
+    ],
+    "a": "הפיל הגבוה ביותר, בשריון מלכותי – כי חשב שהמלך רוכב עליו",
+    "x": "אלעזר רץ לבדו אל תוך המחנה, הגיע עד מתחת לפיל ופגע בו מלמטה. הפיל נפל – ואלעזר מסר את נפשו. הוא לא חיפש מקום בטוח לעצמו, אלא חשב על אחיו ועל עתיד העם. 💎",
+    "c": 2
+   },
+   {
+    "q": "כשמדליקים נר חנוכה, עד מתי מחזיקים את האש ליד הפתילה?",
+    "opts": [
+     "עד שהשלהבת עולה מאליה",
+     "רק נגיעה קלה ומיד מרחיקים",
+     "עד שנשמע \"אמן\" מכולם"
+    ],
+    "a": "עד שהשלהבת \"עולה מאליה\" – דולקת בכוחות עצמה",
+    "x": "לא מסלקים את היד מיד כשהאש נוגעת, אלא מחכים שהשלהבת תאחז היטב בפתילה ותעלה מעצמה – בדיוק כמו שהיו מדליקים את המנורה בבית המקדש. 🔥 מצווה עושים עד הסוף!",
+    "c": 0
+   },
+   {
+    "q": "🧩 חידה מפי ר' אלעזר מאדאר: הראשון שלי – מה שמצא <b>יוסף</b> · השני שלי – הבגד של <b>יוסף</b> · השלישי שלי – המחיר של <b>יוסף</b> · האחרון שלי – התוספת של <b>יוסף</b>. ומה אני כולי?",
+    "a": "חֲנֻכָּה! – ח־נ + ו + כ + ה",
+    "x": "<b>ח־נ</b>: \"<he>וַיִּמְצָא יוֹסֵף חֵן בְּעֵינָיו</he>\" – הדבר הראשון שיוסף \"מצא\" במצרים הוא חן. · <b>ו</b>: הכתונת המפורסמת שלו; ו' = 6 – הכתונת שלו ועוד חמש החליפות שנתן אחר כך לבנימין. · <b>כ</b>: יוסף נמכר בעשרים כסף, ו־כ' = 20 (וגם האות הראשונה של \"כסף\"). · <b>ה</b>: בסעודה במצרים נתן יוסף לבנימין תוספת של חמש מנות – \"<he>חָמֵשׁ יָדוֹת</he>\", ו־ה' = 5; וזו גם האות שנוספה לשמו בתהלים: \"<he>עֵדוּת בִּיהוֹסֵף שָׂמוֹ</he>\". 🎁 ובונוס: שתי האותיות האחרונות, כ\"ה – הן כ\"ה בכסלו, היום הראשון של חנוכה!"
+   },
+   {
+    "q": "💎 לכהנים היה מעט מאוד שמן – הרבה פחות ממה שצריך. הם יכלו לחשוב: \"מה כבר שווה המעט הזה? בואו נחכה עד שיהיה מספיק\". אבל הם הדליקו מיד. מה זה מלמד אותנו על המעשים הקטנים שלנו?",
+    "opts": [
+     "שעדיף לחכות עד שיהיה לנו מספיק כוח",
+     "גם מעשה קטן הוא \"שמן טהור\" – וה' מוסיף עליו ברכה",
+     "שרק מעשים גדולים באמת משנים את העולם"
+    ],
+    "a": "גם מעשה טוב קטן הוא \"שמן טהור\" – וה' מוסיף עליו ברכה ומאיר בו את העולם",
+    "x": "דמיינו את הכהנים מול המנורה הגדולה, עם פך קטנטן ביד… נראה שאין סיכוי. אבל הם לא התייאשו – הדליקו את המעט שהיה להם, והפך הקטן הפך לנס שמאיר לנו עד היום! 🕎 לפעמים היצר הרע לוחש לנו: \"מה כבר שווה המעשה הקטן שלך?\" – אבל נס חנוכה מגלה את האמת: אצל ה', מעט של טהרה מנצח חושך גדול. כל שורה של תורה, כל ברכה בכוונה, כל מילה טובה לחבר – הם טיפות של שמן טהור. והערב, כשאתם מסתכלים על הנרות – תחשבו: איזה \"פך קטן\" שלי אני יכול להדליק השבוע? ✨",
+    "c": 1
+   }
+  ]
+ },
+ "fr": {
+  "parasha": "'Hanoukka",
+  "kicker": "Quiz pour la soirée d'allumage",
+  "title": "Des bougies de <em>courage</em> !",
+  "emoji": "🕎 🔥 ✨ ⚔️ 🛡️ 📜 🎶 🌟 💪 🍩",
+  "sub": "50 questions · 5 niveaux · et dans le PDF : 20 questions bonus pour les cracks 🔥",
+  "how": [
+   "Papa ou maman lit la question, et les enfants répondent chacun à leur tour – du plus petit au plus grand.",
+   "À chaque niveau, les questions sont un peu plus difficiles. Chaque niveau rapporte plus de points !",
+   "Les petits peuvent aussi essayer les questions des grands – et on peut leur donner un indice 😉",
+   "À la fin, on compte les points – et le champion choisit qui reçoit le premier beignet ! 🍩"
+  ],
+  "levels": [
+   {
+    "name": "Bourgeons",
+    "age": "Les tout-petits (5–6 ans) · 1 point par réponse"
+   },
+   {
+    "name": "Jeunes chercheurs",
+    "age": "6–7 ans · 2 points par réponse"
+   },
+   {
+    "name": "Détectives de la fête",
+    "age": "7–8 ans · 3 points par réponse"
+   },
+   {
+    "name": "Les sages de 'Hanoukka",
+    "age": "8–9 ans · 4 points par réponse"
+   },
+   {
+    "name": "Champions de la lumière",
+    "age": "9–10 ans · 5 points par réponse"
+   }
+  ],
+  "bye": "'Hanoukka Saméa'h ! 🕎🍩",
+  "questions": [
+   {
+    "q": "Dans quel petit village Matityahou a-t-il quitté Jérusalem, avec ses fils ?",
+    "opts": [
+     "Modiïn",
+     "'Hévron",
+     "Beth-Lé'hem"
+    ],
+    "a": "À Modiïn",
+    "x": "Quand les Grecs ont profané le Temple, Matityahou ne pouvait plus rester à Jérusalem et voir cela. Il est parti avec ses fils dans le petit village de Modiïn, dans les monts de Judée – et c'est justement de là, d'un petit village, que la grande lumière a commencé. 🕯️",
+    "c": 0
+   },
+   {
+    "q": "Pourquoi a-t-on l'habitude de manger à 'Hanoukka des beignets et des latkès frits dans l'huile ?",
+    "opts": [
+     "Parce qu'en hiver il faut manger chaud",
+     "En souvenir du miracle de l'huile",
+     "Parce que les soldats mangeaient ainsi dans les grottes"
+    ],
+    "a": "En souvenir du miracle de l'huile de la Ménora",
+    "x": "Chaque bouchée de beignet nous rappelle le miracle ! 🍩 Et certains ont aussi l'habitude de manger des plats lactés à 'Hanoukka.",
+    "c": 1
+   },
+   {
+    "q": "Combien de fils avait Matityahou ?",
+    "opts": [
+     "3",
+     "12",
+     "5"
+    ],
+    "a": "Cinq",
+    "x": "Yo'hanan, Chimon, Yéhouda, Elazar et Yonatan – cinq frères courageux et justes, qui se sont tenus ensemble aux côtés de leur père. 💪",
+    "c": 2
+   },
+   {
+    "q": "Matityahou a appelé tous ceux qui tenaient à la Torah à le rejoindre. Qu'a-t-il crié ?",
+    "opts": [
+     "« Levez-vous et partons ! »",
+     "« Qui est pour Hachem, avec moi ! »",
+     "« Sois fort et courageux ! »"
+    ],
+    "a": "« Mi laHachem élaï ! » – Qui est pour Hachem, avec moi !",
+    "x": "Un appel court et puissant : celui qui aime Hachem et la Torah – qu'il vienne avec moi ! Depuis, cet appel est devenu un symbole du courage juif. 📣",
+    "c": 1
+   },
+   {
+    "q": "Combien de bougies allume-t-on le premier soir de 'Hanoukka (sans compter le chamach) ?",
+    "opts": [
+     "1",
+     "2",
+     "3"
+    ],
+    "a": "Une seule bougie",
+    "x": "Le premier soir – une bougie, et chaque soir on en ajoute une, et la lumière grandit. ✨",
+    "c": 0
+   },
+   {
+    "q": "Qu'ont fait les Grecs à toute l'huile qui se trouvait dans le Temple ?",
+    "opts": [
+     "Ils l'ont versée dans le fleuve",
+     "Ils l'ont emportée au palais du roi",
+     "Ils ont ouvert les jarres et l'ont rendue impure"
+    ],
+    "a": "Ils ont ouvert les jarres et l'ont rendue impure",
+    "x": "Les Grecs savaient qu'on n'allume la Ménora qu'avec de l'huile pure. Ils n'ont pas cassé les jarres – ils les ont ouvertes et ont rendu l'huile impure exprès, pour qu'on ne puisse pas allumer la Ménora dans la sainteté.",
+    "c": 2
+   },
+   {
+    "q": "Combien de jours la Ménora a-t-elle brûlé par miracle ?",
+    "opts": [
+     "7",
+     "8",
+     "10"
+    ],
+    "a": "Huit jours",
+    "x": "C'est pourquoi nous allumons les bougies de 'Hanoukka pendant huit jours – une de plus chaque soir, et la lumière grandit ! 🕎",
+    "c": 1
+   },
+   {
+    "q": "Quel ajout spécial dit-on à 'Hanoukka dans la Amida et dans le Birkat Hamazon ?",
+    "opts": [
+     "« Yaalé Véyavo »",
+     "« Anénou »",
+     "« Al Hanissim »"
+    ],
+    "a": "« Al Hanissim »",
+    "x": "Dans « Al Hanissim », nous remercions Hachem pour les miracles et les exploits qu'Il a faits pour nos ancêtres. Mieux vaut prier dans un siddour – pour ne pas oublier ! 📖",
+    "c": 2
+   },
+   {
+    "q": "À quelle date les 'Hachmonaïm ont-ils inauguré le nouvel autel ?",
+    "opts": [
+     "15 Chevat",
+     "1er Nissan",
+     "25 Kislev"
+    ],
+    "a": "Le 25 Kislev",
+    "x": "Exactement à la même date où les Grecs avaient profané le Temple quelques années plus tôt – et maintenant tout s'est retourné en bien ! 🙌",
+    "c": 2
+   },
+   {
+    "q": "Un enfant peut-il allumer les bougies de 'Hanoukka tout seul ?",
+    "opts": [
+     "Oui, où il veut",
+     "Seulement sous la surveillance d'un adulte",
+     "Seulement s'il a plus de 13 ans"
+    ],
+    "a": "Seulement sous la surveillance d'un adulte",
+    "x": "Une mitsva importante – mais aussi la sécurité ! On allume seulement dans une 'hanoukia, sur une surface qui ne brûle pas, loin des rideaux, et on ne laisse jamais des bougies allumées sans surveillance. 🧯",
+    "c": 1
+   },
+   {
+    "q": "Les Grecs ont interdit de sanctifier le nouveau mois. Qu'ont-ils fait pour que les Sages ne puissent pas sortir le sanctifier ?",
+    "opts": [
+     "Des gardes sur les sommets et sur les routes",
+     "Ils ont brûlé tous les calendriers",
+     "Ils fermaient les portes de Jérusalem la nuit"
+    ],
+    "a": "Ils ont posté des gardes sur les sommets et sur les routes",
+    "x": "Ils voulaient brouiller le calendrier hébraïque – pour qu'il n'y ait plus ni Roch 'Hodech ni fêtes ! Mais les Sages ont continué à calculer les dates en secret, et à les transmettre de génération en génération. 🌙",
+    "c": 0
+   },
+   {
+    "q": "De quel côté de la porte place-t-on la 'hanoukia, et pourquoi ?",
+    "opts": [
+     "À droite, près de la mezouza",
+     "Au milieu de la porte",
+     "À gauche – et la mezouza à droite"
+    ],
+    "a": "À gauche en entrant – la mezouza à droite et les bougies à gauche",
+    "x": "En entrant et en sortant – on est entouré de mitsvot de tous les côtés ! 🚪 Même celui qui allume à l'intérieur place la 'hanoukia tout près de la porte.",
+    "c": 2
+   },
+   {
+    "q": "Les Grecs voulaient que les paysans écrivent sur les cornes du bœuf « Nous n'avons pas de part au D. d'Israël ». Qu'ont fait les Juifs ?",
+    "opts": [
+     "Ils l'ont écrit, puis effacé en secret",
+     "Ils ont vendu leurs bœufs et labouré à la main",
+     "Ils ont complètement arrêté de cultiver"
+    ],
+    "a": "Ils ont vendu leurs bœufs – et labouré leurs champs à la main",
+    "x": "Le bœuf était l'outil de travail le plus important du paysan ! Mais les Juifs ont préféré un travail épuisant à la main – plutôt que de déclarer une chose aussi terrible. 💪",
+    "c": 1
+   },
+   {
+    "q": "Elazar l'Ancien, âgé de 90 ans, devait manger des aliments interdits. Les Grecs lui ont dit : fais seulement semblant de manger. Qu'a-t-il fait ?",
+    "opts": [
+     "Il a refusé – pour ne pas tromper les jeunes",
+     "Il a accepté, puis s'est repenti le lendemain",
+     "Il s'est enfui la nuit en Égypte"
+    ],
+    "a": "Il a refusé fermement – pour ne pas tromper les jeunes",
+    "x": "Elazar a dit : si moi, le vieillard, je fais semblant – les jeunes penseront qu'on peut abandonner la Torah. Il a donné sa vie pour enseigner à tous la vraie fidélité. 💎",
+    "c": 0
+   },
+   {
+    "q": "Les femmes ont-elles aussi l'obligation d'allumer les bougies de 'Hanoukka ? Pourquoi ?",
+    "opts": [
+     "Non – seuls les hommes",
+     "Oui – car elles aussi ont fait partie du miracle",
+     "Seulement s'il n'y a pas d'homme à la maison"
+    ],
+    "a": "Oui – car elles aussi ont fait partie du miracle",
+    "x": "Les décrets des Grecs touchaient aussi les femmes, pour qu'elles ne gardent pas la Torah et les mitsvot – c'est pourquoi elles aussi sont obligées. Quand le mari allume, il acquitte toute la maison. 💙",
+    "c": 1
+   },
+   {
+    "q": "'Hanna a parlé à son petit garçon devant le roi. En quelle langue, pour que le roi ne comprenne pas ?",
+    "opts": [
+     "En grec",
+     "En lachon hakodech (hébreu)",
+     "En chuchotant, sans mots"
+    ],
+    "a": "En lachon hakodech (hébreu)",
+    "x": "Le roi croyait qu'elle persuadait l'enfant de céder – mais elle le fortifiait en lachon hakodech, que le roi ne comprenait pas ! 💙",
+    "c": 1
+   },
+   {
+    "q": "Le roi a jeté sa bague par terre et a seulement demandé au petit garçon de la ramasser. Pourquoi l'enfant a-t-il refusé ?",
+    "opts": [
+     "Parce que la bague était trop lourde",
+     "Parce qu'il craignait d'être accusé de vol",
+     "Pour qu'on ne croie pas qu'il se prosterne"
+    ],
+    "a": "Pour que personne ne pense qu'il se prosterne devant le roi",
+    "x": "Tout le monde aurait vu l'enfant se pencher devant le roi – et aurait cru qu'il se prosternait ! L'enfant intelligent a tout de suite compris le piège. 🧠",
+    "c": 2
+   },
+   {
+    "q": "Avec quelle huile est-il le plus beau d'allumer les bougies de 'Hanoukka ?",
+    "opts": [
+     "L'huile de colza",
+     "L'huile d'olive",
+     "Une huile parfumée"
+    ],
+    "a": "L'huile d'olive",
+    "x": "Toutes les huiles sont permises, mais l'huile d'olive est la « mitsva de la plus belle façon » : sa lumière est la plus claire, et le miracle lui-même s'est fait avec de l'huile d'olive. 🫒",
+    "c": 1
+   },
+   {
+    "q": "Après avoir vaincu Apollonius, qu'est-ce que Yéhouda HaMaccabi lui a pris ?",
+    "opts": [
+     "Son épée",
+     "Son cheval",
+     "Sa couronne"
+    ],
+    "a": "Son épée",
+    "x": "Yéhouda a pris l'épée d'Apollonius et s'en est servi dans toutes les batailles suivantes – comme symbole du salut qu'Hachem avait envoyé à Son peuple. ⚔️",
+    "c": 0
+   },
+   {
+    "q": "Quand allume-t-on les bougies de 'Hanoukka, selon la coutume séfarade ?",
+    "opts": [
+     "À midi",
+     "Dès le réveil le matin",
+     "À la sortie des étoiles"
+    ],
+    "a": "À la sortie des étoiles",
+    "x": "Vers cinq heures de l'après-midi. Celui qui n'a pas pu – peut allumer avec bénédiction toute la nuit, jusqu'à l'aube. Mais le plus tôt possible, c'est mieux ! ⭐",
+    "c": 2
+   },
+   {
+    "q": "Le roi grec se faisait appeler « Épiphane » – « le glorieux ». Comment le peuple le surnommait-il en secret ?",
+    "opts": [
+     "« Le petit » – à cause de sa taille",
+     "« Le colérique » – car il criait toujours",
+     "« Épimane » – le fou"
+    ],
+    "a": "« Épimane » – le fou",
+    "x": "Il se croyait magnifique et glorieux – mais le peuple avait compris que celui qui se bat contre Hachem et la Torah est en fait… fou ! 😄",
+    "c": 2
+   },
+   {
+    "q": "A-t-on le droit de lire un livre à la lumière des bougies de 'Hanoukka ?",
+    "opts": [
+     "Non – il est interdit d'utiliser leur lumière",
+     "Oui – si c'est un livre saint",
+     "Oui – seulement le premier soir"
+    ],
+    "a": "Non – il est interdit d'utiliser leur lumière, même pour étudier la Torah",
+    "x": "Les bougies sont comme la Ménora du Temple – uniquement pour publier le miracle, pas pour s'en servir. C'est pour cela qu'on allume le « chamach », placé plus haut : si on profite de la lumière, ce sera de la sienne. 🕯️",
+    "c": 0
+   },
+   {
+    "q": "Le nom « Maccabi » est formé des initiales d'un verset. Lequel ?",
+    "opts": [
+     "« Mi Khamokha Baélim Hachem »",
+     "« Maguen Kol Bota'him Bo »",
+     "« Mélekh Kol Bné Israël »"
+    ],
+    "a": "« Mi Khamokha Baélim Hachem » – Qui est comme Toi parmi les puissants, Hachem",
+    "x": "M-K-B-Y : « <he>מִי כָמֹכָה בָּאֵלִם ה'</he> » – tiré du Cantique de la mer. Yéhouda rappelait à tous que la vraie force appartient à Hachem. ✨",
+    "c": 0
+   },
+   {
+    "q": "Le général Gorgias est parti de nuit surprendre le camp des 'Hachmonaïm dans les montagnes. Qu'a-t-il trouvé en arrivant ?",
+    "opts": [
+     "Yéhouda endormi sous sa tente",
+     "Un camp plein de combattants qui l'attendaient",
+     "Un camp vide – il a cru que les Juifs avaient fui"
+    ],
+    "a": "Un camp vide – et il a cru joyeusement que les Juifs s'étaient enfuis",
+    "x": "Yéhouda avait découvert le plan, évacué le camp en silence – et arrivait juste à ce moment aux portes du camp grec ! Gorgias croyait avoir gagné… et au même moment il perdait. 😉",
+    "c": 2
+   },
+   {
+    "q": "Le deuxième soir, on ajoute une bougie à gauche de la première. Laquelle allume-t-on en premier ?",
+    "opts": [
+     "La nouvelle – celle de gauche",
+     "Celle de droite – d'hier",
+     "Peu importe, la plus proche"
+    ],
+    "a": "La nouvelle – celle de gauche",
+    "x": "On commence toujours par la bougie ajoutée ce soir (à gauche), et on continue vers la droite. Ainsi, chaque soir on commence par la « nouveauté » – le nouveau miracle du jour ! (De toute façon, l'ordre n'empêche pas d'être quitte.)",
+    "c": 0
+   },
+   {
+    "q": "Qu'ont montré les Grecs aux éléphants pour les mettre en fureur avant la bataille ?",
+    "opts": [
+     "Du feu brûlant sur les tours",
+     "Du vin rouge, du jus de raisin et de mûres",
+     "Des tas de céréales"
+    ],
+    "a": "Du vin rouge, du jus de raisin et de mûres",
+    "x": "La couleur rouge, qui ressemble au sang, devait exciter les éléphants et les lancer de toutes leurs forces dans la bataille.",
+    "c": 1
+   },
+   {
+    "q": "Les Grecs voulaient profiter du Chabbat et attaquaient les Juifs justement ce jour-là. Qu'ont décidé Matityahou et son tribunal ?",
+    "opts": [
+     "Sauver une vie repousse le Chabbat – il faut combattre",
+     "Interdit de combattre – seulement prier",
+     "Permis seulement de fuir, pas de combattre"
+    ],
+    "a": "« Sauver une vie repousse le Chabbat » – il est permis et obligatoire de combattre",
+    "x": "La Torah a été donnée pour vivre par elle ! Pour sauver des vies, il est permis – et même obligatoire – de combattre aussi le Chabbat. Une décision qui a sauvé la révolte et la vie des Juifs. ⚖️",
+    "c": 0
+   },
+   {
+    "q": "Le vendredi de 'Hanoukka – quelles bougies allume-t-on en premier ?",
+    "opts": [
+     "Chabbat – puis 'Hanoukka",
+     "On n'allume pas 'Hanoukka le vendredi",
+     "'Hanoukka – puis Chabbat"
+    ],
+    "a": "Les bougies de 'Hanoukka – puis celles de Chabbat",
+    "x": "Une fois les bougies de Chabbat allumées, le Chabbat commence – et on ne peut plus allumer. On allume donc d'abord celles de 'Hanoukka, environ vingt minutes avant le coucher du soleil, avec assez d'huile ou de grandes bougies pour qu'elles brûlent longtemps. 🕯️🕯️",
+    "c": 2
+   },
+   {
+    "q": "Pendant la bataille de Beit Zekharia, les 'Hachmonaïm souffraient d'une grave pénurie de nourriture. Pourquoi ?",
+    "opts": [
+     "Parce que c'était l'année de Chemita",
+     "Parce que les Grecs avaient brûlé les champs",
+     "Parce que les sauterelles avaient mangé la récolte"
+    ],
+    "a": "Parce que c'était l'année de Chemita",
+    "x": "Pendant l'année de Chemita, la terre se repose : on ne sème pas et on ne moissonne pas. Les Juifs ont gardé la mitsva – même quand c'était très difficile. 🌾",
+    "c": 0
+   },
+   {
+    "q": "Au moment de l'allumage, au minimum combien de temps les bougies doivent-elles pouvoir brûler ?",
+    "opts": [
+     "Une demi-heure",
+     "Cinq minutes",
+     "Toute la nuit jusqu'au matin"
+    ],
+    "a": "Une demi-heure",
+    "x": "C'est pourquoi il vaut mieux éviter les fines bougies colorées, qui parfois s'éteignent vite – alors la bénédiction serait vaine et on ne serait pas quitte.",
+    "c": 0
+   },
+   {
+    "q": "Nos Sages expliquent le verset « et l'obscurité sur la face de l'abîme » comme parlant d'un des royaumes. Lequel, et pourquoi ?",
+    "opts": [
+     "L'Égypte – à cause de la plaie des ténèbres",
+     "Babylone – qui a détruit le Temple",
+     "La Grèce – qui a obscurci les yeux d'Israël"
+    ],
+    "a": "La Grèce – qui a obscurci les yeux d'Israël par ses décrets",
+    "x": "Les Grecs ne voulaient pas détruire le corps, comme Haman – mais éteindre la lumière de l'âme : la Torah et les mitsvot. C'est pourquoi on les appelle « obscurité » – et c'est pourquoi la réponse est… la lumière ! 🕎",
+    "c": 2
+   },
+   {
+    "q": "Dans le rite séfarade, on bénit « léhadlik ner 'Hanoukka » – sans le mot « chel ». Pourquoi ?",
+    "opts": [
+     "Pour raccourcir la bénédiction",
+     "Les initiales « Na'hal » – un Nom saint",
+     "Parce que c'est écrit dans la Torah"
+    ],
+    "a": "Les initiales N-'H-L évoquent un Nom saint",
+    "x": "L(éhadlik) N(er) 'H(anoukka) – les lettres « Na'hal », un Nom saint. Celui qui ajoute « chel » l'interrompt au milieu. (Certains Achkénazes disent « ner chel 'Hanoukka ».) Chaque mot de la bénédiction est voulu ! 🔍",
+    "c": 1
+   },
+   {
+    "q": "Le nouvel autel n'a été bâti qu'avec des pierres entières, qu'aucun outil en fer n'avait touchées. Pourquoi, selon nos Sages ?",
+    "opts": [
+     "Le fer était trop cher à cette époque",
+     "Le fer rouille vite près du feu",
+     "Le fer raccourcit la vie – l'autel la prolonge"
+    ],
+    "a": "Le fer raccourcit la vie de l'homme – et l'autel la prolonge",
+    "x": "Avec le fer on fabrique des armes qui raccourcissent la vie, alors que l'autel apporte la paix et le pardon. Il ne convient pas que ce qui raccourcit la vie touche ce qui la prolonge ! 🕊️",
+    "c": 2
+   },
+   {
+    "q": "La halakha dit « l'impureté est permise pour la communauté » – sans autre choix, on peut allumer même avec de l'huile devenue impure. Alors pourquoi les 'Hachmonaïm ont-ils tenu à l'huile pure ?",
+    "opts": [
+     "Par peur d'une punition du roi",
+     "Par amour de la mitsva – commencer dans une pureté parfaite",
+     "Parce que l'huile impure sentait mauvais"
+    ],
+    "a": "Par amour de la mitsva – ils ne voulaient pas renouveler le service avec l'huile souillée par les païens",
+    "x": "Selon la loi, c'était permis ! Mais par amour et crainte du Ciel, ils voulaient commencer le service du Temple dans une pureté parfaite – et ont donc allumé tout de suite avec le peu d'huile pure qu'ils avaient. ❤️",
+    "c": 1
+   },
+   {
+    "q": "À 'Hanoukka on dit le Hallel complet tous les jours de la fête – même à Pessa'h, on ne le dit pas complet tous les jours ! Pourquoi ?",
+    "opts": [
+     "'Hanoukka est plus importante que Pessa'h",
+     "Chaque jour s'ajoutait un nouveau miracle",
+     "À 'Hanoukka, on ne lit pas la Torah"
+    ],
+    "a": "Parce que chaque jour de 'Hanoukka s'ajoutait un nouveau miracle",
+    "x": "Chaque soir, l'huile brûlait un jour de plus – un nouveau miracle ! Alors chaque jour reçoit un Hallel complet avec bénédiction. Il faut le dire avec concentration et une grande joie. 🎉",
+    "c": 1
+   },
+   {
+    "q": "La Guémara raconte que Yo'hanan le Cohen Gadol, père de Matityahou, a entendu une voix céleste en servant dans le Saint des Saints. Quel jour, et qu'a-t-elle annoncé ?",
+    "opts": [
+     "À Yom Kippour – ses descendants vaincraient les Grecs",
+     "À Roch Hachana – le Temple serait détruit",
+     "À Pessa'h – le roi grec mourrait au combat"
+    ],
+    "a": "À Yom Kippour – que ses descendants vaincraient les Grecs",
+    "x": "Avant même la guerre, le Ciel annonçait déjà le salut ! Et comme le rapportent les commentateurs, Yo'hanan a compris par inspiration divine ce que feraient les Grecs – et a préparé à l'avance ce qui sauverait la Ménora. ✨",
+    "c": 0
+   },
+   {
+    "q": "Les Grecs avaient aussi volé les vêtements des Cohanim. Combien de vêtements spéciaux un Cohen ordinaire porte-t-il ?",
+    "opts": [
+     "2",
+     "4",
+     "6"
+    ],
+    "a": "Quatre",
+    "x": "Et le Cohen Gadol – huit. Les 'Hachmonaïm ont fait appel à des tisserands fidèles, et les vêtements n'ont pas été cousus comme des habits ordinaires – mais tissés, chacun d'une seule pièce, exactement selon la Torah. 🧵",
+    "c": 1
+   },
+   {
+    "q": "À 'Hanoukka, on lit dans la Torah les offrandes des Princes à l'inauguration du Michkan. Quel est le lien avec 'Hanoukka ?",
+    "opts": [
+     "Le Michkan était déjà prêt – inauguration repoussée à Nissan",
+     "Les Princes ont combattu les Grecs",
+     "Le Michkan a été construit en huit jours exactement"
+    ],
+    "a": "Le travail du Michkan a été achevé le 25 Kislev – mais Hachem a demandé d'attendre Nissan pour l'inaugurer",
+    "x": "Le Michkan était prêt dès le 25 Kislev, mais Hachem a dit à Moché d'attendre le mois de Nissan, mois de la naissance de Yits'hak Avinou. 🏛️",
+    "c": 0
+   },
+   {
+    "q": "Quand Matityahou a vu un Juif helléniste s'avancer pour offrir un sacrifice à une idole devant tout le peuple – qu'a-t-il fait ?",
+    "opts": [
+     "Stoppé l'acte et brisé l'autel des idoles",
+     "Il s'est détourné en silence",
+     "Il a demandé à l'officier de l'arrêter"
+    ],
+    "a": "Il a bondi, stoppé l'acte et brisé l'autel des idoles",
+    "x": "Matityahou était âgé – mais il n'a pas calculé ce qu'il gagnait ou perdait, et n'a pas eu peur des soldats. Le zèle pour l'honneur d'Hachem lui a donné une force de jeune homme ! 🔥",
+    "c": 0
+   },
+   {
+    "q": "À la synagogue, on place la 'hanoukia à droite de l'arche sainte. Pourquoi justement là ?",
+    "opts": [
+     "C'est l'endroit le plus sombre",
+     "C'est le côté sud – comme la Ménora du Temple",
+     "Pour que le rabbin la voie"
+    ],
+    "a": "C'est le côté sud – comme la Ménora dans le Temple",
+    "x": "Dans le Temple, la Ménora se trouvait au sud. De même à la synagogue, le « petit Temple », la 'hanoukia nous rappelle la Ménora des 'Hachmonaïm. On y allume entre Min'ha et Arvit, quand il y a dix hommes – pour publier le miracle.",
+    "c": 1
+   },
+   {
+    "q": "Dans le livre « Chéfa 'Haïm » de l'Admour de Tsanz, on trouve une idée merveilleuse : à 'Hanoukka il y a eu un « double miracle ». Quel était le second miracle ?",
+    "opts": [
+     "La Ménora a été construite en une nuit",
+     "L'huile ne dégageait aucune fumée",
+     "Les quelques mèches ont aussi brûlé par miracle"
+    ],
+    "a": "Les quelques mèches trouvées avec la fiole ont, elles aussi, brûlé tous les jours",
+    "x": "Les Cohanim fabriquaient les mèches avec de vieux vêtements de Cohanim – mais les Grecs avaient rendu impurs tous les vêtements. Avec la fiole, on a trouvé aussi des mèches pures, pour un seul jour – et par miracle, elles ont continué à brûler tous les jours ! 🔥🔥",
+    "c": 2
+   },
+   {
+    "q": "La bénédiction « léhadlik ner 'Hanoukka » (avec les mots qui la précèdent) compte 13 mots. À quoi correspondent-ils ?",
+    "opts": [
+     "Aux 13 attributs de miséricorde",
+     "Aux 13 tribus avec Lévi",
+     "À l'âge de la bar-mitsva"
+    ],
+    "a": "Aux 13 attributs de miséricorde",
+    "x": "Et les Sages ajoutent une allusion merveilleuse : les 13 mots correspondent aux brèches que les Grecs avaient ouvertes dans la barrière du Temple – et que les 'Hachmonaïm ont refermées. Pour chacune, on a institué une prosternation de remerciement à Hachem pour la victoire ! 🙇",
+    "c": 0
+   },
+   {
+    "q": "Des livres saints révèlent un secret sur la fiole d'huile : elle n'a pas été créée au temps des 'Hachmonaïm, mais a fait un voyage merveilleux à travers les générations. De quelle histoire de la Torah est-il parti ?",
+    "opts": [
+     "De Yaakov, revenu seul pour de petites fioles",
+     "D'Avraham, dans sa tente ouverte aux invités",
+     "De Noa'h, qui l'avait sortie de l'arche"
+    ],
+    "a": "De Yaakov Avinou, revenu seul la nuit de l'autre côté du Yabok pour de petites fioles",
+    "x": "Yaakov est revenu seul la nuit pour de « petites fioles » – et avec cette huile il a oint la stèle à Beth-El. Ensuite la fiole est passée à Moché Rabbénou, qui a oint le Michkan, à Éliyahou, à Élicha… jusqu'aux 'Hachmonaïm ! 🏺 Ce qui semble « petit » peut éclairer des générations.",
+    "c": 0
+   },
+   {
+    "q": "Dans l'ajout à la prière de Pourim on dit « quand Haman le méchant s'est dressé contre eux », et dans celui de 'Hanoukka – « quand le royaume grec s'est dressé contre Ton peuple Israël ». Rav Mechoulam David Soloveitchik explique la différence. Laquelle ?",
+    "opts": [
+     "À Pourim un seul roi, à 'Hanoukka plusieurs",
+     "Pourim – le corps ; 'Hanoukka – l'âme et le judaïsme",
+     "Pourim hors d'Israël, 'Hanoukka en Israël"
+    ],
+    "a": "À Pourim on visait le corps (« eux »), à 'Hanoukka – le judaïsme et l'âme (« Ton peuple Israël »)",
+    "x": "Haman voulait tuer les Juifs – un danger pour le corps. Les Grecs voulaient qu'on oublie la Torah et qu'on devienne comme eux – un danger pour l'âme, pour « Ton peuple Israël ». 💎 C'est pourquoi à 'Hanoukka on fête avec le Hallel et la lumière – la joie de l'âme.",
+    "c": 1
+   },
+   {
+    "q": "L'officier grec a tenté de convaincre Matityahou d'être le premier à sacrifier à l'idole. Que lui a-t-il offert, et quelle a été sa réponse ?",
+    "opts": [
+     "La paix pour le peuple – « laisse-moi réfléchir »",
+     "Richesse et honneurs – « nous suivrons l'alliance de nos pères ! »",
+     "Un palais à Jérusalem – il a accepté sous condition"
+    ],
+    "a": "Richesse et honneurs – et il a répondu : « Moi, mes fils et mes frères suivrons l'alliance de nos pères ! »",
+    "x": "Les Grecs pensaient qu'avec l'argent, on peut acheter n'importe qui. Matityahou a répondu : « Même si tous les peuples abandonnent la Torah de leurs pères – nous ne nous écarterons pas des lois de la Torah, ni à droite ni à gauche ! » 🦁 Il y a des choses qu'aucun argent ne peut acheter.",
+    "c": 1
+   },
+   {
+    "q": "Après l'allumage, on dit « Mizmor chir 'hanoukat habayit léDavid ». Les initiales M-Ch-'H évoquent trois décrets des Grecs. Lesquels ?",
+    "opts": [
+     "Ménora, Chémen, 'Hanoukia",
+     "Moché, Chmouel, 'Hizkiyahou",
+     "Mila, Chabbat, 'Hodech"
+    ],
+    "a": "Mila, Chabbat, 'Hodech",
+    "x": "M(ila), Ch(abbat), 'H(odech) – les trois mitsvot que les Grecs voulaient abolir, et maintenant nous chantons sur elles dans la joie ! Autre allusion : « mich'ha » (onction) – mêmes lettres que « sim'ha » (joie) – évoque l'huile. 🎶",
+    "c": 2
+   },
+   {
+    "q": "Pendant la bataille de Beit Zekharia, Elazar Ha'Horani a choisi un éléphant parmi tous. Lequel, et pourquoi ?",
+    "opts": [
+     "Le plus petit – plus facile à vaincre",
+     "Celui du bord – loin des soldats",
+     "Le plus grand, en armure royale – il croyait que le roi le montait"
+    ],
+    "a": "Le plus grand, couvert d'une armure royale – car il pensait que le roi le montait",
+    "x": "Elazar a couru seul au milieu du camp, est arrivé sous l'éléphant et l'a frappé par en dessous. L'éléphant est tombé – et Elazar a donné sa vie. Il ne cherchait pas un endroit sûr pour lui, mais pensait à ses frères et à l'avenir du peuple. 💎",
+    "c": 2
+   },
+   {
+    "q": "Quand on allume une bougie de 'Hanoukka, jusqu'à quand garde-t-on la flamme près de la mèche ?",
+    "opts": [
+     "Jusqu'à ce que la flamme monte d'elle-même",
+     "Un léger contact, puis on retire aussitôt",
+     "Jusqu'à ce que tous répondent « Amen »"
+    ],
+    "a": "Jusqu'à ce que la flamme « monte d'elle-même » – qu'elle brûle toute seule",
+    "x": "On ne retire pas la main dès que le feu touche, on attend que la flamme prenne bien la mèche et monte d'elle-même – exactement comme on allumait la Ménora du Temple. 🔥 Une mitsva, on la fait jusqu'au bout !",
+    "c": 0
+   },
+   {
+    "q": "🧩 Charade de Rav Elazar Madar : mon premier est la trouvaille de <he>יוסף</he> · mon deuxième est l'habit de <he>יוסף</he> · mon troisième est le prix de <he>יוסף</he> · mon dernier est le surplus de <he>יוסף</he>. Et mon tout ?",
+    "a": "<he>חֲנֻכָּה</he> (Hanoukka) ! – <he>ח־נ + ו + כ + ה</he>",
+    "x": "<he>חן</he> : « <he>וַיִּמְצָא יוֹסֵף חֵן בְּעֵינָיו</he> » <tr>– « Yossef trouva grâce à ses yeux »</tr> – la première chose que Yossef « trouve » en Égypte. · <he>ו</he> : sa célèbre tunique ; <he>ו</he> = 6 – sa tunique plus les 5 habits qu'il offrira à Binyamin. · <he>כ</he> : Yossef a été vendu 20 pièces d'argent, et <he>כ</he> = 20 (c'est aussi l'initiale de <he>כסף</he>, l'argent). · <he>ה</he> : au festin en Égypte, Yossef donne à Binyamin un surplus de cinq parts, et <he>ה</he> = 5 ; c'est aussi la lettre ajoutée à son nom dans les Psaumes : <he>יְהוֹסֵף</he>. 🎁 En prime : les deux dernières lettres, <he>כ\"ה</he> = 25 – le 25 Kislev, premier jour de Hanoukka !"
+   },
+   {
+    "q": "💎 Les Cohanim n'avaient que très peu d'huile – bien moins que nécessaire. Ils auraient pu se dire : « À quoi bon ce petit peu ? Attendons d'en avoir assez ». Mais ils ont allumé tout de suite. Qu'est-ce que cela nous apprend sur nos petites actions ?",
+    "opts": [
+     "Mieux vaut attendre d'avoir assez de forces",
+     "Même une petite action est « de l'huile pure » – Hachem la bénit",
+     "Seules les grandes actions changent vraiment le monde"
+    ],
+    "a": "Même une petite bonne action est de « l'huile pure » – et Hachem y ajoute Sa bénédiction pour éclairer le monde",
+    "x": "Imaginez les Cohanim devant la grande Ménora, une minuscule fiole à la main… cela semble impossible. Mais ils n'ont pas désespéré – ils ont allumé le peu qu'ils avaient, et la petite fiole est devenue un miracle qui nous éclaire jusqu'à aujourd'hui ! 🕎 Parfois le mauvais penchant nous murmure : « À quoi sert ta petite action ? » – mais le miracle de 'Hanoukka révèle la vérité : chez Hachem, un peu de pureté l'emporte sur une grande obscurité. Chaque ligne de Torah, chaque bénédiction dite avec cœur, chaque mot gentil à un ami – ce sont des gouttes d'huile pure. Et ce soir, en regardant les bougies – pensez : quelle « petite fiole » à moi puis-je allumer cette semaine ? ✨",
+    "c": 1
+   }
+  ]
+ },
+ "ui": {
+  "he": {
+   "no": "מהדורת חנוכה מיוחדת",
+   "par": "",
+   "kick": "חידון לערב הדלקת נרות",
+   "hdr": "חידון חנוכה"
+  },
+  "fr": {
+   "no": "Édition spéciale 'Hanoukka",
+   "par": "",
+   "kick": "Quiz pour la soirée d'allumage",
+   "hdr": "Quiz de 'Hanoukka"
+  }
+ },
+ "bonus": {
+  "he": [
+   {
+    "q": "למה היוונים רצו דווקא לבטל את קידוש החודש?",
+    "a": "כדי לבלבל את הלוח – שלא יהיו ראש חודש, חגים ומועדים",
+    "x": "בלי קידוש החודש אי אפשר לדעת מתי ראש השנה, יום כיפור, פסח או סוכות. היוונים רצו לנתק את העם מהזמנים הקדושים – אבל החכמים המשיכו לחשב אותם בסתר."
+   },
+   {
+    "q": "היוונים בנו בירושלים אצטדיונים ומרכזי ספורט. הרי גם התורה מצווה לשמור על הגוף – אז מה הייתה הבעיה?",
+    "a": "הם הפכו את הגוף והספורט ל\"עיקר החיים\" – מעל התורה והנשמה",
+    "x": "בריאות הגוף היא מצווה! אבל היוונים רצו שהיופי והכוח יהיו הכי חשובים. מתייוונים לבשו כובעים יווניים והתביישו בתורת אבותיהם. הגוף הוא כלי נפלא – והנשמה נותנת לו כיוון."
+   },
+   {
+    "q": "לפי מדרש ויקרא רבה – כמה שנים שלטו היוונים בישראל?",
+    "a": "180 שנה",
+    "x": "כמעט מאתיים שנה של שלטון זר – ובכל זאת עם ישראל לא שכח את התורה, עד שה' שלח את הישועה בידי החשמונאים."
+   },
+   {
+    "q": "בני מתתיהו קיבלו כינויים. מה היו הכינויים של יוחנן, שמעון ויונתן?",
+    "a": "יוחנן \"הגדי\", שמעון \"התרסי\", יונתן \"הוופסי\"",
+    "x": "ויחד איתם – יהודה \"המכבי\" ואלעזר \"החורני\". חמישה אחים, לכל אחד שם משלו – ומטרה אחת משותפת."
+   },
+   {
+    "q": "לפני מותו, מתתיהו חילק תפקידים בין בניו. איזה תפקיד קיבל שמעון, ואיזה יהודה?",
+    "a": "שמעון – \"איש תבונה ועצה\", כאב ויועץ לאחיו; יהודה – גיבור חיל, שר הצבא",
+    "x": "לכל אחד כוח אחר: חוכמה ועצה לשמעון, גבורה ליהודה. כשכל אחד תורם את הכוח שלו – יחד מנצחים."
+   },
+   {
+    "q": "בני חנה חיזקו זה את זה בפסוק מהתורה מול המלך. איזה פסוק?",
+    "a": "\"כי ידין ה' עמו ועל עבדיו יתנחם\"",
+    "x": "ה' לא עוזב את עמו – הוא איתם בכל צעד. גם ברגעים הכי קשים, משפט אחד של אמונה יכול לתת כוח לכולם."
+   },
+   {
+    "q": "הבן השני של חנה אמר למלך: \"אתה יכול לקחת מאיתנו רק את החיים הזמניים\". על מה ביסס את האומץ שלו?",
+    "a": "על האמונה בתחיית המתים – שה' יחיה אותם לעולם",
+    "x": "הוא לימד שמי שדבק בה' – חייו אמיתיים ונצחיים. המלך ניסה לשבור אותם בכוח, ולא הבין שאמונה אמיתית שום כוח לא יכול לשבור."
+   },
+   {
+    "q": "לפני שבנה הקטן מסר את נפשו, חנה חיבקה אותו ושלחה איתו \"שליחות\" לאחד מאבותינו. מה ביקשה שיאמר לו?",
+    "a": "\"לך ואמור לאברהם אבינו: אתה עקדת בן אחד – ואני עקדתי שבעה בנים!\"",
+    "x": "אברהם היה מוכן למסור את בנו היחיד לה' – וחנה ושבעת בניה הלכו בדרכו. 💙 זו אמונה שאין כוח בעולם שיכול לשבור, ונזכיר אותה בכל נר שנדליק."
+   },
+   {
+    "q": "מי היה אפולוניוס, שיהודה המכבי ניצח בקרב הראשון שלו?",
+    "a": "המושל היווני של השומרון",
+    "x": "אפולוניוס יצא לירושלים עם צבא גדול ומצויד כדי לחסל את מרכז המרד בהרים – ויהודה, בלי פחד ובביטחון בה', היכה אותו."
+   },
+   {
+    "q": "במעלה בית חורון פחדו הלוחמים: \"איך נוכל, מעטים, להילחם במחנה גדול כזה?\" מה ענה להם יהודה?",
+    "a": "\"אין מעצור לה' להושיע ברב או במעט\"",
+    "x": "יהודה הזכיר שהישועה באה מה', בין אם הקבוצה גדולה ובין אם קטנה. מיד הסתערו – ומחנה סרון, שר צבא ארם, נשבר."
+   },
+   {
+    "q": "לפני הקרב, יהודה המכבי שלח הביתה חלק מהלוחמים – כמו שהתורה מצווה. את מי, ולמה דווקא כך?",
+    "a": "את מי שהתחתן לא מזמן ואת מי שמפחד – כדי להישאר עם מחנה קטן, טהור ומלא אמונה",
+    "x": "אצל יהודה, הכוח לא נמדד במספר החיילים אלא בביטחון בה'. מחנה קטן וטהור עדיף על צבא גדול ומפוחד."
+   },
+   {
+    "q": "מחנה היוונים באמאוס היה כל כך גדול, שהגיעו איתו גם סוחרים מעמים אחרים. מה הם הביאו, ולמה?",
+    "a": "שלשלאות – כדי לקנות יהודים כעבדים",
+    "x": "הם היו בטוחים שהיוונים ינצחו! אבל יהודה כינס את העם במצפה לתפילה – ובסוף, הסוחרים חזרו בידיים ריקות."
+   },
+   {
+    "q": "גורגיאס יצא לתקוף בלילה בהפתעה. כמה חיילים ופרשים לקח איתו – וכמה לוחמים היו ליהודה כשהסתער עם שחר על מחנה היוונים?",
+    "a": "לגורגיאס – 5,000 חיילים ו־1,000 פרשים; ליהודה – 3,000 לוחמים בלבד",
+    "x": "6,000 לוחמי עילית יצאו לחפש את היהודים בהרים – ובינתיים 3,000 לוחמים עם מעט שריון אבל עם אמונה גדולה הבריחו את המחנה הגדול. כשגורגיאס חזר וראה את המחנה בוער – ברח גם הוא בלי להילחם."
+   },
+   {
+    "q": "בבית צור עמד יהודה המכבי עם 10,000 לוחמים מול צבא של 60,000 חיילים ו־5,000 פרשים. פי כמה היה גדול הצבא היווני, ומה עשה יהודה לפני הקרב?",
+    "a": "פי 6.5 – ויהודה עמד והתפלל לה' שיעזור לו לנצח",
+    "x": "60,000 + 5,000 = 65,000, וזה פי 6.5 מ־10,000. ה' שמע את תפילתו – הצבא העצום נשבר ונסוג, והדרך לירושלים נפתחה. לפני החרב – התפילה."
+   },
+   {
+    "q": "הכהנים הוציאו מההיכל ומהחצרות את כל האבנים שהיוונים נגעו בהן. לאן זרקו אותן?",
+    "a": "רחוק רחוק, אל מקום טמא – שלא יישאר שום זכר לעבודה הזרה",
+    "x": "הם ניקו כל פינה ושטפו את הרצפות, כדי שבית ה' יהיה טהור לגמרי. (את אבני המזבח עצמו לא זרקו – אלא גנזו בכבוד.)"
+   },
+   {
+    "q": "את אבני המזבח הישן שהיוונים טימאו – מה עשו בהן הכהנים, ועד מתי?",
+    "a": "גנזו אותן בכבוד בלשכת בית המוקד – עד שיבוא אליהו הנביא ויורה מה דינן",
+    "x": "הכהנים לא עשו כלום על דעת עצמם – הם שאלו קודם את חכמי התורה. האבנים לא נזרקו, מתוך כבוד לקדושה שהייתה בהן."
+   },
+   {
+    "q": "איך הכינו החשמונאים את בגדי הכהונה החדשים?",
+    "a": "אורגים נאמנים ארגו אותם בחוטים – כל בגד מקשה אחת, בלי תפירה",
+    "x": "היוונים שדדו את הבגדים, ובלעדיהם אי אפשר לעבוד בבית המקדש. הבגדים החדשים נעשו בדיוק לפי התורה – ארבעה לכהן ושמונה לכהן הגדול."
+   },
+   {
+    "q": "הגמרא במסכת מנחות: ממה עשו החשמונאים את המנורה הראשונה שלהם, ולמה?",
+    "a": "משיפודים של ברזל – כי העם היה עני, ומנורת הזהב נשדדה",
+    "x": "רק אחר כך, כשהתעשרו, החליפו אותה במנורת כסף ולבסוף בזהב טהור. העיקר – לקיים את המצווה מיד, גם בפשטות."
+   },
+   {
+    "q": "כמה ימים לקח להביא שמן טהור חדש מאזור מטעי השמן בגליל – ולמה דווקא כך?",
+    "a": "שמונה ימים: ארבעה לכל כיוון – ושם הפיקו שמן בטהרה",
+    "x": "את השמן הפיקו בטהרה, רק מהטיפה הראשונה של הזיתים, בלי לרסק אותם – כדי שהשמן יהיה \"זך\" באמת. ולכן הנס היה צריך להימשך עד שהשמן החדש יגיע."
+   },
+   {
+    "q": "לפי הגמרא (עבודה זרה ט'), כמה שנים נמשכה מלכות בית חשמונאי, וכמה מלכים מלכו בה?",
+    "a": "103 שנים, ומלכו בה 11 מלכים",
+    "x": "אחרי הניצחון, הכוהנים החשמונאים העמידו מלך מתוכם, והמלכות חזרה לישראל עד ימי הורדוס – ובסך הכול נמשכה יותר ממאתיים שנה, עד חורבן בית שני."
+   }
+  ],
+  "fr": [
+   {
+    "q": "Pourquoi les Grecs voulaient-ils justement supprimer la sanctification du mois ?",
+    "a": "Pour brouiller le calendrier – qu'il n'y ait plus ni Roch 'Hodech, ni fêtes",
+    "x": "Sans sanctification du mois, impossible de savoir quand tombent Roch Hachana, Yom Kippour, Pessa'h ou Souccot. Les Grecs voulaient couper le peuple de ses temps sacrés – mais les Sages ont continué à les calculer en secret."
+   },
+   {
+    "q": "Les Grecs ont construit à Jérusalem des stades et des centres sportifs. Pourtant la Torah aussi demande de prendre soin du corps – alors où était le problème ?",
+    "a": "Ils ont fait du corps et du sport « l'essentiel de la vie » – au-dessus de la Torah et de l'âme",
+    "x": "La santé est une mitsva ! Mais les Grecs voulaient que la beauté et la force passent avant tout. Des Juifs hellénisés portaient des chapeaux grecs et avaient honte de la Torah de leurs pères. Le corps est un outil merveilleux – et l'âme lui donne sa direction."
+   },
+   {
+    "q": "Selon le Midrach Vayikra Rabba – combien d'années les Grecs ont-ils dominé Israël ?",
+    "a": "180 ans",
+    "x": "Près de deux cents ans de domination étrangère – et pourtant le peuple d'Israël n'a pas oublié la Torah, jusqu'à ce qu'Hachem envoie le salut par les 'Hachmonaïm."
+   },
+   {
+    "q": "Les fils de Matityahou avaient des surnoms. Quels étaient ceux de Yo'hanan, Chimon et Yonatan ?",
+    "a": "Yo'hanan « HaGadi », Chimon « HaTarsi », Yonatan « HaVafsi »",
+    "x": "Et avec eux – Yéhouda « HaMaccabi » et Elazar « Ha'Horani ». Cinq frères, chacun avec son nom – et un seul but commun."
+   },
+   {
+    "q": "Avant sa mort, Matityahou a réparti les rôles entre ses fils. Quel rôle a reçu Chimon, et lequel Yéhouda ?",
+    "a": "Chimon – « homme de sagesse et de conseil », père et conseiller de ses frères ; Yéhouda – le héros, chef de l'armée",
+    "x": "Chacun a une force différente : la sagesse et le conseil pour Chimon, le courage pour Yéhouda. Quand chacun apporte sa force – ensemble on gagne."
+   },
+   {
+    "q": "Les fils de 'Hanna se sont fortifiés l'un l'autre devant le roi avec un verset de la Torah. Lequel ?",
+    "a": "« Car Hachem jugera Son peuple et prendra pitié de Ses serviteurs »",
+    "x": "Hachem n'abandonne pas Son peuple – Il est avec eux à chaque pas. Même dans les moments les plus durs, une seule phrase de foi peut donner de la force à tous."
+   },
+   {
+    "q": "Le deuxième fils de 'Hanna a dit au roi : « Tu ne peux nous prendre que la vie passagère ». Sur quoi reposait son courage ?",
+    "a": "Sur la foi en la résurrection – Hachem les ferait revivre pour toujours",
+    "x": "Il a enseigné que celui qui est attaché à Hachem a une vie vraie et éternelle. Le roi voulait les briser par la force, sans comprendre qu'aucune force ne brise une foi véritable."
+   },
+   {
+    "q": "Avant que son plus jeune fils ne donne sa vie, 'Hanna l'a serré dans ses bras et lui a confié un « message » pour l'un de nos Patriarches. Que devait-il lui dire ?",
+    "a": "« Va dire à Avraham Avinou : toi, tu as lié un fils sur l'autel – et moi, j'en ai lié sept ! »",
+    "x": "Avraham était prêt à offrir son fils unique à Hachem – et 'Hanna et ses sept fils ont suivi son chemin. 💙 C'est une foi qu'aucune force au monde ne peut briser, et nous nous en souvenons à chaque bougie."
+   },
+   {
+    "q": "Qui était Apollonius, vaincu par Yéhouda HaMaccabi lors de sa première bataille ?",
+    "a": "Le gouverneur grec de la Samarie (Chomron)",
+    "x": "Apollonius est parti vers Jérusalem avec une grande armée bien équipée pour écraser le centre de la révolte dans les montagnes – et Yéhouda, sans peur et confiant en Hachem, l'a battu."
+   },
+   {
+    "q": "À la montée de Beit 'Horon, les combattants avaient peur : « Comment pourrions-nous, si peu nombreux, combattre un si grand camp ? » Qu'a répondu Yéhouda ?",
+    "a": "« Rien n'empêche Hachem de sauver, par beaucoup ou par peu »",
+    "x": "Yéhouda a rappelé que le salut vient d'Hachem, que le groupe soit grand ou petit. Aussitôt ils ont chargé – et le camp de Séron, chef de l'armée d'Aram, s'est brisé."
+   },
+   {
+    "q": "Avant la bataille, Yéhouda HaMaccabi a renvoyé chez eux une partie des combattants – comme l'ordonne la Torah. Lesquels, et pourquoi ?",
+    "a": "Les jeunes mariés et ceux qui avaient peur – pour garder un petit camp pur et plein de foi",
+    "x": "Chez Yéhouda, la force ne se mesurait pas au nombre de soldats mais à la confiance en Hachem. Un petit camp pur vaut mieux qu'une grande armée effrayée."
+   },
+   {
+    "q": "Le camp grec d'Emmaüs était si grand que des marchands d'autres peuples l'accompagnaient. Qu'avaient-ils apporté, et pourquoi ?",
+    "a": "Des chaînes – pour acheter des Juifs comme esclaves",
+    "x": "Ils étaient sûrs que les Grecs gagneraient ! Mais Yéhouda a rassemblé le peuple à Mitspa pour prier – et à la fin, les marchands sont repartis les mains vides."
+   },
+   {
+    "q": "Gorgias est parti attaquer de nuit par surprise. Combien de soldats et de cavaliers avait-il – et combien de combattants avait Yéhouda en chargeant à l'aube le camp grec ?",
+    "a": "Gorgias – 5 000 soldats et 1 000 cavaliers ; Yéhouda – seulement 3 000 combattants",
+    "x": "6 000 combattants d'élite sont partis chercher les Juifs dans les montagnes – pendant que 3 000 combattants, avec peu d'armures mais une grande foi, mettaient en fuite le grand camp. Quand Gorgias est revenu et a vu son camp en flammes – il s'est enfui lui aussi sans combattre."
+   },
+   {
+    "q": "À Beit Tsour, Yéhouda HaMaccabi se tenait avec 10 000 combattants face à 60 000 soldats et 5 000 cavaliers. Combien de fois l'armée grecque était-elle plus grande, et qu'a fait Yéhouda avant la bataille ?",
+    "a": "6,5 fois – et Yéhouda a prié Hachem de l'aider à vaincre",
+    "x": "60 000 + 5 000 = 65 000, soit 6,5 fois 10 000. Hachem a entendu sa prière – l'immense armée s'est brisée et a reculé, et le chemin de Jérusalem s'est ouvert. Avant l'épée – la prière."
+   },
+   {
+    "q": "Les Cohanim ont retiré du Sanctuaire et des cours toutes les pierres touchées par les Grecs. Où les ont-ils jetées ?",
+    "a": "Très loin, dans un endroit impur – pour qu'il ne reste aucune trace de l'idolâtrie",
+    "x": "Ils ont nettoyé chaque coin et lavé les sols, pour que la maison d'Hachem soit entièrement pure. (Les pierres de l'autel lui-même n'ont pas été jetées – mais rangées avec respect.)"
+   },
+   {
+    "q": "Les pierres de l'ancien autel profané par les Grecs – qu'en ont fait les Cohanim, et jusqu'à quand ?",
+    "a": "Ils les ont rangées avec respect dans une salle du Temple – jusqu'à ce qu'Éliyahou le prophète vienne dire leur loi",
+    "x": "Les Cohanim n'ont rien fait de leur propre initiative – ils ont d'abord demandé aux Sages. Les pierres n'ont pas été jetées, par respect pour la sainteté qu'elles avaient eue."
+   },
+   {
+    "q": "Comment les 'Hachmonaïm ont-ils fait les nouveaux vêtements des Cohanim ?",
+    "a": "Des tisserands fidèles les ont tissés – chaque vêtement d'une seule pièce, sans couture",
+    "x": "Les Grecs avaient volé les vêtements, et sans eux on ne peut pas servir au Temple. Les nouveaux ont été faits exactement selon la Torah – quatre pour un Cohen, huit pour le Cohen Gadol."
+   },
+   {
+    "q": "La Guémara (Mena'hot) : en quoi les 'Hachmonaïm ont-ils fait leur première Ménora, et pourquoi ?",
+    "a": "En broches de fer – car le peuple était pauvre, et la Ménora d'or avait été volée",
+    "x": "Seulement plus tard, devenus plus riches, ils l'ont remplacée par une en argent, puis enfin en or pur. L'essentiel – accomplir la mitsva tout de suite, même simplement."
+   },
+   {
+    "q": "Combien de jours fallait-il pour apporter une nouvelle huile pure de la région des oliveraies de Galilée – et pourquoi ?",
+    "a": "Huit jours : quatre dans chaque sens – et là-bas on produisait l'huile dans la pureté",
+    "x": "On produisait l'huile dans la pureté, seulement la première goutte des olives, sans les écraser – pour qu'elle soit vraiment « pure ». C'est pourquoi le miracle devait durer jusqu'à l'arrivée de la nouvelle huile."
+   },
+   {
+    "q": "Selon la Guémara (Avoda Zara 9), combien de temps a duré la royauté des 'Hachmonaïm, et combien de rois y ont régné ?",
+    "a": "103 ans, avec 11 rois",
+    "x": "Après la victoire, les Cohanim 'hachmonaïm ont établi un roi parmi eux, et la royauté est revenue à Israël jusqu'à Hérode – et au total plus de deux cents ans jusqu'à la destruction du Second Temple."
+   }
+  ]
+ }
+}

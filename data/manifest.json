@@ -1,6 +1,28 @@
 {
  "issues": [
   {
+   "series": 9.5,
+   "badge": "🕎",
+   "nopar": true,
+   "label": {
+    "he": "מהדורת חנוכה מיוחדת 🕎",
+    "fr": "Édition spéciale 'Hanoukka 🕎"
+   },
+   "slug": "chanuka-5787",
+   "date": "2026-12-06",
+   "he": "חנוכה",
+   "fr": "'Hanoukka",
+   "file": "data/chanuka-5787.json",
+   "pdf": {
+    "he": "pdf/quiz-chanuka-5787-he.pdf?v=202612061400",
+    "fr": "pdf/quiz-chanuka-5787-fr.pdf?v=202612061400"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-chanuka-5787-he-qcm.pdf?v=202612061400",
+    "fr": "pdf/quiz-chanuka-5787-fr-qcm.pdf?v=202612061400"
+   }
+  },
+  {
    "series": 9,
    "slug": "vayeshev",
    "date": "2026-12-05",

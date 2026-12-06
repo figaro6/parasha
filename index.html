@@ -333,8 +333,8 @@ async function render(){
   }
 
   app.append(el("section",{class:"hero"},
-    `<span class="series">${u.series} <b>${d.series}</b> · ${fmtDate(d.date)}</span>
-     <div class="kicker">${t.kicker} · ${u.parasha} ${t.parasha} · ${lang==="he"?d.year_he:d.year}</div>
+    `<span class="series">${meta.label?`<b>${meta.label[lang]}</b>`:`${u.series} <b>${d.series}</b>`} · ${fmtDate(d.date)}</span>
+     <div class="kicker">${t.kicker} · ${meta.nopar?"":u.parasha+" "}${t.parasha} · ${lang==="he"?d.year_he:d.year}</div>
      <h1>${t.title}</h1><div class="emo" aria-hidden="true">${t.emoji}</div><div class="sub">${t.sub}</div>`));
 
   if(d.dedication){ const ds=[].concat(d.dedication);
@@ -421,7 +421,7 @@ async function render(){
   for(const i of [latest, ...past]){
     if(i===latest && !past.length) continue;
     const c = el("button",{type:"button",class:"acard"+(i.slug===meta.slug?" cur":"")},
-      `<span class="no">${i.series}</span><span><span class="t">${u.parasha} ${i[lang]}</span><br><span class="d">${fmtDate(i.date)}</span></span>${i.slug===latest.slug?`<span class="pill">${u.latest}</span>`:""}`);
+      `<span class="no">${i.badge||i.series}</span><span><span class="t">${i.nopar?"":u.parasha+" "}${i[lang]}</span><br><span class="d">${fmtDate(i.date)}</span></span>${i.slug===latest.slug?`<span class="pill">${u.latest}</span>`:""}`);
     c.onclick = ()=>go(i.slug===latest.slug?null:i.slug);
     list.append(c);
   }
