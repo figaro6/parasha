@@ -1,0 +1,1198 @@
+{
+ "series": 10,
+ "slug": "miketz",
+ "date": "2026-12-12",
+ "print_mc": [
+  1,
+  2,
+  3,
+  4,
+  7,
+  8,
+  10,
+  14,
+  15,
+  19,
+  20,
+  27,
+  30
+ ],
+ "year_he": "ה'תשפ\"ז",
+ "year": "5787",
+ "he": {
+  "parasha": "מקץ",
+  "kicker": "חידון לשולחן השבת",
+  "title": "מהכלא <em>לארמון</em>!",
+  "emoji": "🐄 🌾 🌙 👑 💍 🍯 💰 🏆 🧺 🕯️",
+  "sub": "50 שאלות · 5 שלבים · לגילאי 5 עד 10 – וכל המשפחה",
+  "how": [
+   "אבא או אמא מקריאים את השאלה, והילדים עונים לפי התור – מהקטן לגדול.",
+   "בכל שלב השאלות קצת יותר קשות. כל שלב שווה יותר נקודות!",
+   "הקטנים יכולים לנסות גם שאלות של הגדולים – ואפשר לתת להם רמז 😉",
+   "בסוף סופרים נקודות – והאלוף בוחר מי מקבל את הקינוח ראשון! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "ניצנים",
+    "age": "לקטנטנים (גילאי 5–6) · נקודה אחת לכל תשובה"
+   },
+   {
+    "name": "חוקרים צעירים",
+    "age": "גילאי 6–7 · 2 נקודות לכל תשובה"
+   },
+   {
+    "name": "בלשי הפרשה",
+    "age": "גילאי 7–8 · 3 נקודות לכל תשובה"
+   },
+   {
+    "name": "חכמי השולחן",
+    "age": "גילאי 8–9 · 4 נקודות לכל תשובה"
+   },
+   {
+    "name": "אלופי הפרשה",
+    "age": "גילאי 9–10 · 5 נקודות לכל תשובה"
+   }
+  ],
+  "bye": "שבת שלום ומבורך! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "בחלום הראשון של פרעה, כמה פרות שמנות ויפות עלו ורעו בשדה?",
+    "opts": [
+     "10",
+     "7",
+     "3"
+    ],
+    "a": "7 פרות 🐄",
+    "x": "\"<he>שֶׁבַע פָּרוֹת יְפוֹת מַרְאֶה וּבְרִיאֹת בָּשָׂר</he>\" – פרות שמנות ויפות, שרעו בשקט בעשב הירוק.",
+    "c": 1
+   },
+   {
+    "q": "מה עשו הפרות הרזות והמכוערות לפרות השמנות?",
+    "opts": [
+     "אכלו אותן",
+     "ברחו מהן לתוך הנהר",
+     "רעו לידן בשקט"
+    ],
+    "a": "אכלו אותן – ונשארו רזות כמו קודם",
+    "x": "דבר מוזר מאוד: הרזות אכלו את השמנות, ואי אפשר היה לראות עליהן שום דבר – הן נשארו רזות בדיוק כמו קודם! ובשלב הזה פרעה התעורר.",
+    "c": 0
+   },
+   {
+    "q": "בחלום השני – מה ראה פרעה?",
+    "opts": [
+     "עצים מלאי פירות",
+     "שיבולים",
+     "עדרי כבשים"
+    ],
+    "a": "שיבולים 🌾 – טובות ודקות",
+    "x": "שבע שיבולים מלאות וטובות צמחו על קנה אחד, ואחריהן שבע שיבולים דקות ושדופות. והדקות בלעו את המלאות! 🌾",
+    "c": 1
+   },
+   {
+    "q": "על יד איזה נהר עמד פרעה בחלומו?",
+    "opts": [
+     "נהר הירדן",
+     "היאור – הנילוס",
+     "נהר פרת"
+    ],
+    "a": "היאור – נהר הנילוס 🏞️",
+    "x": "במצרים כמעט לא יורד גשם, וכל המים מגיעים מהנילוס. לכן קראו לו \"<he>הַיְאֹר</he>\" – הנהר שמשקה את כל הארץ.",
+    "c": 1
+   },
+   {
+    "q": "לפני שיוסף נכנס לפני המלך – מה עשו לו?",
+    "opts": [
+     "גילחו את שערו והחליפו את בגדיו",
+     "נתנו לו לאכול סעודה גדולה",
+     "כבלו אותו בשלשלאות"
+    ],
+    "a": "גילחו את שערו והחליפו את בגדיו",
+    "x": "\"<he>וַיְגַלַּח וַיְחַלֵּף שִׂמְלֹתָיו וַיָּבֹא אֶל פַּרְעֹה</he>\" – אחרי שנים בבור, אסור להופיע לפני מלך בלי כבוד. ✂️👔",
+    "c": 0
+   },
+   {
+    "q": "לפי הפתרון של יוסף – על מה רמזו הפרות השמנות?",
+    "opts": [
+     "על שנים של שובע",
+     "על שנים של מלחמה",
+     "על שנים של גשמים"
+    ],
+    "a": "על שנים של שובע – הרבה אוכל בכל הארץ",
+    "x": "הפרות והשיבולים הטובות = שנות שובע. הרזות והדקות = שנות רעב. ובליעה – כי הרעב יהיה כל כך קשה, שישכחו את כל השובע שהיה.",
+    "c": 0
+   },
+   {
+    "q": "פרעה הוריד משהו מהיד שלו ושם אותו על יד יוסף. מה?",
+    "opts": [
+     "את הצמיד שלו",
+     "את השרביט שלו",
+     "את הטבעת שלו"
+    ],
+    "a": "את הטבעת שלו 💍",
+    "x": "\"<he>וַיָּסַר פַּרְעֹה אֶת טַבַּעְתּוֹ מֵעַל יָדוֹ וַיִּתֵּן אֹתָהּ עַל יַד יוֹסֵף</he>\" – טבעת המלך היא סימן שמעכשיו יוסף ממונה על כל מצרים.",
+    "c": 2
+   },
+   {
+    "q": "איך קראו לשני הבנים של יוסף?",
+    "opts": [
+     "גד ואשר",
+     "מנשה ואפרים",
+     "דן ונפתלי"
+    ],
+    "a": "מנשה ואפרים",
+    "x": "שניהם נולדו לפני שנות הרעב. ועד היום מברכים את הילדים בליל שבת: \"<he>יְשִׂימְךָ אֱ-לֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה</he>\" 💙",
+    "c": 1
+   },
+   {
+    "q": "בפעם השנייה יעקב שלח איתם מתנה לשליט מצרים. ממה היא הייתה?",
+    "opts": [
+     "זהב ואבנים טובות",
+     "כבשים ועזים מהעדר",
+     "מעט דבש, בטנים ושקדים"
+    ],
+    "a": "מהדברים הטובים של הארץ – מעט דבש, בטנים ושקדים 🍯",
+    "x": "\"<he>קְחוּ מִזִּמְרַת הָאָרֶץ</he>\" – מהדברים המשובחים שכולם משבחים. ולמה רק \"<he>מְעַט</he>\"? המלבי\"ם: מתנה קטנה היא דרך כבוד – מתנה גדולה נראית כמו שוחד.",
+    "c": 2
+   },
+   {
+    "q": "גביע הכסף של יוסף נמצא בשק של אחד האחים. של מי?",
+    "opts": [
+     "של בנימין",
+     "של ראובן",
+     "של לוי"
+    ],
+    "a": "של בנימין 🏆",
+    "x": "המנהל חיפש מהגדול ועד הקטן, כדי שלא יחשדו שהוא יודע איפה הגביע – ובסוף מצא אותו בשק של בנימין, הצעיר מכולם.",
+    "c": 0
+   },
+   {
+    "q": "מי סיפר לפרעה שבבית הסוהר יש עברי שיודע לפתור חלומות?",
+    "opts": [
+     "שר האופים",
+     "שר הצבא",
+     "שר המשקים"
+    ],
+    "a": "שר המשקים",
+    "x": "פתאום הוא נזכר: \"<he>אֶת חֲטָאַי אֲנִי מַזְכִּיר הַיּוֹם</he>\". הוא ראה איך יוסף פתר בדיוק את החלום שלו ושל שר האופים – והכל התקיים.",
+    "c": 2
+   },
+   {
+    "q": "יוסף לא רק פתר את החלום – הוא גם נתן לפרעה עצה. מה הציע?",
+    "opts": [
+     "למנות איש חכם שיאסוף אוכל בשנים הטובות",
+     "להעביר את כל העם לארץ אחרת",
+     "לחפור עוד תעלות מים מהנהר"
+    ],
+    "a": "למנות איש חכם שיאסוף אוכל בשנים הטובות, לשנים הקשות",
+    "x": "\"<he>וְעַתָּה יֵרֶא פַרְעֹה אִישׁ נָבוֹן וְחָכָם</he>\" – לבנות מחסנים בכל עיר ולשמור בהם תבואה. 💡 לא מספיק להבין מה יקרה – צריך גם להתכונן!",
+    "c": 0
+   },
+   {
+    "q": "בן כמה היה יוסף כשעמד לפני פרעה ונהיה מושל במצרים?",
+    "opts": [
+     "17",
+     "30",
+     "22"
+    ],
+    "a": "בן 30",
+    "x": "\"<he>וְיוֹסֵף בֶּן שְׁלֹשִׁים שָׁנָה בְּעָמְדוֹ לִפְנֵי פַּרְעֹה</he>\" – 13 שנים אחרי שנמכר, בגיל 17. מיד יצא לעבור בכל ארץ מצרים, לראות את השדות והערים.",
+    "c": 1
+   },
+   {
+    "q": "איזה שם חדש נתן פרעה ליוסף?",
+    "opts": [
+     "צפנת פענח",
+     "רעמסס",
+     "פיתום"
+    ],
+    "a": "צפנת פענח",
+    "x": "פירושו: \"מגלה דברים נסתרים\" – מי שמפענח את מה שצפון ונסתר. והמדרש מוסיף: הוא גם מרגיע את רוחם של האנשים.",
+    "c": 0
+   },
+   {
+    "q": "בשנות הרעב, המצרים גילו שהאוכל ששמרו בבתיהם לא יעזור להם. מה קרה לו?",
+    "opts": [
+     "הוא נגנב",
+     "הוא נשרף",
+     "הוא נרקב"
+    ],
+    "a": "הוא נרקב 🤢",
+    "x": "רק האוכל שבמחסנים של יוסף נשאר טרי. רש\"י: יוסף ידע סוד – לשים עם התבואה קצת עפר מהמקום, וכך היא לא נרקבה.",
+    "c": 2
+   },
+   {
+    "q": "המצרים הרעבים צעקו אל פרעה. מה הוא ענה להם?",
+    "opts": [
+     "לכו אל יוסף ועשו מה שיאמר",
+     "חכו בסבלנות עד שירד גשם",
+     "לכו לקנות אוכל בארץ כנען"
+    ],
+    "a": "\"לכו אל יוסף – ומה שיאמר לכם, תעשו\"",
+    "x": "\"<he>לְכוּ אֶל יוֹסֵף אֲשֶׁר יֹאמַר לָכֶם תַּעֲשׂוּ</he>\". פרעה אמר: הוא גזר על התבואה שלכם והיא נרקבה – מה יהיה אם יגזור עלינו?! 😨",
+    "c": 0
+   },
+   {
+    "q": "כשהאחים הגיעו לפני השליט – מה הם עשו?",
+    "opts": [
+     "נישקו את ידו",
+     "עמדו זקופים בשתיקה",
+     "השתחוו לו"
+    ],
+    "a": "השתחוו לו אפיים ארצה",
+    "x": "\"<he>וַיִּשְׁתַּחֲווּ לוֹ אַפַּיִם אָרְצָה</he>\" – כמו שנוהגים לפני שליט. הם לא ידעו שזה יוסף... אבל הוא ידע – ונזכר בחלומות שחלם כנער. 🌾",
+    "c": 2
+   },
+   {
+    "q": "במה האשים יוסף את אחיו?",
+    "opts": [
+     "שהם גנבים מהשוק",
+     "שהם מרגלים",
+     "שהם מעלימים מס"
+    ],
+    "a": "\"מרגלים אתם!\" 🕵️",
+    "x": "\"<he>מְרַגְּלִים אַתֶּם, לִרְאוֹת אֶת עֶרְוַת הָאָרֶץ בָּאתֶם</he>\" – באתם לבדוק מאיפה קל לכבוש את העיר. והראיה: נכנסתם בעשרה שערים שונים!",
+    "c": 1
+   },
+   {
+    "q": "כמה ימים שם יוסף את כל האחים במשמר?",
+    "opts": [
+     "7",
+     "10",
+     "3"
+    ],
+    "a": "3 ימים",
+    "x": "למה דווקא שלושה? בעל הטורים: כנגד שלושה דברים שעשו לו – הפשיטו את כתונתו, השליכו אותו לבור ומכרו אותו. ומדרש רבה: ה' לא משאיר צדיקים בצרה יותר משלושה ימים.",
+    "c": 2
+   },
+   {
+    "q": "אחד האחים נשאר אסור במצרים, כשהאחרים חזרו הביתה. מי?",
+    "opts": [
+     "ראובן",
+     "יהודה",
+     "שמעון"
+    ],
+    "a": "שמעון",
+    "x": "יוסף אסר אותו לנגד עיניהם – אבל מיד כשהלכו, שחרר אותו, נתן לו לאכול ולשתות ורחץ אותו. 💙 גם כשהיה צריך להיות קשוח – הלב שלו נשאר רחום.",
+    "c": 2
+   },
+   {
+    "q": "בדרך הביתה, באכסניה, לוי פתח את השק כדי לתת אוכל לחמור – ומצא בו את הכסף ששילם! איך הגיבו האחים?",
+    "opts": [
+     "שמחו על המתנה מהשליט",
+     "נבהלו – פחדו שיאשימו אותם בגניבה",
+     "חילקו את הכסף ביניהם"
+    ],
+    "a": "נבהלו מאוד – פחדו שיאשימו אותם בגניבה",
+    "x": "\"<he>וַיֵּצֵא לִבָּם וַיֶּחֶרְדוּ</he>\" – ושאלו: \"<he>מַה זֹּאת עָשָׂה אֱ-לֹהִים לָנוּ</he>?\" רד\"ק: יוסף הורה לשים את הכסף של לוי למעלה – ושל השאר בעומק השק, כדי שיגלו רק בבית.",
+    "c": 1
+   },
+   {
+    "q": "האחים אמרו זה לזה: \"אבל אשמים אנחנו על אחינו\". על מה הרגישו אשמים?",
+    "opts": [
+     "שלא ריחמו על יוסף כשהתחנן",
+     "שלא הביאו מספיק כסף",
+     "שהשאירו את אביהם לבד"
+    ],
+    "a": "שלא ריחמו על יוסף כשהתחנן אליהם",
+    "x": "\"<he>אֲשֶׁר רָאִינוּ צָרַת נַפְשׁוֹ בְּהִתְחַנְנוֹ אֵלֵינוּ וְלֹא שָׁמָעְנוּ</he>\". הם הבינו: הצרה הזו באה מידה כנגד מידה. 💡 צדיקים לא אומרים \"סתם מזל רע\" – הם בודקים את המעשים.",
+    "c": 0
+   },
+   {
+    "q": "האחים דיברו ביניהם בחופשיות מול השליט. למה הם לא חששו שהוא יבין אותם?",
+    "opts": [
+     "כי הוא דיבר איתם דרך מתורגמן",
+     "כי הוא יצא באותו רגע מהחדר",
+     "כי הם לחשו בשקט מאוד"
+    ],
+    "a": "כי הוא דיבר איתם דרך מתורגמן – והם חשבו שהוא לא מבין את שפתם",
+    "x": "\"<he>וְהֵם לֹא יָדְעוּ כִּי שֹׁמֵעַ יוֹסֵף כִּי הַמֵּלִיץ בֵּינֹתָם</he>\" – יוסף דיבר מצרית, ומתורגמן תרגם. אבל הוא הבין כל מילה...",
+    "c": 0
+   },
+   {
+    "q": "יוסף שמע את אחיו מתחרטים על מה שעשו לו. מה עשה?",
+    "opts": [
+     "התעלם והמשיך לדבר",
+     "הסתובב ובכה בסתר",
+     "כעס וצעק עליהם"
+    ],
+    "a": "הסתובב מהם ובכה בסתר 😢",
+    "x": "\"<he>וַיִּסֹּב מֵעֲלֵיהֶם וַיֵּבְךְּ</he>\" – השליט החזק במצרים לא יכול היה לעצור את הדמעות. כששומעים חרטה אמיתית – הלב נפתח. 💙",
+    "c": 1
+   },
+   {
+    "q": "הבכור הציע ליעקב: \"את שני בני תמית אם לא אביאנו אליך\". למה יעקב לא הסכים להצעה?",
+    "opts": [
+     "כי ראובן כבר הבטיח בעבר ולא קיים",
+     "כי גם הבנים של ראובן הם נכדיו",
+     "כי חשב שהשליט ישכח מהעניין"
+    ],
+    "a": "כי גם הבנים של ראובן הם הנכדים שלו!",
+    "x": "\"אתה רוצה שאאבד גם את הנכדים?\" 😔 הצעה מתוך לב טוב – אבל לא מחושבת. בנימין הוא הבן היחיד שנשאר ליעקב מרחל, ויעקב פחד שיקרה לו אסון בדרך.",
+    "c": 1
+   },
+   {
+    "q": "אחד האחים טען בפני יעקב: אם בנימין ירד – אולי יקרה משהו ואולי לא. אבל אם לא ירד – מה יקרה בוודאות?",
+    "opts": [
+     "כל המשפחה תמות ברעב",
+     "השליט יבוא בעצמו לכנען",
+     "לא יוכלו לקנות עוד צאן"
+    ],
+    "a": "כל המשפחה תמות ברעב",
+    "x": "הרעב הלך והחמיר, והאוכל נגמר. \"<he>וְנִחְיֶה וְלֹא נָמוּת גַּם אֲנַחְנוּ גַּם אַתָּה גַּם טַפֵּנוּ</he>\". 💡 כשצריך להחליט – שוקלים: ספק סכנה מול סכנה ודאית.",
+    "c": 0
+   },
+   {
+    "q": "איזה אח הצליח בסוף לשכנע את יעקב, כשאמר \"אנכי אערבנו\"?",
+    "opts": [
+     "ראובן",
+     "לוי",
+     "יהודה"
+    ],
+    "a": "יהודה",
+    "x": "\"<he>אָנֹכִי אֶעֶרְבֶנּוּ... וְחָטָאתִי לְךָ כָּל הַיָּמִים</he>\" – הוא היה מוכן להיחשב חוטא לנצח, אפילו בעולם הבא! 💪 מנהיג אמיתי לוקח אחריות.",
+    "c": 2
+   },
+   {
+    "q": "יעקב אמר לבניו לקחת איתם כסף כפול – \"כסף משנה\". למה?",
+    "opts": [
+     "אולי המחיר עלה, ולהחזיר כסף שאולי הגיע בטעות",
+     "כדי לקנות פי שניים אוכל",
+     "כדי לשלם לשומרים בשער"
+    ],
+    "a": "אולי המחיר עלה – וכדי להחזיר את הכסף שחזר בשקים, אולי בטעות",
+    "x": "\"<he>אוּלַי מִשְׁגֶּה הוּא</he>\" – יעקב לא רצה שיחזיקו אפילו פרוטה שאינה שלהם. 💡 יושר – גם כשאף אחד לא דורש.",
+    "c": 0
+   },
+   {
+    "q": "האחים פחדו להיכנס לבית השליט, ודיברו עם מנהל הבית בפתח. מה הוא אמר להם?",
+    "opts": [
+     "אל תיראו – אלוקיכם נתן לכם מטמון",
+     "היכנסו מהר, האדון כועס מאוד",
+     "חכו בחוץ עד הערב"
+    ],
+    "a": "\"שלום לכם, אל תיראו – אלוקיכם נתן לכם מטמון בשקים\"",
+    "x": "\"<he>שָׁלוֹם לָכֶם אַל תִּירָאוּ</he>\" – הכסף שלכם הגיע אליי, והזמנתם לכאן היא לשלום. ואז הוציא אליהם את האח שנשאר אסור. 🕊️",
+    "c": 0
+   },
+   {
+    "q": "בסעודה, יוסף הושיב את האחים בדיוק לפי סדר הלידה – והם השתוממו. איך הוא \"ידע\"?",
+    "opts": [
+     "שאל כל אחד בן כמה הוא",
+     "הקיש על הגביע ו\"ניחש\"",
+     "קרא מכתב ששלח יעקב"
+    ],
+    "a": "הקיש על הגביע והעמיד פנים שהוא מנחש בו",
+    "x": "\"ראובן, שמעון, לוי, יהודה, יששכר וזבולון – בני אם אחת, שבו כך...\" ולבנימין אמר: \"לו אין אם, וגם לי אין אם – שישב לידי\". 🍽️",
+    "c": 1
+   },
+   {
+    "q": "הפרות השמנות רעו \"באחו\". רש\"י מפרש: אגם. הרמב\"ן מפרש אחרת – מה, ולמה נקרא כך?",
+    "opts": [
+     "עשב שצומח יחד – \"באחווה\"",
+     "שדה שהיה שייך לאחים",
+     "מקום שבו אוחזים ומאכילים בהמות"
+    ],
+    "a": "עשב שגדל על שפת הנהר – ונקרא \"אחו\" כי הוא צומח יחד, \"באחווה\"",
+    "x": "הרמב\"ן: מיני עשבים שגדלים צפופים זה לצד זה על שפת הנהר – כמו אחים. 🌿 גם במילה אחת בתורה מסתתר שיעור קטן על אחדות.",
+    "c": 0
+   },
+   {
+    "q": "המדרש הגדול: מה שאדם חושב ביום – מראים לו בחלומו בלילה. אז מה חשב פרעה ביום, שבחלום ראה את עצמו עומד \"על\" הנהר?",
+    "opts": [
+     "שהנהר עומד להתייבש",
+     "שהוא עצמו אלוה, מעל הנהר",
+     "שהוא רוצה לבנות גשר חדש"
+    ],
+    "a": "שהוא עצמו אלוה – עומד מעל הנהר שהמצרים עבדו לו",
+    "x": "פרעה אמר \"<he>לִי יְאֹרִי וַאֲנִי עֲשִׂיתִנִי</he>\" – רשע \"עומד על\" האליל שלו. ואילו אצל יעקב כתוב: \"<he>וְהִנֵּה ה' נִצָּב עָלָיו</he>\" – ה' עומד מעליו ושומר עליו. 💡 מה שחושבים ביום – זה מה שאנחנו.",
+    "c": 1
+   },
+   {
+    "q": "חרטומי מצרים הציעו לפרעה הרבה פתרונות – והוא דחה את כולם. לפי המלבי\"ם, מה היה חסר בהם?",
+    "opts": [
+     "הם לא הסבירו למה היו שני חלומות",
+     "הם פחדו לומר לו דבר רע",
+     "הם דיברו רק על פרעה, לא על כל הממלכה"
+    ],
+    "a": "הם דיברו רק על פרעה עצמו – והוא הבין שהחלום נוגע לכל הממלכה",
+    "x": "חלום של מלך הוא עניין של כל המדינה. ומן השמים גרמו ש\"<he>אָבְדָה חָכְמַת חֲכָמָיו</he>\" – כדי שיוסף ייצא לחירות ויעלה לגדולה. 🌟",
+    "c": 2
+   },
+   {
+    "q": "מי שסיפר לפרעה על יוסף תיאר אותו כ\"נער עברי עבד\". רש\"י: לכל מילה הייתה מטרה. מה?",
+    "opts": [
+     "לשבח אותו ולהראות כמה הוא צנוע",
+     "להקטין אותו כדי שלא יגיע לגדולה",
+     "להסביר לפרעה מאיפה הוא בא"
+    ],
+    "a": "להקטין אותו – שפרעה לא ימנה אותו לגדולה",
+    "x": "\"נער\" – שוטה, לא ראוי לגדולה (והוא היה בן 30!). \"עברי\" – לא יודע מצרית. \"עבד\" – ובחוקי מצרים עבד לא יכול למלוך. 😔 גם כשרשעים עושים טובה – היא אף פעם לא שלמה.",
+    "c": 1
+   },
+   {
+    "q": "בסעודה יוסף הפציר באחים לשתות יין. הגור אריה מסביר מה חשבו האחים – ולמה דווקא שתו איתו?",
+    "opts": [
+     "כי פחדו לסרב לשליט",
+     "כדי שיראה שאין להם שום סוד להסתיר",
+     "כי היו צמאים מהדרך הארוכה"
+    ],
+    "a": "חשבו שהוא עדיין חושד בהם ורוצה ש\"ייכנס יין ויצא סוד\" – ולכן שתו בכוונה, כדי שיראה שאין להם מה להסתיר",
+    "x": "\"<he>וַיִּשְׁתּוּ וַיִּשְׁכְּרוּ עִמּוֹ</he>\" – וכשיוסף ראה שהם לא מגלים שום סוד, הפסיק לחשוד. ופעם ראשונה מאז המכירה – גם הם וגם יוסף שתו יין. 🍷",
+    "c": 1
+   },
+   {
+    "q": "יועצי פרעה טענו: מלך מצרים חייב לדעת 70 לשונות! איך ידע יוסף את כולן?",
+    "opts": [
+     "למד אותן מהסוחרים שעברו במצרים",
+     "למד אותן מספרים בבית פוטיפר",
+     "המלאך גבריאל לימד אותו והוסיף אות לשמו"
+    ],
+    "a": "המלאך גבריאל לימד אותו בלילה, והוסיף לשמו אות משמו של ה' – \"יהוסף\"",
+    "x": "בהתחלה יוסף לא הצליח לקלוט, עד שהמלאך הוסיף לשמו את האות ה\"א. \"<he>עֵדוּת בִּיהוֹסֵף שָׂמוֹ... שְׂפַת לֹא יָדַעְתִּי אֶשְׁמָע</he>\" (תהלים). ופרעה בחן אותו – ויוסף ענה בכל השפות!",
+    "c": 2
+   },
+   {
+    "q": "לפני מרכבת יוסף קראו \"אברך!\". רש\"י מפרק את המילה לשניים. מה פירושה?",
+    "opts": [
+     "אב בחכמה ורך בשנים",
+     "אבא של כל המצרים",
+     "ברכה לחיים ארוכים"
+    ],
+    "a": "\"אב\" בחכמה ו\"רך\" בשנים – חכם כמו זקן, צעיר בגיל",
+    "x": "ופירוש נוסף: מלשון \"ברך\" – שכולם כורעים על ברכיהם לפניו. 👑 חכמה לא תלויה בגיל – אלא בלב פתוח ללמוד.",
+    "c": 0
+   },
+   {
+    "q": "יוסף דרש מהמצרים להימול לפני שקיבלו אוכל. מה אחד הטעמים לכך?",
+    "opts": [
+     "רצה שיהיו חזקים לעבודה",
+     "פרעה ביקש סימן מיוחד לעבדיו",
+     "רצה לקרב אותם לה'"
+    ],
+    "a": "הוא רצה לקרב אותם לה' (וגם – שלא ילעגו לאחיו כשיגיעו למצרים)",
+    "x": "מדרש רבה: רצה לקרב אותם לשמים. ועוד: יוסף ידע שאחיו יבואו לגור במצרים, ולא רצה שילעגו להם על שהם נימולים. והמשנה למלך: לפני מתן תורה, מצוות מילה הייתה לכל בני נח.",
+    "c": 2
+   },
+   {
+    "q": "התורה כותבת \"וירדו אחי יוסף עשרה\" – ולא \"בני יעקב\". מה היא רוצה ללמד אותנו?",
+    "opts": [
+     "שיעקב כבר שכח את יוסף",
+     "שהם ירדו בלי רשות מאביהם",
+     "שהם התחרטו וירדו כאחים של יוסף"
+    ],
+    "a": "שהם התחרטו – וירדו כאחים של יוסף, מוכנים לחפש ולפדות אותו",
+    "x": "הם החליטו לחפש אותו בשווקי העבדים ולפדות אותו בכל מחיר. 💙 ו\"עשרה\"? כי עשרה צדיקים יחד יכולים לבטל גזירות – כמו שאברהם התפלל \"<he>אוּלַי יִמָּצְאוּן שָׁם עֲשָׂרָה</he>\".",
+    "c": 2
+   },
+   {
+    "q": "יעקב ציווה שכל אחד מהאחים ייכנס למצרים בשער אחר. למה?",
+    "opts": [
+     "כדי שלא תשלוט בהם עין הרע",
+     "כדי למצוא אוכל זול יותר",
+     "כי השערים היו צרים מאוד"
+    ],
+    "a": "כדי שלא תשלוט בהם עין הרע – כי כולם היו יפים וגיבורים",
+    "x": "עשרה אחים יפים וחזקים שנכנסים יחד – כולם מסתכלים! 🧿 ודווקא הזהירות הזו שימשה אחר כך את יוסף כ\"ראיה\" נגדם...",
+    "c": 0
+   },
+   {
+    "q": "יוסף ביקש פעמיים מאדם שיזכיר אותו לפני פרעה – ונשאר בבור עוד שנתיים. למה, לפי חז\"ל?",
+    "opts": [
+     "כי בדרגתו היה צריך לבטוח רק בה'",
+     "כי פרעה לא היה פנוי לשמוע",
+     "כי לא היה לו מי שיתרגם"
+    ],
+    "a": "כי בדרגה הגבוהה שלו, היה צריך לבטוח רק בה' – ולא בבן אדם",
+    "x": "על כל בקשה – שנה. ובדיוק שנתיים מהיום ששר המשקים יצא, פרעה חלם. ⏳ המדרש: פרעה חלם את החלום כל לילה במשך השנתיים – ושכח, עד שהגיע הזמן של יוסף לצאת.",
+    "c": 0
+   },
+   {
+    "q": "פרעה אמר: \"שמעתי עליך שאתה פותר חלומות\" – ויוסף לא לקח לעצמו שום כבוד. מה אומר המדרש תנחומא שאמר לו הקב\"ה על כך?",
+    "opts": [
+     "\"היית צריך לומר שזו החכמה שלך\"",
+     "\"תשתוק עד שישאלו אותך\"",
+     "\"לא רצית להתגדל – תעלה לגדולה ולמלכות\""
+    ],
+    "a": "\"אתה לא רצית להתגדל – חייך שתעלה לגדולה ולמלכות\"",
+    "x": "יוסף אמר: \"<he>בִּלְעָדָי, אֱ-לֹהִים יַעֲנֶה אֶת שְׁלוֹם פַּרְעֹה</he>\" – החכמה לא שלי. 👑 ודווקא מי שלא רודף אחרי הכבוד – הכבוד רודף אחריו.",
+    "c": 2
+   },
+   {
+    "q": "למה הקב\"ה הראה לפרעה הרשע חלומות כאלה? המדרש תנחומא: \"במה שמכה – בו הוא מרפא\". איך זה מתקיים אצל יוסף?",
+    "opts": [
+     "נמכר בגלל קנאה – ועלה בזכות יופיו",
+     "ירד בגלל חלומות – ועלה בזכות חלומות",
+     "ירד לבור – ועלה בזכות סולם"
+    ],
+    "a": "יוסף ירד בגלל חלומות – ועלה לגדולה בזכות חלומות",
+    "x": "האחים מכרו אותו בגלל חלומותיו – \"<he>הִנֵּה בַּעַל הַחֲלֹמוֹת הַלָּזֶה בָּא</he>\" – ובזכות חלומות פרעה הוא נהיה משנה למלך. 🌙 מה שנראה כמו המכה – הופך לתרופה.",
+    "c": 1
+   },
+   {
+    "q": "יעקב בירך את בניו: \"וא-ל ש-די יתן לכם רחמים\". רש\"י מביא מדרש על השם \"ש-די\". מה ביקש יעקב?",
+    "opts": [
+     "שיביא די אוכל לכל המשפחה",
+     "שהשליט ידבר עם בניו בשפתם",
+     "שיאמר \"די\" לצרות שלי"
+    ],
+    "a": "מי שאמר לעולם \"די!\" – שיאמר \"די\" לצרות שלי",
+    "x": "כשנברא העולם, השמים והארץ התפשטו עד שה' אמר להם \"די\". ויעקב התפלל: די לצרות! לבן, עשו, רחל, דינה, יוסף, שמעון – ועכשיו בנימין. 🙏",
+    "c": 2
+   },
+   {
+    "q": "בנימין סיפר ליוסף שלכל אחד מעשרת בניו קרא שם שרומז על אחיו האבוד. מה רומז השם \"חופים\"?",
+    "opts": [
+     "הוא היה מכוסה בבגדים יפים",
+     "לא ראה את החופה שלי ואני לא ראיתי את שלו",
+     "הוא גר ליד חוף הים"
+    ],
+    "a": "\"הוא לא ראה את החופה שלי – ואני לא ראיתי את החופה שלו\"",
+    "x": "וכך כל השמות: \"בלע\" – נבלע בין העמים, \"גרא\" – גר בארץ נכריה, \"מופים\" – למד תורה מפי אבי. 😢 כששמע יוסף, \"<he>נִכְמְרוּ רַחֲמָיו</he>\", מיהר לחדרו ובכה שם.",
+    "c": 1
+   },
+   {
+    "q": "בסעודה קיבל בנימין פי חמישה מכל אחד מאחיו. מי נתן לו את המנות הנוספות?",
+    "opts": [
+     "המשרתים המצריים",
+     "ארבעת האחים הגדולים",
+     "יוסף, אשתו ושני בניו"
+    ],
+    "a": "יוסף, אשתו אסנת ושני בניו – כל אחד נתן לו את מנתו",
+    "x": "מנה משלו + מנה של יוסף + של אסנת + של שני הבנים = חמש מנות. היפה תואר: לא כדי שיאכל הרבה – אלא כדי שיבחר מכל המטעמים מה שהוא רוצה. 🍽️",
+    "c": 2
+   },
+   {
+    "q": "יוסף ציווה לטמון דווקא גביע של כסף. לפי הפסיקתא זוטרתא – למה דווקא כסף?",
+    "opts": [
+     "כי זה היה הגביע הכי יקר שלו",
+     "כי מכרו את יוסף בכסף, ובכסף יתקנו",
+     "כי כסף קל יותר להחביא בשק"
+    ],
+    "a": "כי הם מכרו את יוסף בכסף – ועכשיו \"בכסף\" יתקנו את המכירה",
+    "x": "\"בכסף מכרוהו ובכסף צערם\" – יבוא גביע הכסף ויכפר על עשרים הכסף שמכרוהו בהם. ⚖️ ה' מסדר את התיקון בדיוק לפי החטא.",
+    "c": 1
+   },
+   {
+    "q": "האחים היו בטוחים בעצמם ואמרו: \"אשר ימצא אתו מעבדיך – ומת\". המושב זקנים שואל: יעקב אמר פעם משפט דומה ללבן, והוא התקיים. למה הפעם האח שאצלו נמצא הגביע לא נפגע?",
+    "opts": [
+     "כי הוא לא באמת גנב",
+     "כי הוא היה הצעיר ביותר",
+     "כי יוסף התפלל עליו"
+    ],
+    "a": "כי הוא לא באמת גנב – מנהל הבית הוא ששם שם את הגביע",
+    "x": "הקללה חלה רק על מי שגנב באמת. ומנהל בית יוסף אמר: אמנם כך ראוי – אבל רק מי שנמצא אצלו הגביע יהיה עבד, והשאר נקיים. ⚖️",
+    "c": 0
+   },
+   {
+    "q": "האור החיים כותב שבעלילת הגביע יוסף התכוון לכמה דברים. מה רצה לבדוק אצל האחים?",
+    "opts": [
+     "אם הם יודעים להחזיר אבידה",
+     "אם יכבדו את מנהגי מצרים",
+     "אם יסכנו את עצמם בשביל אחיהם"
+    ],
+    "a": "אם הם יסכנו את עצמם בשביל אחיהם – וכך יתקנו את חוסר האחווה במכירה",
+    "x": "פעם הם עזבו אח בצרה. הפעם – אם יעמדו כולם מאחוריו, התיקון שלם. 💙 וזה בדיוק מה שקרה: כולם קרעו את בגדיהם וחזרו יחד העירה.",
+    "c": 2
+   },
+   {
+    "q": "🌟 שאלת הזהב: יוסף, השליט החזק ביותר במצרים, היה יכול לנקום באחיו על כל מה שעשו לו. למה בכל זאת הקשה עליהם כל כך?",
+    "opts": [
+     "כדי ללמד אותם לכבד את המצרים",
+     "כדי לעזור להם לחזור בתשובה ולכפר על המכירה",
+     "כדי לקבל מהם עוד כסף"
+    ],
+    "a": "לא כדי לנקום – אלא כדי לבדוק אם חזרו בתשובה, ולעזור להם לכפר על המכירה",
+    "x": "יוסף הצדיק לא רצה להזיק להם, רק לתקן. ובכל רגע – כשהם התחרטו, כשראה את בנימין, כששמע את שמות הבנים – הוא הלך הצידה ובכה. 💛 כך נראית אהבה אמיתית בין אחים: אפילו כשצריך להיות קשוח – הלב בוכה מאהבה.",
+    "c": 1
+   }
+  ]
+ },
+ "fr": {
+  "parasha": "Mikets",
+  "kicker": "Quiz pour la table du Chabbat",
+  "title": "De la prison <em>au palais</em> !",
+  "emoji": "🐄 🌾 🌙 👑 💍 🍯 💰 🏆 🧺 🕯️",
+  "sub": "50 questions · 5 niveaux · de 5 à 10 ans – et toute la famille",
+  "how": [
+   "Papa ou maman lit la question, et les enfants répondent chacun à leur tour – du plus petit au plus grand.",
+   "À chaque niveau, les questions sont un peu plus difficiles. Chaque niveau rapporte plus de points !",
+   "Les petits peuvent aussi essayer les questions des grands – et on peut leur donner un indice 😉",
+   "À la fin, on compte les points – et le champion choisit qui reçoit le dessert en premier ! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "Bourgeons",
+    "age": "Les tout-petits (5–6 ans) · 1 point par réponse"
+   },
+   {
+    "name": "Jeunes chercheurs",
+    "age": "6–7 ans · 2 points par réponse"
+   },
+   {
+    "name": "Détectives de la paracha",
+    "age": "7–8 ans · 3 points par réponse"
+   },
+   {
+    "name": "Les sages de la table",
+    "age": "8–9 ans · 4 points par réponse"
+   },
+   {
+    "name": "Champions de la paracha",
+    "age": "9–10 ans · 5 points par réponse"
+   }
+  ],
+  "bye": "Chabbat Chalom OuMévorakh ! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "Dans le premier rêve de Pharaon, combien de vaches grasses et belles sont montées paître ?",
+    "opts": [
+     "10",
+     "7",
+     "3"
+    ],
+    "a": "7 vaches 🐄",
+    "x": "« <he>שֶׁבַע פָּרוֹת יְפוֹת מַרְאֶה וּבְרִיאֹת בָּשָׂר</he> » – des vaches grasses et belles, qui broutaient tranquillement l'herbe verte.",
+    "c": 1
+   },
+   {
+    "q": "Qu'ont fait les vaches maigres et laides aux vaches grasses ?",
+    "opts": [
+     "Elles les ont mangées",
+     "Elles se sont enfuies dans le fleuve",
+     "Elles ont brouté tranquillement à côté"
+    ],
+    "a": "Elles les ont mangées – et sont restées aussi maigres qu'avant",
+    "x": "Une chose très étrange : les maigres ont mangé les grasses, et on ne voyait rien sur elles – elles sont restées exactement aussi maigres ! À ce moment-là, Pharaon s'est réveillé.",
+    "c": 0
+   },
+   {
+    "q": "Dans le second rêve – qu'a vu Pharaon ?",
+    "opts": [
+     "Des arbres pleins de fruits",
+     "Des épis",
+     "Des troupeaux de moutons"
+    ],
+    "a": "Des épis 🌾 – des bons et des maigres",
+    "x": "Sept épis pleins et beaux poussaient sur une seule tige, puis sept épis maigres et desséchés. Et les maigres ont avalé les pleins ! 🌾",
+    "c": 1
+   },
+   {
+    "q": "Au bord de quel fleuve Pharaon se tenait-il dans son rêve ?",
+    "opts": [
+     "Le Jourdain",
+     "Le Yéor – le Nil",
+     "L'Euphrate"
+    ],
+    "a": "Le Yéor – le Nil 🏞️",
+    "x": "En Égypte il ne pleut presque pas, et toute l'eau vient du Nil. C'est pourquoi on l'appelait « <he>הַיְאֹר</he> » – le fleuve qui arrose tout le pays.",
+    "c": 1
+   },
+   {
+    "q": "Avant que Yossef n'entre chez le roi – qu'a-t-on fait ?",
+    "opts": [
+     "On l'a rasé et on lui a changé ses vêtements",
+     "On lui a servi un grand repas",
+     "On l'a enchaîné"
+    ],
+    "a": "On l'a rasé et on lui a changé ses vêtements",
+    "x": "« <he>וַיְגַלַּח וַיְחַלֵּף שִׂמְלֹתָיו וַיָּבֹא אֶל פַּרְעֹה</he> » – après des années au cachot, on ne se présente pas devant un roi n'importe comment. ✂️👔",
+    "c": 0
+   },
+   {
+    "q": "Selon l'explication de Yossef – qu'annonçaient les vaches grasses ?",
+    "opts": [
+     "Des années d'abondance",
+     "Des années de guerre",
+     "Des années de pluie"
+    ],
+    "a": "Des années d'abondance – beaucoup de nourriture dans tout le pays",
+    "x": "Les vaches et les épis beaux = des années d'abondance. Les maigres = des années de famine. Et ils les avalent – car la famine sera si dure qu'on oubliera toute l'abondance d'avant.",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a retiré quelque chose de sa main et l'a mis à la main de Yossef. Quoi ?",
+    "opts": [
+     "Son bracelet",
+     "Son sceptre",
+     "Son anneau"
+    ],
+    "a": "Son anneau 💍",
+    "x": "« <he>וַיָּסַר פַּרְעֹה אֶת טַבַּעְתּוֹ מֵעַל יָדוֹ וַיִּתֵּן אֹתָהּ עַל יַד יוֹסֵף</he> » – l'anneau du roi est le signe que désormais Yossef dirige toute l'Égypte.",
+    "c": 2
+   },
+   {
+    "q": "Comment s'appelaient les deux fils de Yossef ?",
+    "opts": [
+     "Gad et Acher",
+     "Ménaché et Éphraïm",
+     "Dan et Naftali"
+    ],
+    "a": "Ménaché et Éphraïm",
+    "x": "Tous deux sont nés avant les années de famine. Et aujourd'hui encore, on bénit les enfants le vendredi soir : « <he>יְשִׂימְךָ אֱ-לֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה</he> » 💙",
+    "c": 1
+   },
+   {
+    "q": "La deuxième fois, Yaakov a envoyé un cadeau au gouverneur d'Égypte. En quoi consistait-il ?",
+    "opts": [
+     "De l'or et des pierres précieuses",
+     "Des moutons et des chèvres",
+     "Un peu de miel, des pistaches et des amandes"
+    ],
+    "a": "Les bonnes choses du pays – un peu de miel, des pistaches et des amandes 🍯",
+    "x": "« <he>קְחוּ מִזִּמְרַת הָאָרֶץ</he> » – les meilleurs produits, ceux que tout le monde vante. Et pourquoi seulement « un peu » ? Le Malbim : un petit cadeau, c'est une marque de respect – un gros ressemble à un pot-de-vin.",
+    "c": 2
+   },
+   {
+    "q": "La coupe d'argent de Yossef a été trouvée dans le sac de l'un des frères. Lequel ?",
+    "opts": [
+     "Celui de Binyamin",
+     "Celui de Réouven",
+     "Celui de Lévi"
+    ],
+    "a": "Celui de Binyamin 🏆",
+    "x": "L'intendant a fouillé du plus grand au plus petit, pour qu'on ne soupçonne pas qu'il savait où était la coupe – et l'a finalement trouvée dans le sac de Binyamin, le plus jeune.",
+    "c": 0
+   },
+   {
+    "q": "Qui a raconté à Pharaon qu'il y avait en prison un Hébreu qui savait expliquer les rêves ?",
+    "opts": [
+     "Le chef des panetiers",
+     "Le chef de l'armée",
+     "Le chef des échansons"
+    ],
+    "a": "Le chef des échansons",
+    "x": "Soudain il se souvient : « <he>אֶת חֲטָאַי אֲנִי מַזְכִּיר הַיּוֹם</he> ». Il avait vu Yossef expliquer exactement son rêve et celui du chef des panetiers – et tout s'était réalisé.",
+    "c": 2
+   },
+   {
+    "q": "Yossef n'a pas seulement expliqué le rêve – il a aussi donné un conseil à Pharaon. Lequel ?",
+    "opts": [
+     "Nommer un homme sage qui amasse de la nourriture",
+     "Emmener tout le peuple dans un autre pays",
+     "Creuser plus de canaux depuis le fleuve"
+    ],
+    "a": "Nommer un homme sage qui amasse de la nourriture pendant les bonnes années, pour les années difficiles",
+    "x": "« <he>וְעַתָּה יֵרֶא פַרְעֹה אִישׁ נָבוֹן וְחָכָם</he> » – construire des greniers dans chaque ville et y garder le grain. 💡 Il ne suffit pas de comprendre ce qui va arriver – il faut aussi s'y préparer !",
+    "c": 0
+   },
+   {
+    "q": "Quel âge avait Yossef quand il s'est tenu devant Pharaon et est devenu gouverneur de l'Égypte ?",
+    "opts": [
+     "17 ans",
+     "30 ans",
+     "22 ans"
+    ],
+    "a": "30 ans",
+    "x": "« <he>וְיוֹסֵף בֶּן שְׁלֹשִׁים שָׁנָה בְּעָמְדוֹ לִפְנֵי פַּרְעֹה</he> » – 13 ans après avoir été vendu, à 17 ans. Aussitôt il a parcouru toute l'Égypte pour voir les champs et les villes.",
+    "c": 1
+   },
+   {
+    "q": "Quel nouveau nom Pharaon a-t-il donné à Yossef ?",
+    "opts": [
+     "Tsafnat Paanéa'h",
+     "Ramsès",
+     "Pitom"
+    ],
+    "a": "Tsafnat Paanéa'h",
+    "x": "Cela signifie « celui qui dévoile les choses cachées ». Et le Midrach ajoute : il apaise aussi l'esprit des gens.",
+    "c": 0
+   },
+   {
+    "q": "Pendant la famine, les Égyptiens ont découvert que la nourriture gardée chez eux ne les aiderait pas. Que lui était-il arrivé ?",
+    "opts": [
+     "Elle avait été volée",
+     "Elle avait brûlé",
+     "Elle avait pourri"
+    ],
+    "a": "Elle avait pourri 🤢",
+    "x": "Seule la nourriture des greniers de Yossef est restée fraîche. Rachi : Yossef connaissait un secret – mettre avec le grain un peu de terre de l'endroit, et ainsi il ne pourrissait pas.",
+    "c": 2
+   },
+   {
+    "q": "Les Égyptiens affamés ont crié vers Pharaon. Que leur a-t-il répondu ?",
+    "opts": [
+     "Allez voir Yossef et faites ce qu'il dira",
+     "Attendez patiemment la pluie",
+     "Allez acheter à manger en Canaan"
+    ],
+    "a": "« Allez voir Yossef – et faites ce qu'il vous dira »",
+    "x": "« <he>לְכוּ אֶל יוֹסֵף אֲשֶׁר יֹאמַר לָכֶם תַּעֲשׂוּ</he> ». Pharaon a dit : il a décrété sur votre grain et il a pourri – que se passera-t-il s'il décrète sur nous ?! 😨",
+    "c": 0
+   },
+   {
+    "q": "Quand les frères sont arrivés devant le gouverneur – qu'ont-ils fait ?",
+    "opts": [
+     "Ils lui ont baisé la main",
+     "Ils sont restés debout en silence",
+     "Ils se sont prosternés"
+    ],
+    "a": "Ils se sont prosternés face contre terre",
+    "x": "« <he>וַיִּשְׁתַּחֲווּ לוֹ אַפַּיִם אָרְצָה</he> » – comme on le fait devant un gouverneur. Eux ne savaient pas que c'était Yossef… mais lui le savait – et s'est souvenu des rêves de sa jeunesse. 🌾",
+    "c": 2
+   },
+   {
+    "q": "De quoi Yossef a-t-il accusé ses frères ?",
+    "opts": [
+     "D'être des voleurs du marché",
+     "D'être des espions",
+     "De fuir les impôts"
+    ],
+    "a": "« Vous êtes des espions ! » 🕵️",
+    "x": "« <he>מְרַגְּלִים אַתֶּם, לִרְאוֹת אֶת עֶרְוַת הָאָרֶץ בָּאתֶם</he> » – vous êtes venus voir par où il est facile de conquérir la ville. La preuve : vous êtes entrés par dix portes différentes !",
+    "c": 1
+   },
+   {
+    "q": "Combien de jours Yossef a-t-il mis tous ses frères en détention ?",
+    "opts": [
+     "7",
+     "10",
+     "3"
+    ],
+    "a": "3 jours",
+    "x": "Pourquoi trois ? Le Baal HaTourim : en face des trois choses qu'ils lui ont faites – lui retirer sa tunique, le jeter dans le puits et le vendre. Et le Midrach Rabba : Hachem ne laisse pas les justes dans la détresse plus de trois jours.",
+    "c": 2
+   },
+   {
+    "q": "L'un des frères est resté prisonnier en Égypte pendant que les autres rentraient. Lequel ?",
+    "opts": [
+     "Réouven",
+     "Yéhouda",
+     "Chimon"
+    ],
+    "a": "Chimon",
+    "x": "Yossef l'a fait attacher sous leurs yeux – mais dès qu'ils sont partis, il l'a libéré, lui a donné à manger et à boire et l'a fait laver. 💙 Même quand il devait être dur – son cœur restait plein de pitié.",
+    "c": 2
+   },
+   {
+    "q": "Sur le chemin du retour, à l'auberge, Lévi a ouvert son sac pour nourrir son âne – et y a trouvé l'argent qu'il avait payé ! Comment les frères ont-ils réagi ?",
+    "opts": [
+     "Ils se sont réjouis du cadeau du gouverneur",
+     "Ils ont eu peur qu'on les accuse de vol",
+     "Ils se sont partagé l'argent"
+    ],
+    "a": "Ils ont eu très peur – qu'on les accuse de vol",
+    "x": "« <he>וַיֵּצֵא לִבָּם וַיֶּחֶרְדוּ</he> » – et ils ont demandé : « <he>מַה זֹּאת עָשָׂה אֱ-לֹהִים לָנוּ</he> ? » Le Radak : Yossef avait fait mettre l'argent de Lévi en haut – et celui des autres au fond du sac, pour qu'ils ne le découvrent qu'à la maison.",
+    "c": 1
+   },
+   {
+    "q": "Les frères se sont dit : « Nous sommes coupables envers notre frère ». De quoi se sentaient-ils coupables ?",
+    "opts": [
+     "De ne pas avoir eu pitié de Yossef",
+     "De ne pas avoir apporté assez d'argent",
+     "D'avoir laissé leur père seul"
+    ],
+    "a": "De ne pas avoir eu pitié de Yossef quand il les suppliait",
+    "x": "« <he>אֲשֶׁר רָאִינוּ צָרַת נַפְשׁוֹ בְּהִתְחַנְנוֹ אֵלֵינוּ וְלֹא שָׁמָעְנוּ</he> ». Ils ont compris : ce malheur arrive mesure pour mesure. 💡 Les justes ne disent pas « pas de chance » – ils examinent leurs actes.",
+    "c": 0
+   },
+   {
+    "q": "Les frères parlaient librement entre eux devant le gouverneur. Pourquoi ne craignaient-ils pas qu'il les comprenne ?",
+    "opts": [
+     "Parce qu'il leur parlait par un interprète",
+     "Parce qu'il était sorti de la pièce",
+     "Parce qu'ils chuchotaient très bas"
+    ],
+    "a": "Parce qu'il leur parlait par un interprète – ils pensaient qu'il ne comprenait pas leur langue",
+    "x": "« <he>וְהֵם לֹא יָדְעוּ כִּי שֹׁמֵעַ יוֹסֵף כִּי הַמֵּלִיץ בֵּינֹתָם</he> » – Yossef parlait égyptien, et un interprète traduisait. Mais il comprenait chaque mot…",
+    "c": 0
+   },
+   {
+    "q": "Yossef a entendu ses frères regretter ce qu'ils lui avaient fait. Qu'a-t-il fait ?",
+    "opts": [
+     "Il a fait semblant de rien",
+     "Il s'est détourné et a pleuré en cachette",
+     "Il s'est fâché et a crié"
+    ],
+    "a": "Il s'est détourné d'eux et a pleuré en cachette 😢",
+    "x": "« <he>וַיִּסֹּב מֵעֲלֵיהֶם וַיֵּבְךְּ</he> » – le puissant gouverneur d'Égypte n'a pas pu retenir ses larmes. Quand on entend un vrai regret – le cœur s'ouvre. 💙",
+    "c": 1
+   },
+   {
+    "q": "L'aîné a proposé à Yaakov : « Tu feras mourir mes deux fils si je ne te le ramène pas ». Pourquoi Yaakov n'a-t-il pas accepté ?",
+    "opts": [
+     "Parce que Réouven avait déjà promis sans tenir",
+     "Parce que les fils de Réouven sont aussi ses petits-enfants",
+     "Parce qu'il pensait que le gouverneur oublierait l'affaire"
+    ],
+    "a": "Parce que les fils de Réouven sont aussi ses petits-enfants !",
+    "x": "« Tu veux que je perde aussi mes petits-enfants ? » 😔 Une proposition venue d'un bon cœur – mais pas réfléchie. Binyamin est le seul fils qui reste à Yaakov de Ra'hel, et Yaakov craignait qu'il lui arrive malheur en route.",
+    "c": 1
+   },
+   {
+    "q": "L'un des frères a plaidé devant Yaakov : si Binyamin descend – peut-être qu'il arrivera quelque chose, peut-être pas. Mais s'il ne descend pas – que se passera-t-il à coup sûr ?",
+    "opts": [
+     "Toute la famille mourra de faim",
+     "Le gouverneur viendra lui-même en Canaan",
+     "Ils ne pourront plus acheter de troupeaux"
+    ],
+    "a": "Toute la famille mourra de faim",
+    "x": "La famine s'aggravait et la nourriture était finie. « <he>וְנִחְיֶה וְלֹא נָמוּת גַּם אֲנַחְנוּ גַּם אַתָּה גַּם טַפֵּנוּ</he> ». 💡 Pour décider, on pèse : un danger possible contre un danger certain.",
+    "c": 0
+   },
+   {
+    "q": "Quel frère a finalement convaincu Yaakov en disant « Je m'en porte garant » ?",
+    "opts": [
+     "Réouven",
+     "Lévi",
+     "Yéhouda"
+    ],
+    "a": "Yéhouda",
+    "x": "« <he>אָנֹכִי אֶעֶרְבֶנּוּ... וְחָטָאתִי לְךָ כָּל הַיָּמִים</he> » – il était prêt à être considéré fautif pour toujours, même dans le monde futur ! 💪 Un vrai chef prend ses responsabilités.",
+    "c": 2
+   },
+   {
+    "q": "Yaakov a dit à ses fils de prendre le double d'argent – « kessef michné ». Pourquoi ?",
+    "opts": [
+     "Le prix avait peut-être monté, et rendre l'argent revenu par erreur",
+     "Acheter deux fois plus de nourriture",
+     "Payer les gardes à la porte"
+    ],
+    "a": "Le prix avait peut-être monté – et pour rendre l'argent revenu dans les sacs, peut-être par erreur",
+    "x": "« <he>אוּלַי מִשְׁגֶּה הוּא</he> » – Yaakov ne voulait pas qu'ils gardent même une pièce qui n'était pas à eux. 💡 L'honnêteté – même quand personne ne la réclame.",
+    "c": 0
+   },
+   {
+    "q": "Les frères avaient peur d'entrer chez le gouverneur, et ont parlé à l'intendant à la porte. Que leur a-t-il dit ?",
+    "opts": [
+     "N'ayez pas peur – votre D.ieu vous a mis un trésor",
+     "Entrez vite, le maître est très fâché",
+     "Attendez dehors jusqu'au soir"
+    ],
+    "a": "« Paix à vous, n'ayez pas peur – votre D.ieu vous a mis un trésor dans vos sacs »",
+    "x": "« <he>שָׁלוֹם לָכֶם אַל תִּירָאוּ</he> » – votre argent m'est bien parvenu, et vous êtes invités ici en paix. Puis il leur a ramené le frère resté prisonnier. 🕊️",
+    "c": 0
+   },
+   {
+    "q": "Au repas, Yossef a placé ses frères exactement dans l'ordre de leur naissance – et ils étaient stupéfaits. Comment l'a-t-il « su » ?",
+    "opts": [
+     "Il a demandé son âge à chacun",
+     "Il a frappé sur la coupe et a « deviné »",
+     "Il a lu une lettre envoyée par Yaakov"
+    ],
+    "a": "Il a frappé sur sa coupe en faisant semblant de deviner grâce à elle",
+    "x": "« Réouven, Chimon, Lévi, Yéhouda, Issakhar et Zevouloun – fils d'une même mère, asseyez-vous ainsi… » Et à Binyamin : « Il n'a pas de mère, et moi non plus – qu'il s'assoie à côté de moi. » 🍽️",
+    "c": 1
+   },
+   {
+    "q": "Les vaches grasses paissaient « baa'hou ». Rachi explique : un marais. Le Ramban explique autrement – quoi, et pourquoi ce nom ?",
+    "opts": [
+     "Une herbe qui pousse ensemble – « en fraternité »",
+     "Un champ qui appartenait à des frères",
+     "Un endroit où l'on attache et nourrit les bêtes"
+    ],
+    "a": "Une herbe qui pousse au bord du fleuve – appelée « a'hou » car elle pousse ensemble, « en fraternité » (a'hava)",
+    "x": "Le Ramban : des herbes qui poussent serrées les unes contre les autres au bord du fleuve – comme des frères. 🌿 Même un seul mot de la Torah cache une petite leçon d'unité.",
+    "c": 0
+   },
+   {
+    "q": "Le Midrach HaGadol : ce qu'on pense le jour, on nous le montre en rêve la nuit. Alors qu'a pensé Pharaon le jour, pour se voir en rêve debout « au-dessus » du fleuve ?",
+    "opts": [
+     "Que le fleuve allait s'assécher",
+     "Qu'il était un dieu, au-dessus du fleuve",
+     "Qu'il voulait construire un nouveau pont"
+    ],
+    "a": "Qu'il était lui-même un dieu – debout au-dessus du fleuve que les Égyptiens adoraient",
+    "x": "Pharaon disait « <he>לִי יְאֹרִי וַאֲנִי עֲשִׂיתִנִי</he> » – le méchant « se tient au-dessus » de son idole. Alors que pour Yaakov il est écrit : « <he>וְהִנֵּה ה' נִצָּב עָלָיו</he> » – Hachem se tient au-dessus de lui et le protège. 💡 Ce qu'on pense le jour – c'est ce qu'on est.",
+    "c": 1
+   },
+   {
+    "q": "Les magiciens d'Égypte ont proposé beaucoup d'explications à Pharaon – il les a toutes refusées. Selon le Malbim, que leur manquait-il ?",
+    "opts": [
+     "Elles n'expliquaient pas pourquoi il y avait deux rêves",
+     "Ils avaient peur de lui annoncer un malheur",
+     "Elles ne parlaient que de Pharaon, pas du royaume"
+    ],
+    "a": "Elles ne parlaient que de Pharaon lui-même – or il comprenait que le rêve concernait tout le royaume",
+    "x": "Le rêve d'un roi concerne tout le pays. Et du Ciel on a fait que « <he>אָבְדָה חָכְמַת חֲכָמָיו</he> » – pour que Yossef sorte libre et s'élève. 🌟",
+    "c": 2
+   },
+   {
+    "q": "Celui qui a parlé de Yossef à Pharaon l'a décrit comme « un jeune Hébreu esclave ». Rachi : chaque mot avait un but. Lequel ?",
+    "opts": [
+     "Le complimenter pour montrer son humilité",
+     "Le rabaisser pour qu'il n'accède pas à la grandeur",
+     "Expliquer à Pharaon d'où il venait"
+    ],
+    "a": "Le rabaisser – pour que Pharaon ne lui donne pas de grandeur",
+    "x": "« Jeune » – un sot, indigne d'honneurs (il avait 30 ans !). « Hébreu » – il ne connaît pas l'égyptien. « Esclave » – et la loi égyptienne interdit à un esclave de régner. 😔 Même quand les méchants rendent service – ce n'est jamais complet.",
+    "c": 1
+   },
+   {
+    "q": "Au repas, Yossef a insisté pour que ses frères boivent du vin. Le Gour Aryé explique ce qu'ils ont pensé – et pourquoi ils ont justement bu avec lui ?",
+    "opts": [
+     "Parce qu'ils n'osaient pas refuser au gouverneur",
+     "Pour lui montrer qu'ils n'avaient aucun secret",
+     "Parce qu'ils avaient soif après la longue route"
+    ],
+    "a": "Ils pensaient qu'il les soupçonnait encore et voulait que « le vin entre et le secret sorte » – alors ils ont bu exprès, pour lui montrer qu'ils n'avaient rien à cacher",
+    "x": "« <he>וַיִּשְׁתּוּ וַיִּשְׁכְּרוּ עִמּוֹ</he> » – et quand Yossef a vu qu'ils ne révélaient aucun secret, il a cessé de les soupçonner. Et pour la première fois depuis la vente – eux comme Yossef ont bu du vin. 🍷",
+    "c": 1
+   },
+   {
+    "q": "Les conseillers de Pharaon affirmaient : le roi d'Égypte doit connaître 70 langues ! Comment Yossef les connaissait-il toutes ?",
+    "opts": [
+     "Il les a apprises des marchands de passage",
+     "Il les a apprises dans des livres chez Potiphar",
+     "L'ange Gavriel les lui a enseignées et a ajouté une lettre à son nom"
+    ],
+    "a": "L'ange Gavriel les lui a enseignées la nuit, et a ajouté à son nom une lettre du Nom d'Hachem – « Yéhossef »",
+    "x": "Au début Yossef n'arrivait pas à retenir, jusqu'à ce que l'ange ajoute à son nom la lettre hé. « <he>עֵדוּת בִּיהוֹסֵף שָׂמוֹ... שְׂפַת לֹא יָדַעְתִּי אֶשְׁמָע</he> » (Tehilim). Pharaon l'a testé – et Yossef a répondu dans toutes les langues !",
+    "c": 2
+   },
+   {
+    "q": "Devant le char de Yossef on criait « Avrekh ! ». Rachi coupe le mot en deux. Que signifie-t-il ?",
+    "opts": [
+     "Père en sagesse et jeune en années",
+     "Le père de tous les Égyptiens",
+     "Une bénédiction de longue vie"
+    ],
+    "a": "« Av » (père) en sagesse et « rakh » (tendre) en années – sage comme un ancien, jeune par l'âge",
+    "x": "Autre explication : de « berekh », genou – tous s'agenouillaient devant lui. 👑 La sagesse ne dépend pas de l'âge – mais d'un cœur ouvert pour apprendre.",
+    "c": 0
+   },
+   {
+    "q": "Yossef a exigé que les Égyptiens se circoncisent avant de recevoir de la nourriture. Quelle est l'une des raisons ?",
+    "opts": [
+     "Il voulait qu'ils soient forts pour le travail",
+     "Pharaon voulait un signe pour ses serviteurs",
+     "Il voulait les rapprocher d'Hachem"
+    ],
+    "a": "Il voulait les rapprocher d'Hachem (et aussi – qu'on ne se moque pas de ses frères à leur arrivée)",
+    "x": "Midrach Rabba : il voulait les rapprocher du Ciel. Et aussi : Yossef savait que ses frères viendraient vivre en Égypte, et ne voulait pas qu'on se moque d'eux parce qu'ils étaient circoncis. Le Michné LaMélekh : avant le don de la Torah, la mila concernait tous les descendants de Noa'h.",
+    "c": 2
+   },
+   {
+    "q": "La Torah écrit « les frères de Yossef descendirent, au nombre de dix » – et non « les fils de Yaakov ». Que veut-elle nous apprendre ?",
+    "opts": [
+     "Que Yaakov avait déjà oublié Yossef",
+     "Qu'ils étaient descendus sans permission",
+     "Qu'ils regrettaient et descendaient en frères de Yossef"
+    ],
+    "a": "Qu'ils regrettaient – et descendaient comme des frères de Yossef, prêts à le chercher et à le racheter",
+    "x": "Ils avaient décidé de le chercher sur les marchés d'esclaves et de le racheter à tout prix. 💙 Et « dix » ? Car dix justes ensemble peuvent annuler des décrets – comme Avraham a prié « <he>אוּלַי יִמָּצְאוּן שָׁם עֲשָׂרָה</he> ».",
+    "c": 2
+   },
+   {
+    "q": "Yaakov a ordonné que chacun des frères entre en Égypte par une porte différente. Pourquoi ?",
+    "opts": [
+     "Pour que le mauvais œil n'ait pas de prise sur eux",
+     "Pour trouver de la nourriture moins chère",
+     "Parce que les portes étaient très étroites"
+    ],
+    "a": "Pour que le mauvais œil n'ait pas de prise sur eux – car ils étaient tous beaux et forts",
+    "x": "Dix frères beaux et forts qui entrent ensemble – tout le monde regarde ! 🧿 Et justement cette prudence servira ensuite à Yossef de « preuve » contre eux…",
+    "c": 0
+   },
+   {
+    "q": "Yossef a demandé deux fois à un homme de le rappeler au souvenir de Pharaon – et il est resté deux ans de plus au cachot. Pourquoi, selon nos Sages ?",
+    "opts": [
+     "Parce qu'à son niveau il devait se fier uniquement à Hachem",
+     "Parce que Pharaon n'avait pas le temps de l'écouter",
+     "Parce qu'il n'avait personne pour traduire"
+    ],
+    "a": "Parce qu'à son niveau si élevé, il devait se fier uniquement à Hachem – et non à un homme",
+    "x": "Une année pour chaque demande. Et exactement deux ans après la libération de l'échanson, Pharaon a rêvé. ⏳ Le Midrach : Pharaon a fait ce rêve chaque nuit pendant ces deux ans – et l'oubliait, jusqu'à ce que vienne le moment de Yossef.",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a dit : « J'ai entendu dire que tu expliques les rêves » – et Yossef ne s'est attribué aucun mérite. Que dit le Midrach Tan'houma qu'Hachem lui a répondu ?",
+    "opts": [
+     "« Tu aurais dû dire que c'était ta sagesse »",
+     "« Tais-toi jusqu'à ce qu'on t'interroge »",
+     "« Tu n'as pas voulu te grandir – tu monteras à la royauté »"
+    ],
+    "a": "« Tu n'as pas voulu te grandir – par ta vie, tu monteras à la grandeur et à la royauté »",
+    "x": "Yossef a dit : « <he>בִּלְעָדָי, אֱ-לֹהִים יַעֲנֶה אֶת שְׁלוֹם פַּרְעֹה</he> » – la sagesse n'est pas à moi. 👑 Celui qui ne court pas après les honneurs – ce sont les honneurs qui courent après lui.",
+    "c": 2
+   },
+   {
+    "q": "Pourquoi Hachem a-t-il montré de tels rêves au méchant Pharaon ? Le Midrach Tan'houma : « Par ce qui frappe – Il guérit ». Comment cela s'applique-t-il à Yossef ?",
+    "opts": [
+     "Vendu par jalousie – élevé par sa beauté",
+     "Descendu par des rêves – élevé par des rêves",
+     "Descendu au puits – remonté par une échelle"
+    ],
+    "a": "Yossef est descendu à cause de rêves – et s'est élevé grâce à des rêves",
+    "x": "Ses frères l'ont vendu à cause de ses rêves – « <he>הִנֵּה בַּעַל הַחֲלֹמוֹת הַלָּזֶה בָּא</he> » – et grâce aux rêves de Pharaon il est devenu vice-roi. 🌙 Ce qui ressemblait à la blessure devient le remède.",
+    "c": 1
+   },
+   {
+    "q": "Yaakov a béni ses fils : « Que Ké-l Ch-adaï vous accorde la miséricorde ». Rachi cite un Midrach sur le Nom « Ch-adaï ». Qu'a demandé Yaakov ?",
+    "opts": [
+     "Qu'Il donne assez de nourriture à toute la famille",
+     "Que le gouverneur parle à ses fils dans leur langue",
+     "Qu'Il dise « assez » à mes malheurs"
+    ],
+    "a": "Que Celui qui a dit au monde « Assez ! » (Daï) dise « assez » à mes malheurs",
+    "x": "À la création, le ciel et la terre s'étendaient jusqu'à ce qu'Hachem leur dise « Daï – assez ». Et Yaakov a prié : assez de malheurs ! Lavan, Essav, Ra'hel, Dina, Yossef, Chimon – et maintenant Binyamin. 🙏",
+    "c": 2
+   },
+   {
+    "q": "Binyamin a raconté à Yossef qu'il avait donné à chacun de ses dix fils un nom qui rappelait son frère disparu. Que rappelle le nom « 'Houpim » ?",
+    "opts": [
+     "Il était couvert de beaux vêtements",
+     "Il n'a pas vu mon mariage, ni moi le sien",
+     "Il habitait au bord de la mer"
+    ],
+    "a": "« Il n'a pas vu mon mariage (houpa) – et je n'ai pas vu le sien »",
+    "x": "Et ainsi tous les noms : « Béla » – englouti parmi les nations, « Guéra » – étranger en terre lointaine, « Moupim » – il a appris la Torah de la bouche de mon père. 😢 En l'entendant, Yossef fut bouleversé, courut dans sa chambre et y pleura.",
+    "c": 1
+   },
+   {
+    "q": "Au repas, Binyamin a reçu cinq fois plus que chacun de ses frères. Qui lui a donné les portions en plus ?",
+    "opts": [
+     "Les serviteurs égyptiens",
+     "Les quatre frères aînés",
+     "Yossef, sa femme et ses deux fils"
+    ],
+    "a": "Yossef, sa femme Osnat et ses deux fils – chacun lui a donné sa portion",
+    "x": "Sa portion + celle de Yossef + celle d'Osnat + celles des deux fils = cinq portions. Le Yefé Toar : pas pour qu'il mange beaucoup – mais pour qu'il choisisse parmi tous les mets ce qu'il voulait. 🍽️",
+    "c": 2
+   },
+   {
+    "q": "Yossef a ordonné de cacher précisément une coupe en argent. Selon la Pessikta Zoutarta – pourquoi de l'argent ?",
+    "opts": [
+     "Parce que c'était sa coupe la plus précieuse",
+     "Parce qu'ils l'avaient vendu pour de l'argent",
+     "Parce que l'argent est plus facile à cacher"
+    ],
+    "a": "Parce qu'ils avaient vendu Yossef pour de l'argent – et maintenant c'est « par l'argent » qu'ils répareraient la vente",
+    "x": "« Par l'argent ils l'ont vendu, par l'argent ils ont été éprouvés » – la coupe d'argent viendra expier les vingt pièces d'argent de la vente. ⚖️ Hachem organise la réparation exactement selon la faute.",
+    "c": 1
+   },
+   {
+    "q": "Les frères, sûrs d'eux, ont dit : « Celui chez qui on la trouvera mourra ». Le Mochav Zekénim demande : Yaakov avait dit autrefois une phrase semblable à Lavan, et elle s'était réalisée. Pourquoi cette fois le frère chez qui on a trouvé la coupe n'a-t-il pas été atteint ?",
+    "opts": [
+     "Parce qu'il n'avait pas vraiment volé",
+     "Parce qu'il était le plus jeune",
+     "Parce que Yossef avait prié pour lui"
+    ],
+    "a": "Parce qu'il n'avait pas vraiment volé – c'est l'intendant qui avait mis la coupe",
+    "x": "La malédiction ne touche que le vrai voleur. Et l'intendant a dit : certes ce serait juste – mais seul celui chez qui on trouve la coupe sera esclave, les autres sont libres. ⚖️",
+    "c": 0
+   },
+   {
+    "q": "Le Or Ha'Haïm écrit que par l'histoire de la coupe, Yossef visait plusieurs choses. Que voulait-il vérifier chez ses frères ?",
+    "opts": [
+     "S'ils savaient rendre un objet perdu",
+     "S'ils respecteraient les coutumes égyptiennes",
+     "S'ils se mettraient en danger pour leur frère"
+    ],
+    "a": "S'ils se mettraient en danger pour leur frère – réparant ainsi le manque de fraternité de la vente",
+    "x": "Autrefois ils avaient abandonné un frère dans la détresse. Cette fois – s'ils restent tous derrière lui, la réparation est complète. 💙 Et c'est exactement ce qui s'est passé : tous ont déchiré leurs vêtements et sont retournés ensemble à la ville.",
+    "c": 2
+   },
+   {
+    "q": "🌟 Question en or : Yossef, l'homme le plus puissant d'Égypte, aurait pu se venger de ses frères pour tout ce qu'ils lui avaient fait. Pourquoi a-t-il malgré tout été si dur avec eux ?",
+    "opts": [
+     "Pour leur apprendre à respecter les Égyptiens",
+     "Pour les aider à se repentir et réparer la vente",
+     "Pour obtenir d'eux plus d'argent"
+    ],
+    "a": "Pas pour se venger – mais pour vérifier qu'ils s'étaient repentis, et les aider à réparer la vente",
+    "x": "Yossef le juste ne voulait pas leur nuire, seulement réparer. Et à chaque instant – quand ils ont regretté, quand il a vu Binyamin, quand il a entendu les noms des fils – il s'est mis à l'écart et a pleuré. 💛 Voilà l'amour véritable entre frères : même quand il faut être dur – le cœur pleure d'amour.",
+    "c": 1
+   }
+  ]
+ }
+}

@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "series": 10,
+   "slug": "miketz",
+   "date": "2026-12-12",
+   "he": "מקץ",
+   "fr": "Mikets",
+   "file": "data/10-miketz.json",
+   "pdf": {
+    "he": "pdf/quiz-10-miketz-he.pdf?v=202612101200",
+    "fr": "pdf/quiz-10-miketz-fr.pdf?v=202612101200"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-10-miketz-he-qcm.pdf?v=202612101200",
+    "fr": "pdf/quiz-10-miketz-fr-qcm.pdf?v=202612101200"
+   }
+  },
+  {
    "series": 9.5,
    "badge": "🕎",
    "nopar": true,
