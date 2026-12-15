@@ -1,0 +1,1198 @@
+{
+ "series": 11,
+ "slug": "vayigash",
+ "date": "2026-12-19",
+ "print_mc": [
+  1,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  12,
+  19,
+  25,
+  28,
+  31,
+  39
+ ],
+ "year_he": "ה'תשפ\"ז",
+ "year": "5787",
+ "he": {
+  "parasha": "ויגש",
+  "kicker": "חידון לשולחן השבת",
+  "title": "<em>אני יוסף!</em>",
+  "emoji": "⚔️ 😭 🤝 👑 🎻 🛞 🫏 🐑 🌾 🕍",
+  "sub": "50 שאלות · 5 שלבים · לגילאי 5 עד 10 – וכל המשפחה",
+  "how": [
+   "אבא או אמא מקריאים את השאלה, והילדים עונים לפי התור – מהקטן לגדול.",
+   "בכל שלב השאלות קצת יותר קשות. כל שלב שווה יותר נקודות!",
+   "הקטנים יכולים לנסות גם שאלות של הגדולים – ואפשר לתת להם רמז 😉",
+   "בסוף סופרים נקודות – והאלוף בוחר מי מקבל את הקינוח ראשון! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "ניצנים",
+    "age": "לקטנטנים (גילאי 5–6) · נקודה אחת לכל תשובה"
+   },
+   {
+    "name": "חוקרים צעירים",
+    "age": "גילאי 6–7 · 2 נקודות לכל תשובה"
+   },
+   {
+    "name": "בלשי הפרשה",
+    "age": "גילאי 7–8 · 3 נקודות לכל תשובה"
+   },
+   {
+    "name": "חכמי השולחן",
+    "age": "גילאי 8–9 · 4 נקודות לכל תשובה"
+   },
+   {
+    "name": "אלופי הפרשה",
+    "age": "גילאי 9–10 · 5 נקודות לכל תשובה"
+   }
+  ],
+  "bye": "שבת שלום ומבורך! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "מיד אחרי שיוסף אמר לאחיו \"אני יוסף\" – מה הוא שאל אותם?",
+    "opts": [
+     "\"איפה בנימין?\"",
+     "\"למה מכרתם אותי?\"",
+     "\"העוד אבי חי?\""
+    ],
+    "a": "\"העוד אבי חי?\"",
+    "x": "הדבר הראשון שעניין את יוסף, אחרי 22 שנה, היה אבא. 💙 גם כשנהיה שליט מצרים – הלב שלו נשאר של בן.",
+    "c": 2
+   },
+   {
+    "q": "כשיוסף התגלה לאחיו, הוא פרץ בבכי. איך?",
+    "opts": [
+     "בשקט, בחדר סגור",
+     "הוא לא בכה בכלל",
+     "בקול רם – שמעו אותו עד בית פרעה"
+    ],
+    "a": "בקול רם – שמעו אותו עד בית פרעה 😭",
+    "x": "\"<he>וַיִּתֵּן אֶת קֹלוֹ בִּבְכִי וַיִּשְׁמְעוּ מִצְרַיִם וַיִּשְׁמַע בֵּית פַּרְעֹה</he>\" – 22 שנים של געגועים יצאו בבת אחת.",
+    "c": 2
+   },
+   {
+    "q": "יוסף אמר לאחיו שהרעב עוד לא נגמר. כמה שנות רעב, לדבריו, עוד נשארו?",
+    "opts": [
+     "2",
+     "5",
+     "7"
+    ],
+    "a": "עוד 5 שנים",
+    "x": "\"<he>כִּי זֶה שְׁנָתַיִם הָרָעָב בְּקֶרֶב הָאָרֶץ וְעוֹד חָמֵשׁ שָׁנִים</he>\" – ולכן ביקש שכל המשפחה תבוא מהר, והוא יכלכל אותה.",
+    "c": 1
+   },
+   {
+    "q": "כמה חמורים עמוסים \"מטוב מצרים\" שלח יוסף לאביו?",
+    "opts": [
+     "10",
+     "3",
+     "20"
+    ],
+    "a": "10 חמורים 🫏",
+    "x": "\"<he>עֲשָׂרָה חֲמֹרִים נֹשְׂאִים מִטּוּב מִצְרָיִם</he>\" – ועוד עשר אתונות עם תבואה, לחם ומזון לדרך.",
+    "c": 0
+   },
+   {
+    "q": "מי ניגנה בכינור ושרה ליעקב, כדי לבשר לו בעדינות שיוסף חי?",
+    "opts": [
+     "סרח בת אשר",
+     "דינה בת יעקב",
+     "אסנת אשת יוסף"
+    ],
+    "a": "סרח בת אשר – הנכדה הקטנה 🎻",
+    "x": "היא שרה: \"עוד יוסף חי, הוא מלך במצרים, ולו שני בנים – מנשה ואפרים\". האחים חששו לבשר בפתאומיות לאבא זקן – ובחרו בשיר.",
+    "c": 0
+   },
+   {
+    "q": "מה עשה יוסף כששמע שאביו מגיע?",
+    "opts": [
+     "שלח שליחים לקבל אותו",
+     "חיכה לו בארמון על כיסאו",
+     "רתם בעצמו את מרכבתו ויצא לקראתו"
+    ],
+    "a": "רתם בעצמו את המרכבה שלו ויצא לקראתו 🐎",
+    "x": "\"<he>וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ</he>\" – המשנה למלך, עם מאות משרתים, הכין את המרכבה בעצמו – מרוב כבוד ואהבה לאבא.",
+    "c": 2
+   },
+   {
+    "q": "באיזה אזור במצרים גרה משפחת יעקב?",
+    "opts": [
+     "בארץ גושן",
+     "בעיר הבירה, ליד הארמון",
+     "על שפת הים הגדול"
+    ],
+    "a": "בארץ גושן",
+    "x": "האזור הכי משובח במצרים, עם הרבה מרעה – וגם רחוק מהערים של מצרים ומהטומאה שבהן.",
+    "c": 0
+   },
+   {
+    "q": "פרעה שאל את יעקב: \"כמה ימי שני חייך?\". בן כמה היה יעקב?",
+    "opts": [
+     "100",
+     "120",
+     "130"
+    ],
+    "a": "בן 130",
+    "x": "אבל הוא נראה מבוגר יותר, כי עבר בחיים הרבה צרות – לבן, עשו, דינה ויוסף.",
+    "c": 2
+   },
+   {
+    "q": "פרעה שאל את האחים: \"מה מעשיכם?\". מה ענו?",
+    "opts": [
+     "סוחרי תבלינים",
+     "עובדי אדמה",
+     "רועי צאן"
+    ],
+    "a": "\"רועי צאן עבדיך – גם אנחנו גם אבותינו\" 🐑",
+    "x": "\"<he>רֹעֵה צֹאן עֲבָדֶיךָ גַּם אֲנַחְנוּ גַּם אֲבוֹתֵינוּ</he>\" – בדיוק כמו אברהם, יצחק ויעקב.",
+    "c": 2
+   },
+   {
+    "q": "כשנגמר למצרים הכסף, במה שילמו ליוסף על הלחם?",
+    "opts": [
+     "בתכשיטים",
+     "בבהמות שלהם",
+     "בבגדים יקרים"
+    ],
+    "a": "בבהמות שלהם – סוסים, חמורים, בקר וצאן",
+    "x": "ובשנה שאחריה, כשגם הבהמות נגמרו, מכרו את עצמם ואת אדמתם לפרעה – תמורת לחם וזרעים.",
+    "c": 1
+   },
+   {
+    "q": "יהודה הציע ליוסף הצעה, כדי שבנימין יחזור לאבא. מה?",
+    "opts": [
+     "לשלם כופר גדול בזהב",
+     "להביא במקומו את אביו",
+     "להישאר עבד במקומו"
+    ],
+    "a": "להישאר עבד במקומו של בנימין",
+    "x": "\"<he>יֵשֶׁב נָא עַבְדְּךָ תַּחַת הַנַּעַר עֶבֶד לַאדֹנִי</he>\" – ואני עדיף ממנו: חזק יותר, יודע להילחם ויכול לשרת אותך היטב. 💪",
+    "c": 2
+   },
+   {
+    "q": "לפי המדרש, יהודה שלח את אחד האחים – רץ מהיר במיוחד – לספור כמה שווקים יש במצרים. מי?",
+    "opts": [
+     "גד",
+     "נפתלי",
+     "דן"
+    ],
+    "a": "נפתלי 🏃",
+    "x": "\"<he>נַפְתָּלִי אַיָּלָה שְׁלֻחָה</he>\" – הוא קפץ וחזר תוך זמן קצר: \"12 שווקים!\". ויהודה אמר: אני אחריב שלושה, וכל אחד מכם – אחד...",
+    "c": 1
+   },
+   {
+    "q": "המדרש מספר שיהודה צעק צעקה גדולה. מה קרה?",
+    "opts": [
+     "הגיבורים נפלו – ואפילו יוסף ופרעה נפלו מכיסאם",
+     "כל הנרות בארמון כבו",
+     "שערי העיר נפתחו מעצמם"
+    ],
+    "a": "הגיבורים המצריים נפלו וברחו – ואפילו יוסף ופרעה נפלו מכיסאם",
+    "x": "\"<he>וְהַקֹּל נִשְׁמַע בֵּית פַּרְעֹה</he>\" 🦁 – ומתוך הפחד, כל שרי מצרים נפלו גם הם.",
+    "c": 0
+   },
+   {
+    "q": "יוסף ראה שאחיו מתביישים ומפחדים ממנו. מה אמר להם כדי שלא יצטערו?",
+    "opts": [
+     "\"לא אתם שלחתם אותי הנה – כי האלוקים\"",
+     "\"אני כבר שכחתי את הכול\"",
+     "\"פרעה ציווה עליי לסלוח לכם\""
+    ],
+    "a": "\"לא אתם שלחתם אותי הנה – כי האלוקים\", כדי שאוכל להחיות אתכם ברעב",
+    "x": "\"<he>וְעַתָּה לֹא אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱ-לֹהִים</he>\". 💙 יוסף ראה את יד ה' בכל מה שקרה לו – ולכן לא כעס.",
+    "c": 0
+   },
+   {
+    "q": "יוסף ליווה את אחיו, וביקש מהם בקשה לדרך. מה?",
+    "opts": [
+     "ללכת רק בלילה, כשקריר",
+     "לא לריב ולא להאשים זה את זה",
+     "לא לדבר עם אף אחד בדרך"
+    ],
+    "a": "\"אל תרגזו בדרך\" – לא לריב ולא להאשים זה את זה במכירה",
+    "x": "\"<he>אַל תִּרְגְּזוּ בַּדָּרֶךְ</he>\" – הוא ידע שאחרי בושה גדולה, קל להתחיל להאשים: \"זה בגללך!\". 🕊️ ורש\"י מוסיף: גם לא ללכת בפסיעות גסות, ולהיכנס לעיר כשהשמש עוד זורחת.",
+    "c": 1
+   },
+   {
+    "q": "\"ותחי רוח יעקב אביהם\" – מה חזר ליעקב כשהאמין שיוסף חי, אחרי 22 שנה?",
+    "opts": [
+     "רוח הקודש",
+     "כוח הראייה",
+     "קול השירה שלו"
+    ],
+    "a": "רוח הקודש",
+    "x": "כל השנים שיוסף נעלם, רוח הקודש הסתלקה מיעקב – כי השכינה לא שורה מתוך עצב. וברגע של שמחה – היא חזרה. ✨",
+    "c": 0
+   },
+   {
+    "q": "יעקב שלח את יהודה לפניו, להכין את המקום לפני שהמשפחה מגיעה. מה הוא הכין שם, עוד לפני הכול?",
+    "opts": [
+     "בית מדרש ללימוד תורה",
+     "מחסן גדול לתבואה",
+     "מזבח להקריב קרבנות"
+    ],
+    "a": "בית מדרש – מקום ללימוד תורה 📚",
+    "x": "עוד לפני הבית, האוכל והמרעה – מקום ללמוד תורה. 💡 ככה בונים בית יהודי בכל מקום, אפילו בגלות.",
+    "c": 0
+   },
+   {
+    "q": "יוסף הביא לפרעה רק חלק מאחיו. את מי בחר – ולמה?",
+    "opts": [
+     "את הגדולים בגיל – כי כך מכבדים מלך",
+     "את החכמים ביותר – כדי שפרעה יתפעל",
+     "את הפחות גיבורים – שלא יגייסו אותם למלחמה"
+    ],
+    "a": "את אלה שנראו פחות גיבורים – כדי שפרעה לא ייקח אותם לאנשי מלחמה",
+    "x": "יוסף רצה שאחיו יחיו בשקט בצד, ולא יהיו חיילים של פרעה. ⚔️ חכמה של אח שדואג גם לעתיד.",
+    "c": 2
+   },
+   {
+    "q": "כמה מאחיו הביא יוסף לפגישה עם פרעה?",
+    "opts": [
+     "5",
+     "10",
+     "3"
+    ],
+    "a": "חמישה אחים",
+    "x": "\"<he>וּמִקְצֵה אֶחָיו לָקַח חֲמִשָּׁה אֲנָשִׁים וַיַּצִּגֵם לִפְנֵי פַרְעֹה</he>\" – ראובן, שמעון, לוי, יששכר ובנימין.",
+    "c": 0
+   },
+   {
+    "q": "יעקב נפגש עם פרעה, המלך החזק בעולם. מה עשה לו בכניסה וגם ביציאה?",
+    "opts": [
+     "השתחווה לו",
+     "בירך אותו",
+     "נתן לו מתנה מארץ כנען"
+    ],
+    "a": "בירך אותו",
+    "x": "\"<he>וַיְבָרֶךְ יַעֲקֹב אֶת פַּרְעֹה</he>\" – פעמיים! 🙏 זקן צדיק מברך מלך – כי הברכה באה מה', לא מהכתר.",
+    "c": 1
+   },
+   {
+    "q": "לפני שהתגלה, יוסף הוציא את כל המצרים מהחדר. למה?",
+    "opts": [
+     "שלא ישמעו סודות של המדינה",
+     "שהאחים לא יתביישו לפני המצרים",
+     "פחד שהאחים יתקפו את המצרים"
+    ],
+    "a": "כדי שהאחים לא יתביישו לפני המצרים",
+    "x": "\"<he>הוֹצִיאוּ כָל אִישׁ מֵעָלָי</he>\" – יוסף ידע שהם יתביישו מאוד. 💙 גם ברגע של ניצחון – הוא שמר על הכבוד של מי שפגע בו.",
+    "c": 1
+   },
+   {
+    "q": "המדרש מספר שיוסף התגלה בעדינות, וקרא: \"יוסף בן יעקב, בוא לכאן!\". מה עשו האחים?",
+    "opts": [
+     "חשבו שהוא מתבדח וצחקו",
+     "יצאו מיד מהחדר",
+     "התחילו לחפש לכל ארבע הרוחות"
+    ],
+    "a": "התחילו לחפש את יוסף לכל ארבע הרוחות 👀",
+    "x": "ויוסף שאל: \"איפה אתם מחפשים אותו?\" – ואז אמר: \"אני יוסף!\". הוא פחד שאם יגלה בבת אחת, הם ימותו מרוב צער.",
+    "c": 2
+   },
+   {
+    "q": "פרעה והמצרים שמחו לשמוע שאחי יוסף הגיעו. למה, בין היתר?",
+    "opts": [
+     "קיוו לקנות מהם צאן משובח",
+     "ראו שיוסף ממשפחה מכובדת ולא עבד",
+     "חשבו שהם יביאו איתם גשם"
+    ],
+    "a": "עד אז חשבו שיוסף עבד – ועכשיו ראו שהוא ממשפחה מכובדת, משפחת אברהם",
+    "x": "\"<he>וַיִּיטַב בְּעֵינֵי פַרְעֹה וּבְעֵינֵי עֲבָדָיו</he>\" – וגם קיוו ליהנות מחכמתם, כי הבינו שגם אחיו חכמים כמוהו.",
+    "c": 1
+   },
+   {
+    "q": "כתוב \"וייטב בעיני פרעה ובעיני עבדיו\" – ולא \"כל עבדיו\". מה לומד מזה המדרש הגדול?",
+    "opts": [
+     "לא כולם שמחו – חלק פחדו לאבד את מעמדם",
+     "רק המשרתים הקרובים ידעו",
+     "העבדים לא הורשו להביע דעה"
+    ],
+    "a": "לא כולם שמחו – חלק פחדו שאם עשרה אחים יגיעו, יורידו אותם מגדולתם",
+    "x": "\"אם אחד עלה לגדולה והוריד אותנו – עשרה בוודאי!\" 😒 קנאה לא נותנת לשמוח בטוב של אחרים.",
+    "c": 0
+   },
+   {
+    "q": "בנימין קיבל מיוסף מתנה גדולה במיוחד. מה?",
+    "opts": [
+     "מרכבה מזהב וסוסים",
+     "שדה גדול בארץ מצרים",
+     "300 כסף וחמש חליפות בגדים"
+    ],
+    "a": "300 כסף וחמש חליפות בגדים 🎁",
+    "x": "הפעם יוסף ידע שהאחים לא יקנאו בבנימין – כי חזרו בתשובה. 💡 קנאה בבגד אחד התחילה את כל הסיפור; עכשיו – אפשר לתת בלי פחד.",
+    "c": 2
+   },
+   {
+    "q": "יוסף ביקש מאחיו לספר לאביו על כל הכבוד שיש לו במצרים. למה?",
+    "opts": [
+     "כדי שאבא יתגאה בו מול השכנים",
+     "כדי שאחיו יכבדו אותו יותר",
+     "כדי שאבא לא יחשוש לרדת למצרים"
+    ],
+    "a": "כדי שאבא יאמין שיוסף יכול לכלכל את כולם – ולא יחשוש לרדת",
+    "x": "\"<he>וְהִגַּדְתֶּם לְאָבִי אֶת כָּל כְּבוֹדִי בְּמִצְרַיִם</he>\" – לא כדי להתגאות, אלא כדי להרגיע את אבא. 💙 גם כבוד אפשר לנצל כדי לעשות טוב.",
+    "c": 2
+   },
+   {
+    "q": "יעקב פחד לרדת למצרים, ארץ טמאה. מה הבטיח לו הקב\"ה?",
+    "opts": [
+     "שהרעב ייגמר בתוך שנה",
+     "שיהיה שם לעם גדול, וה' ירד איתו ויעלה אותו",
+     "שפרעה ייתן לו חצי ממלכתו"
+    ],
+    "a": "\"כי לגוי גדול אשימך שם – אנכי ארד עמך, ואנכי אעלך\"",
+    "x": "ה' קרא לו בלשון חיבה: \"יעקב, יעקב\" – אל תפחד לעזוב את ארץ האבות. שם תהיו לעם גדול, ואני אהיה איתכם. 🤍",
+    "c": 1
+   },
+   {
+    "q": "בדרך למצרים, יעקב עצר במקום מיוחד והקריב שם קרבנות. איפה?",
+    "opts": [
+     "בבאר שבע",
+     "בחברון",
+     "בבית אל"
+    ],
+    "a": "בבאר שבע",
+    "x": "\"<he>וַיָּבֹא בְּאֵרָה שָּׁבַע וַיִּזְבַּח זְבָחִים</he>\" – רק שם, אחרי שה' התגלה אליו והרשה לו לרדת, עלו כולם על העגלות של פרעה.",
+    "c": 0
+   },
+   {
+    "q": "פרעה אמר ליוסף: אם יש באחיך \"אנשי חיל\" – מה תעשה איתם?",
+    "opts": [
+     "תמנה אותם לשרי צבא",
+     "תשלח אותם לשמור על הגבול",
+     "תמנה אותם לשרים על מה ששייך לי"
+    ],
+    "a": "\"ושמתם שרי מקנה על אשר לי\" – תמנה אותם לשרים על מה ששייך לי",
+    "x": "\"אנשי חיל\" – מומחים במקצוע שלהם, כמו \"אשת חיל\". והרשב\"ם: באמת גיבורים, כי המקנה של פרעה היה צריך שמירה מחיות ומגנבים.",
+    "c": 2
+   },
+   {
+    "q": "יוסף הדריך את אחיו מה לענות כשפרעה ישאל על המקצוע שלהם. למה זה היה כל כך חשוב לו?",
+    "opts": [
+     "כדי שפרעה ייתן להם משכורת גבוהה",
+     "כדי שפרעה ירחיק אותם וישבו לבד",
+     "כדי שיוכלו לחזור מהר לכנען"
+    ],
+    "a": "כדי שפרעה ירחיק אותם – וישבו לבד, רחוק מהטומאה של מצרים",
+    "x": "המצרים עבדו לצאן והשתחוו לו, ולכן תיעבו את מי שמגדל אותו. 💡 יוסף השתמש בזה בחוכמה: מה שמרחיק אותנו מהם – שומר עלינו.",
+    "c": 1
+   },
+   {
+    "q": "יהודה אמר ליוסף \"כי כמוך כפרעה\". רש\"י מביא שלושה פירושים, ואחד מהם הוא רמז: אם תיקח את בנימין – תיענש כמו פרעה שלקח את שרה. במה?",
+    "opts": [
+     "בעיוורון",
+     "בגירוש מארצו",
+     "בצרעת"
+    ],
+    "a": "בצרעת (בנגעים)",
+    "x": "פירוש שני: אתה כמו פרעה – גוזר ולא מקיים. ושלישי: אני לא מפחד ממך – ואם תכעיס אותי, אהרוג אותך ואת אדונך! 😮 שלושה פירושים – ומשפט אחד חד.",
+    "c": 2
+   },
+   {
+    "q": "יהודה אמר על בנימין: \"ויותר הוא לבדו לאמו\" – ולא \"מאמו\". מה מסביר המדרש לקח טוב?",
+    "opts": [
+     "שבנימין גר רק עם אמו",
+     "שבנימין היה דומה מאוד לרחל",
+     "שאמו קראה לו בשם מיוחד"
+    ],
+    "a": "שבנימין היה דומה מאוד לאמו רחל – מי שראה אותו אמר: \"זה בנה של רחל\"",
+    "x": "לכן יעקב כל כך שמר עליו: בכל פעם שראה את בנימין – ראה את רחל. 💙 ואם יקרה לו משהו – כאילו מתו שלושתם ביום אחד.",
+    "c": 1
+   },
+   {
+    "q": "יהודה השפיל את עצמו לפני אחיו הקטן (יוסף), בשביל אחיו הקטן (בנימין). מה היה שכרו, לפי פסיקתא רבתי?",
+    "opts": [
+     "קיבל את הבכורה במקום ראובן",
+     "שבטו הקריב ראשון בחנוכת המשכן",
+     "נבחר להיות הכהן הגדול"
+    ],
+    "a": "שבט יהודה הקריב ראשון בחנוכת המשכן – נחשון בן עמינדב",
+    "x": "הקב\"ה אמר: \"חייך, כשהשבטים יקריבו לפניי – אתה תקריב ראשון\". \"<he>וַיְהִי הַמַּקְרִיב בַּיּוֹם הָרִאשׁוֹן נַחְשׁוֹן בֶּן עַמִּינָדָב לְמַטֵּה יְהוּדָה</he>\". 👑 מי שמוכן להיות אחרון בשביל אחר – זוכה להיות ראשון.",
+    "c": 1
+   },
+   {
+    "q": "לפי המדרש (ילקוט שמעוני), לליהודה היו שתי שערות על הלב. מה קרה להן כשכעס?",
+    "opts": [
+     "יצאו ופילחו את בגדיו",
+     "נעשו לבנות כשלג",
+     "נשרו מיד מעצמן"
+    ],
+    "a": "הן יצאו ופילחו את הבגדים שלו",
+    "x": "וסימן נוסף: כשכעס – עינו הימנית זלגה דם. 😨 כשיוסף ראה זאת – פחד שיהודה יהרוג אותו, והחליט להראות לו את כוחו.",
+    "c": 0
+   },
+   {
+    "q": "כדי להראות ליהודה שגם הוא חזק, מה עשה יוסף לפי המדרש?",
+    "opts": [
+     "הרים לבד שולחן כבד מאבן",
+     "בעט בכיסא האבן וריסק אותו",
+     "שבר חרב ברזל בידיו"
+    ],
+    "a": "בעט בכיסא האבן שישב עליו – והפך אותו לערימת אבנים קטנות",
+    "x": "יהודה התפלא: \"האיש הזה גיבור ממני!\". 💪 ובמדרש אחר: מנשה רקע ברגלו והארמון כולו רעד – ויהודה אמר: \"כוח כזה יש רק במשפחה שלנו!\"",
+    "c": 1
+   },
+   {
+    "q": "כל האחים עמדו מול יוסף – אבל רק יהודה דיבר והתחנן. למה דווקא הוא?",
+    "opts": [
+     "כי הוא היה ערב לבנימין",
+     "כי הוא היה הבכור",
+     "כי רק הוא ידע מצרית"
+    ],
+    "a": "כי הוא היה ערב לבנימין: \"וחטאתי לאבי כל הימים\"",
+    "x": "\"<he>כִּי עַבְדְּךָ עָרַב אֶת הַנַּעַר מֵעִם אָבִי</he>\" – הוא קיבל על עצמו אחריות, ואם לא יחזיר אותו – יהיה מנודה בעולם הזה ובעולם הבא. 🤝 ערבות – זה לא רק מילה, זה מעשה.",
+    "c": 0
+   },
+   {
+    "q": "יוסף שלח לאביו סימן מיוחד, שרק שניהם יכלו להבין. מה היה הסימן, ולמה דווקא הוא?",
+    "opts": [
+     "הכתונת – שנמצאה בארמון",
+     "טבעת המלך – עם שמו של יוסף",
+     "העגלות – רמז לעגלה ערופה שלמדו יחד"
+    ],
+    "a": "העגלות – רמז לדין \"עגלה ערופה\", הנושא האחרון שלמדו יחד ביום שנפרדו",
+    "x": "כשיעקב ליווה את יוסף לשכם, למד איתו את דין עגלה ערופה – על החובה ללוות אדם בדרך. 🛞 והגור אריה: כמו שהליווי שמר עליו – כך יוסף לא נפגע, ואף עלה למלכות.",
+    "c": 2
+   },
+   {
+    "q": "יעקב הקריב קרבנות \"לאלוקי אביו יצחק\" – ולא הזכיר את סבו אברהם. מה מסביר רש\"י?",
+    "opts": [
+     "חייב בכבוד אביו יותר מבכבוד סבו",
+     "כי יצחק נקבר במקום הזה",
+     "כי אברהם לא הקריב קרבנות"
+    ],
+    "a": "אדם חייב בכבוד אביו יותר מבכבוד סבו",
+    "x": "ועוד פירוש (רד\"ק): יצחק רצה לרדת למצרים ברעב וה' לא הרשה לו – לכן יעקב הקריב קרבנות כדי לשאול: האם לי מותר? 🙏",
+    "c": 0
+   },
+   {
+    "q": "התורה מונה את כל צאצאי יעקב שירדו למצרים, ויוצאים 69 שמות – ובכל זאת כתוב \"שבעים\". מי השלים את המניין, לפי רש\"י?",
+    "opts": [
+     "דינה בת יעקב",
+     "יוכבד בת לוי, שנולדה בין החומות",
+     "אסנת אשת יוסף"
+    ],
+    "a": "יוכבד בת לוי – שנולדה בדיוק בכניסה למצרים, \"בין החומות\"",
+    "x": "יוכבד – לימים אמו של משה רבינו! 👶 ויש פירושים נוספים: הקב\"ה בעצמו השלים (\"אנכי ארד עמך\"), או יעקב עצמו.",
+    "c": 1
+   },
+   {
+    "q": "יוסף קנה את כל אדמת מצרים – חוץ מאדמת הכהנים, שפרעה פרנס אותם. לפי המושב זקנים, למה התורה מספרת לנו את זה?",
+    "opts": [
+     "כדי להראות שפרעה פחד מהכהנים",
+     "אם פרעה דאג לכהניו – קל וחומר אנחנו לכהני ה'",
+     "כי הכהנים היו עשירים מאוד"
+    ],
+    "a": "ללמד: אם פרעה הרשע דאג לכהנים שלו – קל וחומר שאנחנו ניתן לכהנים וללוויים של ה'",
+    "x": "תרומות ומעשרות – בעין יפה, לא בקמצנות. 💡 אם ככה נוהג מלך רשע – איך צריכים לנהוג בני המלך?",
+    "c": 1
+   },
+   {
+    "q": "יהודה אמר ליוסף שלא יוכל לחזור לאביו בלי בנימין, כי אביו ימות מצער. מה השיב לו יוסף, לפי המדרש?",
+    "opts": [
+     "\"למה לא חששתם כך כשמכרתם את אחיכם?\"",
+     "\"אביכם יתרגל לכך עם הזמן\"",
+     "\"שלחו אליו מכתב במקומו\""
+    ],
+    "a": "\"למה לא חששתם כך כשמכרתם את אחיכם, וציערתם את אביכם הזקן?\"",
+    "x": "\"<he>כְּעֵת כָּל כָּךְ אִכְפַּת לָכֶם?</he>\" 😳 – יוסף הראה להם שהוא יודע הכול. ויהודה בכה בקול גדול: \"<he>כִּי אֵיךְ אֶעֱלֶה אֶל אָבִי וְהַנַּעַר אֵינֶנּוּ אִתִּי</he>\".",
+    "c": 0
+   },
+   {
+    "q": "בדבריהם לפני יוסף, אמרו האחים \"עבדך אבי\" (ו\"עבדך אבינו\") עשר פעמים – ויוסף שתק. מה קרה לפי פרקי דרבי אליעזר?",
+    "opts": [
+     "הוא איבד את כיסא המלכות",
+     "בנימין לא דיבר איתו עשר שנים",
+     "נלקחו מחייו עשר שנים"
+    ],
+    "a": "נלקחו מחייו של יוסף עשר שנים",
+    "x": "יוסף שמע שקוראים לאביו \"עבד\" – ולא מחה. ולכן נפטר בגיל 110, צעיר מאחיו. ⚖️ כבוד אבא – גם כשלא עונים, השתיקה נחשבת.",
+    "c": 2
+   },
+   {
+    "q": "כשיוסף אמר \"אני יוסף\", האחים לא יכלו לענות לו מרוב בושה. מה למדו מכאן חז\"ל?",
+    "opts": [
+     "שאסור לדבר כשמבוהלים",
+     "אוי לנו מיום הדין – מה נעשה מול הקב\"ה?",
+     "שצריך תמיד לבקש סליחה בכתב"
+    ],
+    "a": "\"אוי לנו מיום הדין, אוי לנו מיום התוכחה\" – אם מול יוסף לא יכלו לעמוד, מה נעשה מול הקב\"ה?",
+    "x": "יוסף, הצעיר מהם, אמר רק שתי מילים – ונשמתם כמעט פרחה. ⚖️ יום אחד כל אחד מאיתנו יעמוד לפני מלך מלכי המלכים, שיודע הכול. כדאי להתכונן כבר עכשיו.",
+    "c": 1
+   },
+   {
+    "q": "יעקב קרא: \"רב! עוד יוסף בני חי\". המדרש מסביר את המילה \"רב\" – ממה התפעל יעקב?",
+    "opts": [
+     "מכמה שהוא עשיר וחשוב",
+     "שעבר צרות רבות ונשאר צדיק",
+     "מכמה זמן עבר מאז שנעלם"
+    ],
+    "a": "מכוחו של יוסף – שעבר כל כך הרבה צרות, ונשאר צדיק",
+    "x": "לא מהמלכות, לא מהכבוד, לא מהעושר – אלא מזה שבארץ זרה, מול כל הניסיונות, יוסף נשאר יוסף. 💎 \"רב לי\" – זה כל מה שאני צריך.",
+    "c": 1
+   },
+   {
+    "q": "כשיוסף נפל על צווארי אביו ובכה – יעקב לא נשק לו, אלא קרא קריאת שמע. לפי אחד הפירושים, למה דווקא אז?",
+    "opts": [
+     "הקדיש את האהבה העצומה לה'",
+     "פחד שיוסף נהיה מצרי",
+     "לא זיהה את יוסף בבגדי המלכות"
+    ],
+    "a": "יעקב הרגיש אהבה ושמחה עצומות – והקדיש את האהבה הזו לה', בקבלת עול מלכות שמים",
+    "x": "ברגע הכי מרגש בחייו – יעקב אמר: \"שמע ישראל\". 🤍 כשהלב הכי מלא – הוא מכוון אותו קודם כול לבורא. ויש מפרשים: פשוט הגיע זמן קריאת שמע.",
+    "c": 0
+   },
+   {
+    "q": "לפי חז\"ל (תוספתא סוטה), מה קרה לרעב במצרים כשיעקב הגיע?",
+    "opts": [
+     "נפסק בזכותו, וחזר אחרי פטירתו",
+     "נעשה קשה יותר מתמיד",
+     "עבר מיד לארץ כנען"
+    ],
+    "a": "הרעב נפסק בזכותו – ורק אחרי פטירתו חזר לעוד חמש שנים",
+    "x": "מאז שיעקב בירך את פרעה, הנילוס עלה לקראתו והשקה את מצרים. 🌊 צדיק לא רק מקבל – הוא מביא ברכה לכל המקום שבו הוא נמצא.",
+    "c": 0
+   },
+   {
+    "q": "יעקב אמר לפרעה: \"מעט ורעים היו ימי שני חיי\". לפי המדרש, מה היה המחיר?",
+    "opts": [
+     "פרעה כעס וגירש אותו",
+     "הוא לא זכה לראות את נכדיו",
+     "נלקחו מחייו 33 שנים"
+    ],
+    "a": "נלקחו מחייו 33 שנים – כמספר המילים בתלונה, וחי 147 ולא 180 כמו אביו",
+    "x": "הקב\"ה אמר: \"הצלתי אותך מעשו ומלבן, החזרתי לך את דינה ואת יוסף – ואתה מתלונן?\". 🙏 להודות על מה שיש – גם כשהיה קשה.",
+    "c": 2
+   },
+   {
+    "q": "אחרי שקנה את אדמת מצרים, יוסף העביר את כל המצרים מקצה מצרים לקצה השני. למה?",
+    "opts": [
+     "כדי לחלק את העבודה בשווה",
+     "שאף אחד לא יקרא למשפחתו \"גולים\"",
+     "כדי למנוע מרד נגד פרעה"
+    ],
+    "a": "כדי שכולם ירגישו גולים – ואף אחד לא יקרא למשפחתו \"גולים\"",
+    "x": "יוסף ידע שמשפחתו עתידה לרדת למצרים, ודאג מראש: אם כולם גולים – אף אחד לא יצביע עליהם. 🧠 אח שדואג לכבוד של משפחתו – שנים מראש.",
+    "c": 1
+   },
+   {
+    "q": "יוסף קבע: חמישית מהיבול לפרעה, ו\"ארבע הידות\" לעם – ואחת מהן במיוחד \"לאכל לטפכם\". למה חלק מיוחד לקטנים, לפי האור החיים?",
+    "opts": [
+     "כי ילדים מפזרים ומאבדים הרבה מהאוכל",
+     "כי לילדים מגיע אוכל משובח יותר",
+     "כי פרעה ביקש לפנק את הילדים"
+    ],
+    "a": "כי דרכם של ילדים לפזר ולאבד הרבה מהאוכל",
+    "x": "יוסף חשב על כל פרט – גם על הפירורים שהקטנים מפילים מתחת לשולחן... 😄 שליט אמיתי דואג גם לקטנים ביותר.",
+    "c": 0
+   },
+   {
+    "q": "🌟 שאלת הזהב: יוסף \"נפל על צווארי בנימין ובכה\" – על שני בתי המקדש שעתידים להיות בחלקו של בנימין ולהיחרב. ובנימין \"בכה על צואריו\" – על משכן שילה שעתיד להיות בחלקו של יוסף ולהיחרב. מה מיוחד בבכי הזה?",
+    "opts": [
+     "הם בכו כי פחדו מפרעה",
+     "הם בכו כי ידעו שיעקב זקן",
+     "כל אחד בכה על הצער של אחיו ולא על שלו"
+    ],
+    "a": "כל אחד בכה על הצער של אחיו – ולא על הצער שלו",
+    "x": "סיפור שהתחיל בשנאה ובקנאה בין אחים – מסתיים בשני אחים שבוכים זה על כאבו של זה. 💛 זו אחווה אמיתית: להרגיש את הכאב של האחר כאילו הוא שלי. ובזכות אהבת חינם כזו – ייבנה המקדש מחדש.",
+    "c": 2
+   }
+  ]
+ },
+ "fr": {
+  "parasha": "Vayigach",
+  "kicker": "Quiz pour la table du Chabbat",
+  "title": "<em>Je suis Yossef !</em>",
+  "emoji": "⚔️ 😭 🤝 👑 🎻 🛞 🫏 🐑 🌾 🕍",
+  "sub": "50 questions · 5 niveaux · de 5 à 10 ans – et toute la famille",
+  "how": [
+   "Papa ou maman lit la question, et les enfants répondent chacun à leur tour – du plus petit au plus grand.",
+   "À chaque niveau, les questions sont un peu plus difficiles. Chaque niveau rapporte plus de points !",
+   "Les petits peuvent aussi essayer les questions des grands – et on peut leur donner un indice 😉",
+   "À la fin, on compte les points – et le champion choisit qui reçoit le dessert en premier ! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "Bourgeons",
+    "age": "Les tout-petits (5–6 ans) · 1 point par réponse"
+   },
+   {
+    "name": "Jeunes chercheurs",
+    "age": "6–7 ans · 2 points par réponse"
+   },
+   {
+    "name": "Détectives de la paracha",
+    "age": "7–8 ans · 3 points par réponse"
+   },
+   {
+    "name": "Les sages de la table",
+    "age": "8–9 ans · 4 points par réponse"
+   },
+   {
+    "name": "Champions de la paracha",
+    "age": "9–10 ans · 5 points par réponse"
+   }
+  ],
+  "bye": "Chabbat Chalom OuMévorakh ! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "Juste après avoir dit à ses frères « Je suis Yossef » – que leur a-t-il demandé ?",
+    "opts": [
+     "« Où est Binyamin ? »",
+     "« Pourquoi m'avez-vous vendu ? »",
+     "« Mon père vit-il encore ? »"
+    ],
+    "a": "« Mon père vit-il encore ? »",
+    "x": "La première chose qui comptait pour Yossef, après 22 ans, c'était son père. 💙 Même devenu maître de l'Égypte, son cœur restait celui d'un fils.",
+    "c": 2
+   },
+   {
+    "q": "Quand Yossef s'est révélé à ses frères, il a éclaté en sanglots. Comment ?",
+    "opts": [
+     "Doucement, dans une pièce fermée",
+     "Il n'a pas pleuré du tout",
+     "Très fort – on l'a entendu jusque chez Pharaon"
+    ],
+    "a": "Très fort – on l'a entendu jusqu'à la maison de Pharaon 😭",
+    "x": "« <he>וַיִּתֵּן אֶת קֹלוֹ בִּבְכִי וַיִּשְׁמְעוּ מִצְרַיִם וַיִּשְׁמַע בֵּית פַּרְעֹה</he> » – 22 ans de manque sortaient d'un coup.",
+    "c": 2
+   },
+   {
+    "q": "Yossef a dit à ses frères que la famine n'était pas finie. Combien d'années de famine restaient-il, selon lui ?",
+    "opts": [
+     "2",
+     "5",
+     "7"
+    ],
+    "a": "Encore 5 ans",
+    "x": "« <he>כִּי זֶה שְׁנָתַיִם הָרָעָב בְּקֶרֶב הָאָרֶץ וְעוֹד חָמֵשׁ שָׁנִים</he> » – c'est pourquoi il a demandé que toute la famille vienne vite, et qu'il la nourrirait.",
+    "c": 1
+   },
+   {
+    "q": "Combien d'ânes chargés « du meilleur de l'Égypte » Yossef a-t-il envoyés à son père ?",
+    "opts": [
+     "10",
+     "3",
+     "20"
+    ],
+    "a": "10 ânes 🫏",
+    "x": "« <he>עֲשָׂרָה חֲמֹרִים נֹשְׂאִים מִטּוּב מִצְרָיִם</he> » – et encore dix ânesses chargées de grain, de pain et de provisions pour la route.",
+    "c": 0
+   },
+   {
+    "q": "Qui a joué de la harpe et chanté à Yaakov, pour lui annoncer doucement que Yossef était vivant ?",
+    "opts": [
+     "Séra'h, fille d'Acher",
+     "Dina, fille de Yaakov",
+     "Osnat, la femme de Yossef"
+    ],
+    "a": "Séra'h, fille d'Acher – sa petite-fille 🎻",
+    "x": "Elle chantait : « Yossef vit encore, il règne en Égypte, et il a deux fils – Ménaché et Éphraïm ». Les frères craignaient d'annoncer la nouvelle d'un coup à leur vieux père – ils ont choisi une chanson.",
+    "c": 0
+   },
+   {
+    "q": "Qu'a fait Yossef quand il a appris que son père arrivait ?",
+    "opts": [
+     "Il a envoyé des messagers l'accueillir",
+     "Il l'a attendu au palais, sur son trône",
+     "Il a attelé lui-même son char et est sorti l'accueillir"
+    ],
+    "a": "Il a attelé lui-même son char et est sorti à sa rencontre 🐎",
+    "x": "« <he>וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ</he> » – le vice-roi, entouré de centaines de serviteurs, a préparé son char lui-même – par respect et par amour pour son père.",
+    "c": 2
+   },
+   {
+    "q": "Dans quelle région d'Égypte la famille de Yaakov s'est-elle installée ?",
+    "opts": [
+     "Au pays de Gochen",
+     "Dans la capitale, près du palais",
+     "Au bord de la Grande Mer"
+    ],
+    "a": "Au pays de Gochen",
+    "x": "La meilleure région d'Égypte, riche en pâturages – et loin des villes égyptiennes et de leur impureté.",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a demandé à Yaakov : « Combien d'années as-tu vécu ? ». Quel âge avait Yaakov ?",
+    "opts": [
+     "100",
+     "120",
+     "130"
+    ],
+    "a": "130 ans",
+    "x": "Mais il paraissait plus âgé, car il avait traversé beaucoup d'épreuves – Lavan, Essav, Dina et Yossef.",
+    "c": 2
+   },
+   {
+    "q": "Pharaon a demandé aux frères : « Quel est votre métier ? ». Qu'ont-ils répondu ?",
+    "opts": [
+     "Marchands d'épices",
+     "Cultivateurs",
+     "Bergers"
+    ],
+    "a": "« Tes serviteurs sont bergers – nous comme nos pères » 🐑",
+    "x": "« <he>רֹעֵה צֹאן עֲבָדֶיךָ גַּם אֲנַחְנוּ גַּם אֲבוֹתֵינוּ</he> » – exactement comme Avraham, Its'hak et Yaakov.",
+    "c": 2
+   },
+   {
+    "q": "Quand les Égyptiens n'eurent plus d'argent, avec quoi ont-ils payé le pain à Yossef ?",
+    "opts": [
+     "Avec leurs bijoux",
+     "Avec leurs bêtes",
+     "Avec des vêtements précieux"
+    ],
+    "a": "Avec leurs bêtes – chevaux, ânes, bœufs et moutons",
+    "x": "Et l'année suivante, quand les bêtes aussi furent épuisées, ils se sont vendus eux-mêmes avec leurs terres à Pharaon – contre du pain et des semences.",
+    "c": 1
+   },
+   {
+    "q": "Yéhouda a fait une proposition à Yossef, pour que Binyamin rentre chez son père. Laquelle ?",
+    "opts": [
+     "Payer une grosse rançon en or",
+     "Amener leur père à sa place",
+     "Rester esclave à sa place"
+    ],
+    "a": "Rester esclave à la place de Binyamin",
+    "x": "« <he>יֵשֶׁב נָא עַבְדְּךָ תַּחַת הַנַּעַר עֶבֶד לַאדֹנִי</he> » – et je vaux mieux que lui : plus fort, je sais combattre et je peux bien te servir. 💪",
+    "c": 2
+   },
+   {
+    "q": "Selon le Midrach, Yéhouda a envoyé l'un des frères – un coureur très rapide – compter les marchés d'Égypte. Lequel ?",
+    "opts": [
+     "Gad",
+     "Naftali",
+     "Dan"
+    ],
+    "a": "Naftali 🏃",
+    "x": "« <he>נַפְתָּלִי אַיָּלָה שְׁלֻחָה</he> » – il a bondi et est revenu en un instant : « 12 marchés ! ». Et Yéhouda a dit : j'en détruirai trois, et chacun de vous un…",
+    "c": 1
+   },
+   {
+    "q": "Le Midrach raconte que Yéhouda a poussé un immense cri. Que s'est-il passé ?",
+    "opts": [
+     "Les guerriers sont tombés – et même Yossef et Pharaon",
+     "Toutes les lampes du palais se sont éteintes",
+     "Les portes de la ville se sont ouvertes toutes seules"
+    ],
+    "a": "Les guerriers égyptiens sont tombés et ont fui – et même Yossef et Pharaon sont tombés de leur trône",
+    "x": "« <he>וְהַקֹּל נִשְׁמַע בֵּית פַּרְעֹה</he> » 🦁 – et de peur, tous les ministres d'Égypte sont tombés aussi.",
+    "c": 0
+   },
+   {
+    "q": "Yossef a vu que ses frères avaient honte et peur de lui. Que leur a-t-il dit pour qu'ils ne soient pas tristes ?",
+    "opts": [
+     "« Ce n'est pas vous qui m'avez envoyé ici – c'est D.ieu »",
+     "« J'ai déjà tout oublié »",
+     "« Pharaon m'a ordonné de vous pardonner »"
+    ],
+    "a": "« Ce n'est pas vous qui m'avez envoyé ici – c'est D.ieu », pour que je puisse vous nourrir pendant la famine",
+    "x": "« <he>וְעַתָּה לֹא אַתֶּם שְׁלַחְתֶּם אֹתִי הֵנָּה כִּי הָאֱ-לֹהִים</he> ». 💙 Yossef voyait la main d'Hachem dans tout ce qui lui était arrivé – c'est pourquoi il n'était pas en colère.",
+    "c": 0
+   },
+   {
+    "q": "Yossef a accompagné ses frères et leur a fait une demande pour la route. Laquelle ?",
+    "opts": [
+     "Ne voyager que la nuit, à la fraîcheur",
+     "Ne pas se disputer ni s'accuser",
+     "Ne parler à personne en chemin"
+    ],
+    "a": "« Ne vous disputez pas en chemin » – ne pas se quereller ni s'accuser les uns les autres pour la vente",
+    "x": "« <he>אַל תִּרְגְּזוּ בַּדָּרֶךְ</he> » – il savait qu'après une grande honte, il est facile d'accuser : « c'est à cause de toi ! ». 🕊️ Et Rachi ajoute : ne pas marcher à grandes enjambées, et entrer en ville quand le soleil brille encore.",
+    "c": 1
+   },
+   {
+    "q": "« L'esprit de Yaakov leur père revécut » – qu'est-ce qui est revenu à Yaakov, après 22 ans, quand il a cru que Yossef vivait ?",
+    "opts": [
+     "L'esprit saint",
+     "La vue",
+     "Sa voix pour chanter"
+    ],
+    "a": "L'esprit saint (roua'h hakodech)",
+    "x": "Toutes les années où Yossef avait disparu, l'esprit saint avait quitté Yaakov – car la Présence divine ne repose pas dans la tristesse. Et au moment de la joie – il est revenu. ✨",
+    "c": 0
+   },
+   {
+    "q": "Yaakov a envoyé Yéhouda devant lui pour préparer l'endroit avant l'arrivée de la famille. Qu'a-t-il préparé là-bas, avant toute chose ?",
+    "opts": [
+     "Une maison d'étude de la Torah",
+     "Un grand grenier à blé",
+     "Un autel pour les sacrifices"
+    ],
+    "a": "Une maison d'étude – un lieu pour étudier la Torah 📚",
+    "x": "Avant même la maison, la nourriture et les pâturages – un lieu pour étudier la Torah. 💡 C'est ainsi qu'on bâtit un foyer juif partout, même en exil.",
+    "c": 0
+   },
+   {
+    "q": "Yossef n'a présenté à Pharaon qu'une partie de ses frères. Lesquels a-t-il choisis – et pourquoi ?",
+    "opts": [
+     "Les plus âgés – c'est ainsi qu'on honore un roi",
+     "Les plus sages – pour impressionner Pharaon",
+     "Les moins forts – pour qu'on ne les enrôle pas"
+    ],
+    "a": "Ceux qui paraissaient les moins forts – pour que Pharaon n'en fasse pas des hommes de guerre",
+    "x": "Yossef voulait que ses frères vivent tranquilles à l'écart, et non comme soldats de Pharaon. ⚔️ La sagesse d'un frère qui pense aussi à l'avenir.",
+    "c": 2
+   },
+   {
+    "q": "Combien de ses frères Yossef a-t-il amenés à la rencontre avec Pharaon ?",
+    "opts": [
+     "5",
+     "10",
+     "3"
+    ],
+    "a": "Cinq frères",
+    "x": "« <he>וּמִקְצֵה אֶחָיו לָקַח חֲמִשָּׁה אֲנָשִׁים וַיַּצִּגֵם לִפְנֵי פַרְעֹה</he> » – Réouven, Chimon, Lévi, Issakhar et Binyamin.",
+    "c": 0
+   },
+   {
+    "q": "Yaakov a rencontré Pharaon, le roi le plus puissant du monde. Qu'a-t-il fait à son arrivée et à son départ ?",
+    "opts": [
+     "Il s'est prosterné",
+     "Il l'a béni",
+     "Il lui a offert un cadeau de Canaan"
+    ],
+    "a": "Il l'a béni",
+    "x": "« <he>וַיְבָרֶךְ יַעֲקֹב אֶת פַּרְעֹה</he> » – deux fois ! 🙏 Un vieux juste bénit un roi – car la bénédiction vient d'Hachem, pas de la couronne.",
+    "c": 1
+   },
+   {
+    "q": "Avant de se révéler, Yossef a fait sortir tous les Égyptiens de la pièce. Pourquoi ?",
+    "opts": [
+     "Pour qu'ils n'entendent pas des secrets d'État",
+     "Pour que ses frères n'aient pas honte",
+     "Il craignait que ses frères attaquent les Égyptiens"
+    ],
+    "a": "Pour que ses frères n'aient pas honte devant les Égyptiens",
+    "x": "« <he>הוֹצִיאוּ כָל אִישׁ מֵעָלָי</he> » – Yossef savait qu'ils auraient très honte. 💙 Même au moment de sa victoire – il a protégé l'honneur de ceux qui l'avaient blessé.",
+    "c": 1
+   },
+   {
+    "q": "Le Midrach raconte que Yossef s'est révélé délicatement, en appelant : « Yossef fils de Yaakov, viens ici ! ». Qu'ont fait les frères ?",
+    "opts": [
+     "Ils ont cru à une plaisanterie et ont ri",
+     "Ils sont aussitôt sortis de la pièce",
+     "Ils ont cherché dans les quatre directions"
+    ],
+    "a": "Ils se sont mis à chercher Yossef dans les quatre directions 👀",
+    "x": "Et Yossef a demandé : « Où le cherchez-vous ? » – puis a dit : « Je suis Yossef ! ». Il craignait que s'il se révélait d'un coup, ils meurent de chagrin.",
+    "c": 2
+   },
+   {
+    "q": "Pharaon et les Égyptiens se sont réjouis d'apprendre l'arrivée des frères de Yossef. Pourquoi, entre autres ?",
+    "opts": [
+     "Ils espéraient leur acheter de beaux troupeaux",
+     "Ils voyaient que Yossef venait d'une famille honorable",
+     "Ils pensaient qu'ils amèneraient la pluie"
+    ],
+    "a": "Jusque-là ils croyaient que Yossef était un esclave – et voyaient maintenant qu'il venait d'une famille honorable, celle d'Avraham",
+    "x": "« <he>וַיִּיטַב בְּעֵינֵי פַרְעֹה וּבְעֵינֵי עֲבָדָיו</he> » – et ils espéraient aussi profiter de leur sagesse, car ils comprenaient que ses frères étaient sages comme lui.",
+    "c": 1
+   },
+   {
+    "q": "Il est écrit « cela plut à Pharaon et à ses serviteurs » – et non « à tous ses serviteurs ». Qu'en apprend le Midrach HaGadol ?",
+    "opts": [
+     "Tous ne se sont pas réjouis – certains craignaient pour leur rang",
+     "Seuls les serviteurs proches étaient au courant",
+     "Les esclaves n'avaient pas le droit de donner leur avis"
+    ],
+    "a": "Tous ne se sont pas réjouis – certains craignaient que si dix frères arrivaient, ils perdraient leur rang",
+    "x": "« Si un seul s'est élevé et nous a fait descendre – dix, sûrement ! » 😒 La jalousie empêche de se réjouir du bien des autres.",
+    "c": 0
+   },
+   {
+    "q": "Binyamin a reçu de Yossef un cadeau particulièrement grand. Lequel ?",
+    "opts": [
+     "Un char en or et des chevaux",
+     "Un grand champ en Égypte",
+     "300 pièces d'argent et cinq tenues"
+    ],
+    "a": "300 pièces d'argent et cinq tenues de vêtements 🎁",
+    "x": "Cette fois Yossef savait que les frères ne seraient pas jaloux de Binyamin – car ils s'étaient repentis. 💡 La jalousie pour un seul vêtement avait commencé toute l'histoire ; maintenant – on peut donner sans crainte.",
+    "c": 2
+   },
+   {
+    "q": "Yossef a demandé à ses frères de raconter à leur père tous les honneurs qu'il avait en Égypte. Pourquoi ?",
+    "opts": [
+     "Pour que son père soit fier de lui devant les voisins",
+     "Pour que ses frères le respectent davantage",
+     "Pour que son père n'ait pas peur de descendre"
+    ],
+    "a": "Pour que son père croie que Yossef pouvait nourrir tout le monde – et n'ait pas peur de descendre",
+    "x": "« <he>וְהִגַּדְתֶּם לְאָבִי אֶת כָּל כְּבוֹדִי בְּמִצְרַיִם</he> » – pas pour se vanter, mais pour rassurer son père. 💙 Même les honneurs peuvent servir à faire le bien.",
+    "c": 2
+   },
+   {
+    "q": "Yaakov avait peur de descendre en Égypte, une terre impure. Que lui a promis Hachem ?",
+    "opts": [
+     "La famine finira dans l'année",
+     "Il deviendra un grand peuple, et Hachem descendra avec lui",
+     "Pharaon lui donnera la moitié de son royaume"
+    ],
+    "a": "« Je ferai de toi un grand peuple là-bas – Je descendrai avec toi, et Je te ferai remonter »",
+    "x": "Hachem l'a appelé avec tendresse : « Yaakov, Yaakov » – n'aie pas peur de quitter la terre de tes pères. Là-bas vous deviendrez un grand peuple, et Je serai avec vous. 🤍",
+    "c": 1
+   },
+   {
+    "q": "En route vers l'Égypte, Yaakov s'est arrêté dans un lieu spécial pour offrir des sacrifices. Où ?",
+    "opts": [
+     "À Beer Chéva",
+     "À 'Hévron",
+     "À Beth-El"
+    ],
+    "a": "À Beer Chéva",
+    "x": "« <he>וַיָּבֹא בְּאֵרָה שָּׁבַע וַיִּזְבַּח זְבָחִים</he> » – c'est seulement là, après qu'Hachem lui est apparu et lui a permis de descendre, que tous sont montés sur les chariots de Pharaon.",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a dit à Yossef : s'il y a parmi tes frères des « hommes de valeur » – que dois-tu en faire ?",
+    "opts": [
+     "Les nommer chefs de l'armée",
+     "Les envoyer garder la frontière",
+     "Les nommer responsables de mes biens"
+    ],
+    "a": "« Établis-les chefs sur ce qui m'appartient » – nomme-les responsables de mes biens",
+    "x": "« Hommes de valeur » – des experts dans leur métier, comme « éch'et 'hayil ». Et le Rachbam : de vrais héros, car les troupeaux de Pharaon devaient être protégés des bêtes sauvages et des voleurs.",
+    "c": 2
+   },
+   {
+    "q": "Yossef a préparé ses frères à ce qu'ils répondraient quand Pharaon les interrogerait sur leur métier. Pourquoi était-ce si important pour lui ?",
+    "opts": [
+     "Pour que Pharaon leur donne un bon salaire",
+     "Pour que Pharaon les tienne à l'écart",
+     "Pour qu'ils puissent vite rentrer en Canaan"
+    ],
+    "a": "Pour que Pharaon les tienne à l'écart – et qu'ils vivent seuls, loin de l'impureté de l'Égypte",
+    "x": "Les Égyptiens adoraient le mouton et se prosternaient devant lui, ils méprisaient donc ceux qui l'élevaient. 💡 Yossef s'en est servi avec sagesse : ce qui nous éloigne d'eux – nous protège.",
+    "c": 1
+   },
+   {
+    "q": "Yéhouda a dit à Yossef « tu es comme Pharaon ». Rachi donne trois explications ; l'une est une allusion : si tu prends Binyamin, tu seras puni comme Pharaon qui avait pris Sarah. Par quoi ?",
+    "opts": [
+     "Par la cécité",
+     "Par l'exil hors de son pays",
+     "Par la lèpre"
+    ],
+    "a": "Par la lèpre (tsaraat)",
+    "x": "Deuxième explication : tu es comme Pharaon – tu décrètes et ne tiens pas parole. Troisième : je n'ai pas peur de toi – et si tu me provoques, je te tuerai, toi et ton maître ! 😮 Trois explications – pour une seule phrase bien tranchante.",
+    "c": 2
+   },
+   {
+    "q": "Yéhouda a dit de Binyamin : « il est resté seul à sa mère » – et non « de sa mère ». Qu'explique le Midrach Lékah Tov ?",
+    "opts": [
+     "Que Binyamin vivait seul avec sa mère",
+     "Que Binyamin ressemblait beaucoup à Ra'hel",
+     "Que sa mère lui avait donné un nom spécial"
+    ],
+    "a": "Que Binyamin ressemblait beaucoup à sa mère Ra'hel – quiconque le voyait disait : « c'est le fils de Ra'hel »",
+    "x": "C'est pourquoi Yaakov le gardait tant : chaque fois qu'il voyait Binyamin – il voyait Ra'hel. 💙 Et s'il lui arrivait malheur – ce serait comme si tous trois mouraient le même jour.",
+    "c": 1
+   },
+   {
+    "q": "Yéhouda s'est abaissé devant son petit frère (Yossef), pour son petit frère (Binyamin). Quelle fut sa récompense, selon la Pessikta Rabbati ?",
+    "opts": [
+     "Il a reçu le droit d'aînesse à la place de Réouven",
+     "Sa tribu a offert en premier au Michkan",
+     "Il a été choisi comme Grand Prêtre"
+    ],
+    "a": "La tribu de Yéhouda a offert en premier à l'inauguration du Michkan – Na'hchon ben Aminadav",
+    "x": "Hachem a dit : « Par ta vie, quand les tribus offriront devant Moi – tu offriras le premier ». « <he>וַיְהִי הַמַּקְרִיב בַּיּוֹם הָרִאשׁוֹן נַחְשׁוֹן בֶּן עַמִּינָדָב לְמַטֵּה יְהוּדָה</he> ». 👑 Celui qui accepte d'être dernier pour un autre – mérite d'être premier.",
+    "c": 1
+   },
+   {
+    "q": "Selon le Midrach (Yalkout Chimoni), Yéhouda avait deux poils sur le cœur. Que leur arrivait-il quand il se mettait en colère ?",
+    "opts": [
+     "Ils transperçaient ses vêtements",
+     "Ils devenaient blancs comme neige",
+     "Ils tombaient d'eux-mêmes"
+    ],
+    "a": "Ils sortaient et transperçaient ses vêtements",
+    "x": "Autre signe : quand il était en colère, son œil droit versait du sang. 😨 En voyant cela, Yossef a eu peur que Yéhouda le tue, et a décidé de lui montrer sa force.",
+    "c": 0
+   },
+   {
+    "q": "Pour montrer à Yéhouda qu'il était fort lui aussi, qu'a fait Yossef selon le Midrach ?",
+    "opts": [
+     "Il a soulevé seul une lourde table de pierre",
+     "Il a brisé son trône de pierre d'un coup de pied",
+     "Il a brisé une épée de fer à mains nues"
+    ],
+    "a": "Il a donné un coup de pied dans son trône de pierre – et l'a réduit en petits cailloux",
+    "x": "Yéhouda s'est étonné : « Cet homme est plus fort que moi ! ». 💪 Et selon un autre Midrach : Ménaché a frappé du pied et tout le palais a tremblé – et Yéhouda a dit : « Une telle force n'existe que dans notre famille ! »",
+    "c": 1
+   },
+   {
+    "q": "Tous les frères se tenaient devant Yossef – mais seul Yéhouda a parlé et supplié. Pourquoi lui ?",
+    "opts": [
+     "Parce qu'il s'était porté garant de Binyamin",
+     "Parce qu'il était l'aîné",
+     "Parce que lui seul parlait égyptien"
+    ],
+    "a": "Parce qu'il s'était porté garant de Binyamin : « je serai fautif envers mon père pour toujours »",
+    "x": "« <he>כִּי עַבְדְּךָ עָרַב אֶת הַנַּעַר מֵעִם אָבִי</he> » – il avait pris la responsabilité, et s'il ne le ramenait pas, il serait banni dans ce monde et dans le monde futur. 🤝 Être garant – ce n'est pas qu'un mot, c'est un acte.",
+    "c": 0
+   },
+   {
+    "q": "Yossef a envoyé à son père un signe spécial, que seuls eux deux pouvaient comprendre. Quel était ce signe, et pourquoi celui-là ?",
+    "opts": [
+     "La tunique – retrouvée au palais",
+     "L'anneau royal – au nom de Yossef",
+     "Les chariots – une allusion à la égla aroufa"
+    ],
+    "a": "Les chariots (agalot) – une allusion à la loi de la « égla aroufa », le dernier sujet qu'ils avaient étudié ensemble le jour de leur séparation",
+    "x": "Quand Yaakov a accompagné Yossef vers Chekhem, il a étudié avec lui la loi de la égla aroufa – sur le devoir d'accompagner quelqu'un en chemin. 🛞 Et le Gour Aryé : comme cette escorte l'a protégé – Yossef n'a subi aucun mal, et est même devenu roi.",
+    "c": 2
+   },
+   {
+    "q": "Yaakov a offert des sacrifices « au D.ieu de son père Its'hak » – sans mentionner son grand-père Avraham. Qu'explique Rachi ?",
+    "opts": [
+     "On doit honorer son père plus que son grand-père",
+     "Parce qu'Its'hak était enterré à cet endroit",
+     "Parce qu'Avraham n'offrait pas de sacrifices"
+    ],
+    "a": "On doit honorer son père plus que son grand-père",
+    "x": "Autre explication (Radak) : Its'hak avait voulu descendre en Égypte pendant la famine et Hachem le lui avait interdit – Yaakov a donc offert des sacrifices pour demander : est-ce permis pour moi ? 🙏",
+    "c": 0
+   },
+   {
+    "q": "La Torah énumère tous les descendants de Yaakov descendus en Égypte, et on compte 69 noms – pourtant il est écrit « soixante-dix ». Qui a complété le compte, selon Rachi ?",
+    "opts": [
+     "Dina fille de Yaakov",
+     "Yokhéved fille de Lévi, née entre les murailles",
+     "Osnat la femme de Yossef"
+    ],
+    "a": "Yokhéved fille de Lévi – née juste à l'entrée en Égypte, « entre les murailles »",
+    "x": "Yokhéved – plus tard la mère de Moché Rabbénou ! 👶 Il y a d'autres explications : Hachem Lui-même a complété (« Je descendrai avec toi »), ou Yaakov lui-même.",
+    "c": 1
+   },
+   {
+    "q": "Yossef a acheté toutes les terres d'Égypte – sauf celles des prêtres, que Pharaon nourrissait. Selon le Mochav Zekénim, pourquoi la Torah nous le raconte-t-elle ?",
+    "opts": [
+     "Pour montrer que Pharaon craignait les prêtres",
+     "Si Pharaon prenait soin de ses prêtres – à plus forte raison nous",
+     "Parce que les prêtres étaient très riches"
+    ],
+    "a": "Pour enseigner : si le méchant Pharaon prenait soin de ses prêtres – à plus forte raison nous devons donner aux Cohanim et aux Léviim d'Hachem",
+    "x": "Térouma et maasser – avec générosité, pas avec avarice. 💡 Si un roi méchant agit ainsi – comment doivent agir les enfants du Roi ?",
+    "c": 1
+   },
+   {
+    "q": "Yéhouda a dit à Yossef qu'il ne pourrait pas rentrer chez son père sans Binyamin, car son père en mourrait de chagrin. Que lui a répondu Yossef, selon le Midrach ?",
+    "opts": [
+     "« Pourquoi ne craigniez-vous pas cela quand vous avez vendu votre frère ? »",
+     "« Votre père s'y habituera avec le temps »",
+     "« Envoyez-lui une lettre à sa place »"
+    ],
+    "a": "« Pourquoi n'avez-vous pas eu cette crainte quand vous avez vendu votre frère, et fait souffrir votre vieux père ? »",
+    "x": "« Maintenant cela vous importe tant ? » 😳 – Yossef leur montrait qu'il savait tout. Et Yéhouda a pleuré à grand bruit : « <he>כִּי אֵיךְ אֶעֱלֶה אֶל אָבִי וְהַנַּעַר אֵינֶנּוּ אִתִּי</he> ».",
+    "c": 0
+   },
+   {
+    "q": "Dans leurs paroles devant Yossef, les frères ont dit « ton serviteur mon père » (ou « notre père ») dix fois – et Yossef s'est tu. Que s'est-il passé selon les Pirké de Rabbi Eliézer ?",
+    "opts": [
+     "Il a perdu le trône",
+     "Binyamin ne lui a pas parlé pendant dix ans",
+     "Dix ans ont été retirés de sa vie"
+    ],
+    "a": "Dix années ont été retirées de la vie de Yossef",
+    "x": "Yossef a entendu appeler son père « serviteur » – sans protester. C'est pourquoi il est mort à 110 ans, plus jeune que ses frères. ⚖️ Le respect du père – même quand on ne dit rien, le silence compte.",
+    "c": 2
+   },
+   {
+    "q": "Quand Yossef a dit « Je suis Yossef », ses frères n'ont pas pu lui répondre, tant ils avaient honte. Qu'en ont appris nos Sages ?",
+    "opts": [
+     "Qu'il ne faut pas parler quand on a peur",
+     "Malheur à nous au jour du jugement – que ferons-nous devant Hachem ?",
+     "Qu'il faut toujours demander pardon par écrit"
+    ],
+    "a": "« Malheur à nous au jour du jugement, malheur à nous au jour du reproche » – si devant Yossef ils n'ont pu tenir, que ferons-nous devant Hachem ?",
+    "x": "Yossef, plus jeune qu'eux, n'a dit que deux mots – et leur âme a presque quitté leur corps. ⚖️ Un jour, chacun de nous se tiendra devant le Roi des rois, qui sait tout. Mieux vaut s'y préparer dès maintenant.",
+    "c": 1
+   },
+   {
+    "q": "Yaakov s'est écrié : « Rav ! Yossef mon fils vit encore ». Le Midrach explique le mot « Rav » – qu'est-ce qui émerveillait Yaakov ?",
+    "opts": [
+     "Sa richesse et son importance",
+     "Qu'il ait traversé tant d'épreuves en restant juste",
+     "Le temps écoulé depuis sa disparition"
+    ],
+    "a": "La force de Yossef – qui avait traversé tant d'épreuves, et était resté un juste",
+    "x": "Pas la royauté, pas les honneurs, pas la richesse – mais qu'en terre étrangère, face à toutes les épreuves, Yossef soit resté Yossef. 💎 « C'est assez pour moi » – c'est tout ce dont j'ai besoin.",
+    "c": 1
+   },
+   {
+    "q": "Quand Yossef s'est jeté au cou de son père en pleurant – Yaakov ne l'a pas embrassé, mais a récité le Chéma. Selon l'une des explications, pourquoi justement à ce moment-là ?",
+    "opts": [
+     "Il a consacré cet immense amour à Hachem",
+     "Il craignait que Yossef soit devenu égyptien",
+     "Il n'a pas reconnu Yossef en habits royaux"
+    ],
+    "a": "Yaakov ressentait un amour et une joie immenses – et a consacré cet amour à Hachem, en acceptant le joug du Royaume des Cieux",
+    "x": "Au moment le plus émouvant de sa vie – Yaakov a dit « Chéma Israël ». 🤍 Quand le cœur est le plus plein – il le tourne d'abord vers le Créateur. D'autres expliquent : c'était simplement l'heure du Chéma.",
+    "c": 0
+   },
+   {
+    "q": "Selon nos Sages (Tossefta Sota), qu'est-il arrivé à la famine en Égypte quand Yaakov est arrivé ?",
+    "opts": [
+     "Elle s'est arrêtée grâce à lui, et est revenue après sa mort",
+     "Elle est devenue plus dure que jamais",
+     "Elle est passée aussitôt en Canaan"
+    ],
+    "a": "Elle s'est arrêtée grâce à lui – et n'est revenue, pour cinq ans, qu'après sa mort",
+    "x": "Depuis que Yaakov avait béni Pharaon, le Nil montait à sa rencontre et irriguait l'Égypte. 🌊 Le juste ne fait pas que recevoir – il apporte la bénédiction partout où il se trouve.",
+    "c": 0
+   },
+   {
+    "q": "Yaakov a dit à Pharaon : « Peu nombreux et mauvais ont été les jours de ma vie ». Selon le Midrach, quel en fut le prix ?",
+    "opts": [
+     "Pharaon s'est fâché et l'a chassé",
+     "Il n'a pas eu le mérite de voir ses petits-enfants",
+     "33 années retirées de sa vie"
+    ],
+    "a": "33 années ont été retirées de sa vie – le nombre de mots de sa plainte – et il a vécu 147 ans au lieu de 180 comme son père",
+    "x": "Hachem a dit : « Je t'ai sauvé d'Essav et de Lavan, je t'ai rendu Dina et Yossef – et tu te plains ? ». 🙏 Remercier pour ce qu'on a – même quand c'était difficile.",
+    "c": 2
+   },
+   {
+    "q": "Après avoir acheté les terres d'Égypte, Yossef a déplacé tous les Égyptiens d'un bout du pays à l'autre. Pourquoi ?",
+    "opts": [
+     "Pour répartir le travail équitablement",
+     "Pour que personne n'appelle sa famille « les exilés »",
+     "Pour empêcher une révolte contre Pharaon"
+    ],
+    "a": "Pour qu'ils se sentent tous exilés – et que personne n'appelle sa famille « les exilés »",
+    "x": "Yossef savait que sa famille descendrait en Égypte, et a pensé à l'avance : si tout le monde est exilé – personne ne les montrera du doigt. 🧠 Un frère qui veille à l'honneur de sa famille – des années à l'avance.",
+    "c": 1
+   },
+   {
+    "q": "Yossef a fixé : un cinquième de la récolte pour Pharaon, et « quatre parts » pour le peuple – dont une spécialement « pour nourrir vos petits ». Pourquoi une part spéciale pour les enfants, selon le Or Ha'Haïm ?",
+    "opts": [
+     "Parce que les enfants dispersent et perdent beaucoup",
+     "Parce que les enfants méritent une nourriture plus fine",
+     "Parce que Pharaon voulait gâter les enfants"
+    ],
+    "a": "Parce que les enfants ont l'habitude de disperser et de perdre beaucoup de nourriture",
+    "x": "Yossef pensait à chaque détail – même aux miettes que les petits font tomber sous la table… 😄 Un vrai dirigeant prend soin même des plus petits.",
+    "c": 0
+   },
+   {
+    "q": "🌟 Question en or : Yossef « se jeta au cou de Binyamin et pleura » – sur les deux Temples qui seraient dans la part de Binyamin et seraient détruits. Et Binyamin « pleura sur son cou » – sur le Michkan de Chilo, qui serait dans la part de Yossef et serait détruit. Qu'a de spécial ce pleur ?",
+    "opts": [
+     "Ils pleuraient par peur de Pharaon",
+     "Ils pleuraient car Yaakov était âgé",
+     "Chacun pleurait sur la douleur de son frère, pas sur la sienne"
+    ],
+    "a": "Chacun pleurait sur la douleur de son frère – et non sur la sienne",
+    "x": "Une histoire commencée dans la haine et la jalousie entre frères – se termine par deux frères qui pleurent chacun sur la douleur de l'autre. 💛 Voilà la vraie fraternité : ressentir la peine de l'autre comme si c'était la mienne. Et grâce à cet amour gratuit – le Temple sera reconstruit.",
+    "c": 2
+   }
+  ]
+ }
+}

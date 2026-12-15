@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "series": 11,
+   "slug": "vayigash",
+   "date": "2026-12-19",
+   "he": "ויגש",
+   "fr": "Vayigach",
+   "file": "data/11-vayigash.json",
+   "pdf": {
+    "he": "pdf/quiz-11-vayigash-he.pdf?v=202612151900",
+    "fr": "pdf/quiz-11-vayigash-fr.pdf?v=202612151900"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-11-vayigash-he-qcm.pdf?v=202612151900",
+    "fr": "pdf/quiz-11-vayigash-fr-qcm.pdf?v=202612151900"
+   }
+  },
+  {
    "series": 10,
    "slug": "miketz",
    "date": "2026-12-12",
