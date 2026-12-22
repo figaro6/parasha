@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "series": 12,
+   "slug": "vayechi",
+   "date": "2026-12-26",
+   "he": "ויחי",
+   "fr": "Vayé'hi",
+   "file": "data/12-vayechi.json",
+   "pdf": {
+    "he": "pdf/quiz-12-vayechi-he.pdf?v=202612221800",
+    "fr": "pdf/quiz-12-vayechi-fr.pdf?v=202612221800"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-12-vayechi-he-qcm.pdf?v=202612221800",
+    "fr": "pdf/quiz-12-vayechi-fr-qcm.pdf?v=202612221800"
+   }
+  },
+  {
    "series": 11,
    "slug": "vayigash",
    "date": "2026-12-19",
