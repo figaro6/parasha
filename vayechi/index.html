@@ -146,8 +146,8 @@ h1 b{color:var(--gold);font-weight:400}
 <script>
 var L='he',mb=document.getElementById('mbtn'),playing=false,userPaused=false;
 function lab(){
-  if(L==='he')return playing?'⏸️ ידיד נפש':'🎵 ידיד נפש';
-  return playing?'⏸️ Yedid Nefesh':'🎵 Yedid Nefesh';
+  if(L==='he')return playing?'⏸️ בן פורת יוסף':'🎵 בן פורת יוסף';
+  return playing?'⏸️ בן פורת יוסף':'🎵 בן פורת יוסף';
 }
 function setL(l){L=l;document.body.dataset.l=l;document.documentElement.lang=l;
  document.getElementById('bh').className=l==='he'?'act':'';document.getElementById('bf').className=l==='fr'?'act':'';mb.textContent=lab()}
@@ -162,7 +162,7 @@ for(var i=0;i<20;i++){var n=document.createElement('i');n.textContent=e[i%e.leng
 n.style.left=Math.random()*100+'%';n.style.fontSize=(20+Math.random()*18)+'px';
 n.style.animationDuration=(12+Math.random()*10)+'s';n.style.animationDelay=(-Math.random()*20)+'s';s.appendChild(n);}})();
 
-// ---- music: Nigun Yedid Nefesh (rights confirmed by the page owner) ----
+// ---- music: בן פורת יוסף, supplied by the page owner (rights confirmed by the page owner) ----
 var au=new Audio('music.mp3');au.loop=true;au.preload='auto';au.volume=0.9;
 function mark(on){playing=on;mb.className=on?'on':'';mb.textContent=lab()}
 function startMusic(){var p;try{p=au.play()}catch(x){return Promise.reject(x)}
