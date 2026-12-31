@@ -1,0 +1,1198 @@
+{
+ "series": 13,
+ "slug": "shemot",
+ "date": "2027-01-02",
+ "print_mc": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  16,
+  17,
+  18,
+  20
+ ],
+ "year_he": "ה'תשפ\"ז",
+ "year": "5787",
+ "he": {
+  "parasha": "שמות",
+  "kicker": "חידון לשולחן השבת",
+  "title": "מהתיבה <em>אל הסנה</em>!",
+  "emoji": "🧺 🌊 👸 🔥 🌿 🐑 🐍 ⛰️ 🧱 ✨",
+  "sub": "50 שאלות · 5 שלבים · לגילאי 5 עד 10 – וכל המשפחה",
+  "how": [
+   "אבא או אמא מקריאים את השאלה, והילדים עונים לפי התור – מהקטן לגדול.",
+   "בכל שלב השאלות קצת יותר קשות. כל שלב שווה יותר נקודות!",
+   "הקטנים יכולים לנסות גם שאלות של הגדולים – ואפשר לתת להם רמז 😉",
+   "בסוף סופרים נקודות – והאלוף בוחר מי מקבל את הקינוח ראשון! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "ניצנים",
+    "age": "לקטנטנים (גילאי 5–6) · נקודה אחת לכל תשובה"
+   },
+   {
+    "name": "חוקרים צעירים",
+    "age": "גילאי 6–7 · 2 נקודות לכל תשובה"
+   },
+   {
+    "name": "בלשי הפרשה",
+    "age": "גילאי 7–8 · 3 נקודות לכל תשובה"
+   },
+   {
+    "name": "חכמי השולחן",
+    "age": "גילאי 8–9 · 4 נקודות לכל תשובה"
+   },
+   {
+    "name": "אלופי הפרשה",
+    "age": "גילאי 9–10 · 5 נקודות לכל תשובה"
+   }
+  ],
+  "bye": "שבת שלום ומבורך! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "פרשת שמות פותחת חומש חדש בתורה. איזה חומש הוא, לפי הסדר?",
+    "opts": [
+     "השלישי",
+     "הרביעי",
+     "השני"
+    ],
+    "a": "החומש השני מחמשת חומשי התורה",
+    "x": "אחרי ספר בראשית מגיע ספר שמות – הספר של הגלות במצרים ושל הגאולה. 📜 הרמב\"ן כותב: הוא נגמר רק כשהשכינה שורה במשכן.",
+    "c": 2
+   },
+   {
+    "q": "כמה נפשות מבית יעקב ירדו למצרים?",
+    "opts": [
+     "70",
+     "66",
+     "12"
+    ],
+    "a": "שבעים נפש",
+    "x": "\"<he>וַיְהִי כָּל נֶפֶשׁ יֹצְאֵי יֶרֶךְ יַעֲקֹב שִׁבְעִים נָפֶשׁ</he>\" – כולל יוסף ובניו, שכבר היו במצרים.",
+    "c": 0
+   },
+   {
+    "q": "מאיזה צמח הכינה יוכבד את התיבה הקטנה של משה?",
+    "opts": [
+     "עצי ארז",
+     "ענפי תמר",
+     "גומא"
+    ],
+    "a": "מגומא – צמח רך וגמיש שגדל במים",
+    "x": "\"<he>וַתִּקַּח לוֹ תֵּבַת גֹּמֶא</he>\" – חומר רך וזול, אבל חכם: הוא לא נשבר גם כשהמים זורמים חזק. 🧺",
+    "c": 2
+   },
+   {
+    "q": "מה שמה של בת פרעה, שמצאה את משה ביאור?",
+    "opts": [
+     "בתיה",
+     "אסנת",
+     "תמנע"
+    ],
+    "a": "בתיה",
+    "x": "היא ראתה תינוק בוכה בתוך תיבה בין הקנים – ורחמה עליו. 👸 המדרש אומר: כיוון שגידלה אותו כבן, היא קיבלה שם מיוחד: \"בת־יה\", הבת של ה'.",
+    "c": 0
+   },
+   {
+    "q": "ליד איזה הר נגלה ה' למשה בפעם הראשונה?",
+    "opts": [
+     "הר המוריה",
+     "הר נבו",
+     "הר חורב – הר סיני"
+    ],
+    "a": "הר חורב – הוא הר סיני",
+    "x": "\"<he>וַיָּבֹא אֶל הַר הָאֱלֹהִים חֹרֵבָה</he>\" – ובדיוק על ההר הזה ה' עתיד לתת את התורה! ⛰️",
+    "c": 2
+   },
+   {
+    "q": "מה ה' אמר למשה להוריד, כי המקום שעליו הוא עומד קדוש?",
+    "opts": [
+     "את המקל",
+     "את הנעליים",
+     "את הגלימה"
+    ],
+    "a": "את הנעליים",
+    "x": "\"<he>שַׁל נְעָלֶיךָ מֵעַל רַגְלֶיךָ, כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת קֹדֶשׁ הוּא</he>\". 👟",
+    "c": 1
+   },
+   {
+    "q": "משה השליך את המטה לארץ. למה הוא הפך?",
+    "opts": [
+     "לעץ פורח",
+     "לנחש",
+     "ללהבת אש"
+    ],
+    "a": "לנחש",
+    "x": "משה ברח ממנו מפחד! 🐍 וכשתפס אותו בזנב – הוא חזר להיות מטה.",
+    "c": 1
+   },
+   {
+    "q": "על איזו בהמה הרכיב משה את אשתו ובניו, בדרך חזרה למצרים?",
+    "opts": [
+     "על גמל",
+     "על סוס",
+     "על חמור"
+    ],
+    "a": "על חמור",
+    "x": "לפי המדרש, זה אותו חמור שעליו רכב אברהם לעקדה – ועליו יבוא המשיח! 🫏",
+    "c": 2
+   },
+   {
+    "q": "מה שמה של אשת משה רבנו?",
+    "opts": [
+     "צפורה",
+     "אלישבע",
+     "שפרה"
+    ],
+    "a": "צפורה",
+    "x": "יתרו נתן למשה את צפורה בתו לאישה. 💍 המדרש אומר: היא טיהרה את הבית מעבודה זרה – כמו ציפור.",
+    "c": 0
+   },
+   {
+    "q": "איך קרא משה לבנו הראשון?",
+    "opts": [
+     "אלעזר",
+     "גרשם",
+     "נדב"
+    ],
+    "a": "גרשם",
+    "x": "\"<he>כִּי אָמַר: גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה</he>\" – משה רצה לזכור תמיד את החסד של ה' אליו, כשהיה זר בארץ לא שלו.",
+    "c": 1
+   },
+   {
+    "q": "ממה פחד פרעה, כשראה שבני ישראל מתרבים מאוד?",
+    "opts": [
+     "שישתלטו על אוצרות הזהב",
+     "שיעזבו את מצרים בלי רשות",
+     "שיצטרפו לאויבים במלחמה"
+    ],
+    "a": "שאם תפרוץ מלחמה – יצטרפו לאויבי מצרים",
+    "x": "\"<he>וְנוֹסַף גַּם הוּא עַל שֹׂנְאֵינוּ וְנִלְחַם בָּנוּ</he>\" – ובעל הטורים מסביר: האויבים הם מלכי כנען.",
+    "c": 2
+   },
+   {
+    "q": "אילו ערים בנו בני ישראל לפרעה?",
+    "opts": [
+     "נוף ותחפנחס",
+     "פיתום ורעמסס",
+     "צוען ואון"
+    ],
+    "a": "פיתום ורעמסס",
+    "x": "\"<he>וַיִּבֶן עָרֵי מִסְכְּנוֹת לְפַרְעֹה, אֶת פִּתֹם וְאֶת רַעַמְסֵס</he>\" – ערי אוצרות לכסף ולזהב של מלכות מצרים. 🧱",
+    "c": 1
+   },
+   {
+    "q": "פרעה קרא למיילדות העבריות. מה ציווה אותן?",
+    "opts": [
+     "לרשום את שמות כל התינוקות",
+     "להמית בסתר כל בן שנולד",
+     "להביא את התינוקות לארמון"
+    ],
+    "a": "להמית בסתר כל בן זכר שנולד – ולהשאיר את הבנות בחיים",
+    "x": "הוא רצה שזה ייעשה בשקט, עוד לפני שהאמא תדע שנולד לה בן. 😠 אבל למיילדות היו תוכניות אחרות…",
+    "c": 1
+   },
+   {
+    "q": "מרים, אחותו של משה, נקראה גם \"פועה\". למה?",
+    "opts": [
+     "מדברת ומשמיעה קולות לתינוק",
+     "מרפאה תינוקות בעשבי מרפא",
+     "שרה שירים במקדש של מצרים"
+    ],
+    "a": "כי הייתה מדברת אל התינוק ומשמיעה לו קולות, כדי להרגיע אותו",
+    "x": "מרים הייתה רק בת חמש – אבל זריזה וחכמה! 👶 היא עזרה לאמא שלה לטפל בתינוקות.",
+    "c": 0
+   },
+   {
+    "q": "פרעה קרא שוב למיילדות, ודרש מהן הסבר. מה הן ענו לו?",
+    "opts": [
+     "התינוקות נחבאים במערות",
+     "יולדות לבד, לפני שהמיילדת מגיעה",
+     "אף תינוק זכר לא נולד"
+    ],
+    "a": "הנשים העבריות יולדות לבד – עוד לפני שהמיילדת מגיעה",
+    "x": "\"<he>כִּי חָיוֹת הֵנָּה, בְּטֶרֶם תָּבוֹא אֲלֵהֶן הַמְיַלֶּדֶת וְיָלָדוּ</he>\". והאמת? הן לא רק לא המיתו – הן גם נתנו לתינוקות אוכל ושתייה! 💪",
+    "c": 1
+   },
+   {
+    "q": "איזה שכר נתן ה' למיילדות?",
+    "opts": [
+     "ארמון מזהב בארץ גושן",
+     "בתי כהונה, לוייה ומלכות",
+     "פטור מעבודת הלבנים"
+    ],
+    "a": "\"ויעש להם בתים\" – בתי כהונה ולוייה ובתי מלכות",
+    "x": "מיוכבד יצאו משה ואהרן – הכהונה והלוייה; וממרים יצא, לפי רש\"י, דוד המלך – המלכות. 👑",
+    "c": 1
+   },
+   {
+    "q": "בת כמה הייתה יוכבד, כשנולד לה משה?",
+    "opts": [
+     "130",
+     "90",
+     "40"
+    ],
+    "a": "בת 130 שנה",
+    "x": "נס גדול! 😮 ה' עשה לה נס, והיא ילדה בן – בגיל שבו כבר לא יולדים.",
+    "c": 0
+   },
+   {
+    "q": "כמה זמן הצליחה יוכבד להסתיר את משה בבית?",
+    "opts": [
+     "7",
+     "3",
+     "12"
+    ],
+    "a": "שלושה חודשים",
+    "x": "המצרים חישבו מתי האישה אמורה ללדת, ובאו לבדוק. משה נולד אחרי שישה חודשים בלבד – וכך הרוויחה שלושה חודשים. 🤫",
+    "c": 1
+   },
+   {
+    "q": "מה קרה בבית ברגע שנולד משה?",
+    "opts": [
+     "נשמע קול רעם גדול",
+     "פרח עץ בחצר הבית",
+     "הבית התמלא באור"
+    ],
+    "a": "כל הבית התמלא באור יקרות",
+    "x": "\"<he>וַתֵּרֶא אֹתוֹ כִּי טוֹב הוּא</he>\" – כולם ראו והבינו שזה ילד מיוחד מאוד. ✨",
+    "c": 2
+   },
+   {
+    "q": "למה קראה בת פרעה לתינוק \"משה\"?",
+    "opts": [
+     "כי מן המים משיתהו",
+     "על שם סבו מצד אביו",
+     "כי נולד בחודש אדר"
+    ],
+    "a": "\"כי מן המים משיתהו\" – הוצאתי אותו מן המים",
+    "x": "\"משיתהו\" – מלשון הוצאה ומשיכה. 🌊 ובמדרש הגדול: גם כי הוא עתיד למשות – להוציא – את ישראל ממצרים.",
+    "c": 0
+   },
+   {
+    "q": "משה יצא אל אחיו, וראה איש מצרי מכה איש עברי. מה עשה?",
+    "opts": [
+     "התלונן עליו לפני פרעה",
+     "העביר את העברי לעבודה קלה",
+     "הכה את המצרי וטמנו בחול"
+    ],
+    "a": "הכה את המצרי וטמן אותו בחול",
+    "x": "קודם בדק שאין איש בסביבה – וראה ברוח הקודש שמהמצרי הזה לא עתיד לצאת אף אחד שיתגייר. לפי המדרש, הרג אותו בשם המפורש.",
+    "c": 2
+   },
+   {
+    "q": "למחרת ראה משה שני עברים רבים זה עם זה. מי הם היו?",
+    "opts": [
+     "קרח ואון",
+     "דתן ואבירם",
+     "נדב ואביהוא"
+    ],
+    "a": "דתן ואבירם",
+    "x": "משה שאל את מי שהרים יד: \"<he>לָמָּה תַכֶּה רֵעֶךָ?</he>\" ✋ אפילו להרים יד על חבר – זה כבר נקרא רשע.",
+    "c": 1
+   },
+   {
+    "q": "משה ביקש מפרעה לתת לעבדים יום מנוחה אחד בשבוע. איזה יום בחר משה?",
+    "opts": [
+     "את היום הראשון",
+     "את יום השבת",
+     "את היום הרביעי"
+    ],
+    "a": "את יום השבת",
+    "x": "לכן אומרים בתפילת שחרית של שבת: \"<he>יִשְׂמַח מֹשֶׁה בְּמַתְּנַת חֶלְקוֹ</he>\" – כשה' ציווה על השבת, משה שמח שכיוון בדיוק ליום הזה! 🕯️",
+    "c": 1
+   },
+   {
+    "q": "לאיזו ארץ ברח משה מפני פרעה?",
+    "opts": [
+     "מדין",
+     "ארם נהרים",
+     "ארץ פלשתים"
+    ],
+    "a": "לארץ מדין",
+    "x": "\"<he>וַיִּבְרַח מֹשֶׁה מִפְּנֵי פַרְעֹה וַיֵּשֶׁב בְּאֶרֶץ מִדְיָן</he>\" – והתיישב ליד הבאר, כמו יעקב אבינו. 🏜️",
+    "c": 0
+   },
+   {
+    "q": "פרעה ציווה להרוג את משה בחרב – אבל זה לא הצליח. מה קרה לצוואר של משה?",
+    "opts": [
+     "נעשה קשה כמו שיש",
+     "החרב נשברה לשניים",
+     "התליין נרדם פתאום"
+    ],
+    "a": "הוא נעשה קשה כמו שיש",
+    "x": "הכו עשר פעמים בחרב חזקה – ולא קרה לו כלום! 🛡️ ואחר כך ה' עשה את עבדי פרעה עיוורים, חרשים ואילמים, ומשה ברח.",
+    "c": 0
+   },
+   {
+    "q": "הרועים גירשו את בנות יתרו מהבאר. למה דווקא אותן?",
+    "opts": [
+     "כי לא שילמו מס על הבאר",
+     "כי יתרו עזב את העבודה הזרה",
+     "כי היו נערות זרות מארץ אחרת"
+    ],
+    "a": "כי יתרו עזב את העבודה הזרה – ובני עירו החרימו אותו",
+    "x": "אפילו הרועים שלו עזבו אותו, ולכן בנותיו רעו לבד את הצאן. 🐑 משה ראה ברוח הקודש את הסיבה – וקם להושיע אותן.",
+    "c": 1
+   },
+   {
+    "q": "למה משה ביקש רשות מיתרו, לפני שחזר למצרים?",
+    "opts": [
+     "כי היה צריך כסף לדרך",
+     "כי רצה לקחת את הצאן איתו",
+     "כי נשבע לו שלא יעזוב בלי רשות"
+    ],
+    "a": "כי נשבע לו שלא יעזוב את מדין בלי רשותו",
+    "x": "גם כשה' עצמו שולח אותך – מקיימים את המילה שנתת! 🤝 ויתרו ענה: \"<he>לֵךְ לְשָׁלוֹם</he>\".",
+    "c": 2
+   },
+   {
+    "q": "איפה ילדו הנשים העבריות, כדי שהמצרים לא ייקחו את התינוקות?",
+    "opts": [
+     "בשדה, תחת עץ התפוח",
+     "במערות שבהרים",
+     "במחסני פיתום ורעמסס"
+    ],
+    "a": "בשדה, תחת עץ התפוח",
+    "x": "הן השאירו את התינוקות בשדה בביטחון בה' – וה' שלח מלאכים שטיפלו בהם. 🍎 וכשגדלו, כל ילד חזר בדיוק לבית של הוריו!",
+    "c": 0
+   },
+   {
+    "q": "כמה זמן ניסה ה' לשכנע את משה לקבל את השליחות?",
+    "opts": [
+     "יום אחד",
+     "שבוע שלם",
+     "ארבעים יום"
+    ],
+    "a": "שבוע שלם",
+    "x": "משה ניסה שוב ושוב להתחמק – מתוך ענווה גדולה. 🙏 הוא לא חשב שהוא ראוי.",
+    "c": 1
+   },
+   {
+    "q": "למה היה משה \"כבד פה\" – קשה לו לדבר?",
+    "opts": [
+     "חלה במחלה קשה כשהיה תינוק",
+     "נבהל מאריה כשרעה צאן",
+     "הכניס גחלת לפיו בארמון פרעה"
+    ],
+    "a": "כשהיה ילד בארמון פרעה, הכניס גחלת בוערת לפיו",
+    "x": "יועצי פרעה בדקו אותו: זהב או גחלים? מלאך הסיט את ידו לגחלים – וכך ניצל, אבל נכווה בפיו. 🔥",
+    "c": 2
+   },
+   {
+    "q": "התורה כבר מנתה את יורדי מצרים בפרשת ויגש – ובפרשת שמות היא מונה אותם שוב. למה, לפי רש\"י?",
+    "opts": [
+     "כי שינו את שמותיהם במצרים",
+     "כדי לדעת מי יקבל נחלה בארץ",
+     "להראות חיבתם – כמו הכוכבים"
+    ],
+    "a": "כדי להראות כמה הם חביבים – כמו הכוכבים, שה' מונה וקורא להם בשמותיהם",
+    "x": "בכל ערב ה' מוציא את הכוכבים וסופר אותם, ובבוקר שוב. ⭐ כך ישראל: מנה אותם בחייהם, וגם אחרי מותם. 💡 כל אחד מאיתנו חשוב לה' – בשמו!",
+    "c": 2
+   },
+   {
+    "q": "\"הבה נתחכמה לו\" – לפי רש\"י, איך חשב פרעה להתחכם נגד הקב\"ה?",
+    "opts": [
+     "במים – כי ה' נשבע לא להביא מבול",
+     "באש – כי היאור יגן על מצרים",
+     "ברעב – כי יוסף כבר אינו בחיים"
+    ],
+    "a": "להרוג אותם במים – כי ה' נשבע שלא יביא עוד מבול",
+    "x": "פרעה חשב: ה' מעניש מידה כנגד מידה, ובמים הוא לא יוכל להעניש אותי. אבל לא ידע שה' נשבע רק על כל העולם! 🌊 ובסוף – המצרים טבעו בים סוף.",
+    "c": 0
+   },
+   {
+    "q": "\"ויעבידו מצרים את בני ישראל בפרך\" – לפי המדרש, מה הפירוש של \"בפרך\"?",
+    "opts": [
+     "בפה רך – ואחר כך עבודה שוברת",
+     "עבודה רק בשעות הלילה",
+     "עבודה בלי מנוחה בחגים"
+    ],
+    "a": "\"בפה רך\" – בהתחלה שכנעו אותם במילים נעימות, ואחר כך העבידו אותם בעבודה שוברת",
+    "x": "בהתחלה הבטיחו שכר – מטבע כסף על כל לבנה – וכולם מיהרו לעבוד. אחר כך דרשו את אותה כמות בכל יום, בלי שכר. 🧱 💡 כך היצר הרע: מתחיל במילים מתוקות – ונגמר בשעבוד. כדאי לזהות אותו מההתחלה!",
+    "c": 0
+   },
+   {
+    "q": "פרעה התייעץ עם שלושה יועצים: בלעם, איוב ויתרו. מי מהם ברח כדי לא להסכים לעצה הרעה – ומה זכה?",
+    "opts": [
+     "איוב – זכה לעושר כפול",
+     "בלעם – זכה לראות את המלאך",
+     "יתרו – זכה להיות חותן משה"
+    ],
+    "a": "יתרו – זכה להתגייר ולהיות חותנו של משה רבנו",
+    "x": "בלעם שייעץ רעה – נהרג בחרב; איוב ששתק – נידון ביסורים; ויתרו שברח – זכה. ⚖️ 💡 לפעמים לשתוק זה כמו להסכים. צריך אומץ לא להיות שותף לדבר רע!",
+    "c": 2
+   },
+   {
+    "q": "עמרם, גדול הדור, גירש את אשתו – וכל ישראל עשו כמותו. מה אמרה לו מרים בתו?",
+    "opts": [
+     "אם תגרש את אמא, אלך גם אני",
+     "חכה עד שפרעה ימות",
+     "גזרתך קשה משל פרעה – גם על הבנות"
+    ],
+    "a": "\"גזרתך קשה משל פרעה – פרעה גזר רק על הזכרים, ואתה גם על הבנות\"",
+    "x": "מרים הייתה נביאה כבר מגיל קטן, וידעה שמהוריה ייוולד מושיע ישראל. עמרם שמע לה – וכל ישראל אחריו. 💡 גם ילדה קטנה יכולה לשנות את כל הדור – כשהיא אומרת את האמת באומץ!",
+    "c": 2
+   },
+   {
+    "q": "יוכבד ציפתה את התיבה מבחוץ בזפת, ומבפנים – בטיט. למה לא בזפת גם מבפנים?",
+    "opts": [
+     "שהתיבה תצוף מהר יותר",
+     "שלא יריח ריח רע של זפת",
+     "שהמצרים לא יזהו אותה"
+    ],
+    "a": "כדי שלתינוק לא יהיה ריח רע של זפת",
+    "x": "מבחוץ – שהמים לא ייכנסו; מבפנים – שהבן הצדיק לא יסבול מהריח. 💛 גם ברגע הכי מפחיד, אמא חשבה על כל פרט קטן בשביל הבן שלה.",
+    "c": 1
+   },
+   {
+    "q": "משה התינוק סירב לינוק מנשים מצריות. למה, לפי רש\"י?",
+    "opts": [
+     "כי היה חולה וחלש מאוד",
+     "כי לא אהב את קולן הזר",
+     "פה שעתיד לדבר עם השכינה"
+    ],
+    "a": "כי פה קדוש, שעתיד לדבר עם השכינה, לא יינק מחלב טמא",
+    "x": "ובסוף הוא חזר לאמא שלו – ובת פרעה עוד שילמה לה שכר! 🍼 💡 מה שנכנס לפה ולגוף של ילד – משפיע עליו. משה נשמר טהור מההתחלה.",
+    "c": 2
+   },
+   {
+    "q": "ה' נגלה למשה דווקא מתוך סנה – שיח קוצני ונמוך. למה, לפי רש\"י?",
+    "opts": [
+     "כי לא היה עץ אחר במדבר",
+     "כדי לבחון אם משה יפחד מאש",
+     "גם ה' מצטער בצער ישראל"
+    ],
+    "a": "כדי להראות שגם ה' מצטער בצער ישראל – \"עמו אנכי בצרה\"",
+    "x": "ה' לא נגלה מתוך עץ גבוה ויפה, אלא מתוך קוצים – כמו הצרה של ישראל. 🌿🔥 והמדרש מוסיף: כמו שהסנה בוער ואינו כלה – כך המצרים לא יוכלו לכלות את ישראל.",
+    "c": 2
+   },
+   {
+    "q": "ידו של משה נעשתה פתאום מצורעת, לבנה כשלג. לפי רש\"י, על מה רמז לו ה' בכך?",
+    "opts": [
+     "שדיבר לשון הרע על ישראל",
+     "שלא התפלל על אחיו במצרים",
+     "שפחד מפרעה יותר מדי"
+    ],
+    "a": "שדיבר לשון הרע על ישראל, כשאמר \"והן לא יאמינו לי\"",
+    "x": "מי שמדבר לשון הרע – נענש בצרעת. ✋ \"הם מאמינים בני מאמינים!\" אמר ה'. 💡 גם כשאנחנו בטוחים שאנחנו צודקים – אסור לחשוד באחרים בלי סיבה.",
+    "c": 0
+   },
+   {
+    "q": "האות השלישי: מים מהיאור יהפכו לדם – אבל רק כשיגעו ביבשה. למה דווקא אז?",
+    "opts": [
+     "כי האדמה של מצרים הייתה קדושה",
+     "כדי שהמים יספיקו להתקרר",
+     "שלא יחשבו שצבע את המים בכלי"
+    ],
+    "a": "כדי שאיש לא יחשוב שמשה החזיק צבע אדום בכלי וצבע את המים",
+    "x": "אם המים היו הופכים לדם כבר בתוך הכלי – היו אומרים \"קסם, צבע\". אבל כשהם נשפכים צלולים ורק על האדמה הופכים לדם – כולם מבינים שזה נס! 🩸",
+    "c": 2
+   },
+   {
+    "q": "יום אחד ברח גדי מהעדר של משה. משה רץ אחריו, מצא אותו שותה מים – והרכיב אותו על כתפיו. מה אמר לו אז הקב\"ה?",
+    "opts": [
+     "מעכשיו תהיה רועה של מלכים",
+     "בזכותך העדר יגדל פי שניים",
+     "אתה תרעה את צאני, ישראל"
+    ],
+    "a": "\"יש לך רחמים לרעות צאן של בשר ודם כך – חייך, אתה תרעה את צאני, ישראל\"",
+    "x": "משה אמר לגדי: \"לא ידעתי שאתה צמא… בוודאי התעייפת.\" 🐐 💡 ה' לא בחר את משה בגלל כוח או עושר – אלא בגלל הלב הרחום. מי שדואג לגדי קטן – ידע לדאוג לעם שלם!",
+    "c": 2
+   },
+   {
+    "q": "משה חשש שאהרן אחיו הגדול ייפגע, כשיראה את אחיו הקטן עולה לגדולה. מה אמר לו ה' – ועל מה זכה אהרן?",
+    "opts": [
+     "ייעלב – ולכן ישמש רק כמתורגמן",
+     "ישמח בלבו – וזכה לחושן על הלב",
+     "יקנא – אך ימחל אחרי המכות"
+    ],
+    "a": "אהרן ישמח בכל לבו – ובזכות השמחה האמיתית זכה לחושן המונח על הלב",
+    "x": "\"<he>וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ</he>\" – לא רק בפנים מחייכות, אלא באמת, בלב. 💎 💡 הלב ששמח בהצלחת האח – זכה לענוד את שמות כל השבטים בבית המקדש!",
+    "c": 1
+   },
+   {
+    "q": "הגברים עבדו קשה בשדות ולא יכלו לחזור הביתה. הנשים הביאו להם דגים ומים חמים, ושימחו אותם. לפי חז\"ל, מה היה בזכותן?",
+    "opts": [
+     "בזכותן נגאלו ישראל ממצרים",
+     "בזכותן נפסקה גזרת הלבנים",
+     "בזכותן פרעה נעשה מצורע"
+    ],
+    "a": "בזכות הנשים הצדקניות נגאלו ישראל ממצרים",
+    "x": "ה' הכין להן דגים בתוך הכד כששאבו מים מהבאר. 🐟 💡 הנשים לא התייאשו – הן החזיקו את התקווה ואת הבית. ובזכות השמחה והאמונה שלהן הגיעה הגאולה!",
+    "c": 0
+   },
+   {
+    "q": "ישראל היו שנים רבות במצרים – אבל לא שינו שלושה דברים, ובזכותם נגאלו. מה הם?",
+    "opts": [
+     "שבת, מילה ותפילין",
+     "שמות, לשון ולבוש",
+     "שירה, תפילה וצדקה"
+    ],
+    "a": "את השמות העבריים, את לשון הקודש ואת הלבוש",
+    "x": "הם לא קראו לילדים בשמות מצריים, לא דיברו בשפת מצרים ולא התלבשו כמו הגויים. 🧥 💡 גם כשמסביב כולם אחרים – יהודי יודע מי הוא ומאיפה בא!",
+    "c": 1
+   },
+   {
+    "q": "לפי הגמרא, למה ירדה בת פרעה לרחוץ ביאור?",
+    "opts": [
+     "להיטהר מגילולי בית אביה ולהתגייר",
+     "לחפש תינוקות שהוסתרו בקנים",
+     "להתפלל לאליל היאור על המלך"
+    ],
+    "a": "כדי להיטהר מגילולי בית אביה – היא עזבה את העבודה הזרה ובאה להתגייר",
+    "x": "בדיוק ברגע שבחרה באמת – היא מצאה את מושיע ישראל! 👸 ורש\"י אומר שראתה עם התינוק את השכינה. 💡 מי שמחפש את ה' באמת – ה' שולח לו את השליחות הגדולה של חייו.",
+    "c": 0
+   },
+   {
+    "q": "מרים עמדה מרחוק, וחיכתה לראות מה יקרה לאחיה התינוק. מה קיבלה בשכר, לפי הגמרא?",
+    "opts": [
+     "זכתה לשיר ראשונה בים",
+     "כל ישראל חיכו לה שבעה ימים",
+     "זכתה לבאר מים במדבר"
+    ],
+    "a": "כשנצטרעה במדבר – כל ישראל חיכו לה שבעה ימים",
+    "x": "\"<he>בְּמִדָּה שֶׁאָדָם מוֹדֵד – מוֹדְדִין לוֹ</he>\". והיא חיכתה רק שעה קצרה – וקיבלה שבעה ימים! ⏳ 💡 ה' משלם יותר ממה שעשינו. כל רגע של דאגה לאחר – נשמר בשמיים.",
+    "c": 1
+   },
+   {
+    "q": "בדרך למצרים, מלאך רצה לפגוע במשה, כי עוד לא מל את בנו. משה דחה את המילה מחשש לחיי התינוק – אז למה נענש, לפי רש\"י?",
+    "opts": [
+     "התעסק קודם בלינה – ולא במילה",
+     "יצא לדרך בלי לשאול את ה'",
+     "לקח איתו את אשתו בניגוד לרצון ה'"
+    ],
+    "a": "כי כשהגיעו למלון, התעסק קודם בסידור הלינה – ולא במצוות המילה",
+    "x": "היה לו סיבה טובה לא לצאת לדרך מיד אחרי המילה – אבל כשעצרו, המצווה הייתה צריכה לבוא ראשונה. ⏰ 💡 \"<he>זְרִיזִין מַקְדִּימִין לְמִצְוֹת</he>\" – כשאפשר לעשות מצווה, לא מחכים!",
+    "c": 0
+   },
+   {
+    "q": "\"ויקם מלך חדש... אשר לא ידע את יוסף\" – לפי רש\"י הוא עשה את עצמו כאילו לא מכיר את יוסף. המדרש אומר שזה הוביל אותו למשהו חמור יותר. למה?",
+    "opts": [
+     "היום לא ידע את יוסף – מחר את ה'",
+     "היום שכח את יוסף – מחר את אבותיו",
+     "היום לא כיבד את יוסף – מחר את חכמיו"
+    ],
+    "a": "היום אמר \"לא ידע את יוסף\" – ומחר אמר \"לא ידעתי את ה'\"",
+    "x": "יוסף הציל את מצרים מרעב ועשה אותה לעשירה בעולם – ופרעה העמיד פנים שאינו זוכר. 😔 💡 מי שלא מכיר טובה לבני אדם – בסוף לא יכיר טובה גם לה'. הכרת הטוב מתחילה ב\"תודה\" קטנה!",
+    "c": 0
+   },
+   {
+    "q": "משה אמר לזקני ישראל שתי מילים: \"פקד פקדתי\" – ומיד האמינו לו. למה דווקא המילים האלה?",
+    "opts": [
+     "כך פתח תמיד כל נביא",
+     "סימן שמסר יוסף לגואל האמיתי",
+     "אלה המילים שכתובות על המטה"
+    ],
+    "a": "זה הסימן שמסר יוסף לפני מותו (שקיבל מיעקב): הגואל האמיתי יאמר \"פקד פקדתי\"",
+    "x": "יוסף אמר: \"<he>וֵאלֹהִים פָּקֹד יִפְקֹד אֶתְכֶם</he>\". כשהזקנים שמעו את המילים מפי משה – ידעו שהגאולה כאן! 🔑 💡 מסורת מאבות לבנים היא כמו מפתח: היא שומרת על האמונה גם בשנים הכי קשות.",
+    "c": 1
+   },
+   {
+    "q": "🌟 שאלת הזהב: לפי המדרש, ה' ראה משהו שבני ישראל עשו בזמן עבודת הלבנים – ואמר: \"ראויים אלו לרחם עליהם ולגאלם\". מה הם עשו?",
+    "opts": [
+     "מי שסיים קודם – עזר לחברו",
+     "שרו יחד שירי תקווה בעבודה",
+     "התפללו יחד שלוש פעמים ביום"
+    ],
+    "a": "מי שסיים את מכסת הלבנים לפני חברו – בא ועזר לו לסיים",
+    "x": "גם כשהיו עייפים, מוכים ומשועבדים – הם ריחמו זה על זה. 🤝 💡 כשאנחנו מרחמים זה על זה, ה' מרחם עלינו. זה הסוד של הגאולה – אז, וגם היום!",
+    "c": 0
+   }
+  ]
+ },
+ "fr": {
+  "parasha": "Chemot",
+  "kicker": "Quiz pour la table du Chabbat",
+  "title": "Du panier <em>au buisson</em> !",
+  "emoji": "🧺 🌊 👸 🔥 🌿 🐑 🐍 ⛰️ 🧱 ✨",
+  "sub": "50 questions · 5 niveaux · de 5 à 10 ans – et toute la famille",
+  "how": [
+   "Papa ou maman lit la question, et les enfants répondent chacun à leur tour – du plus petit au plus grand.",
+   "À chaque niveau, les questions sont un peu plus difficiles. Chaque niveau rapporte plus de points !",
+   "Les petits peuvent aussi essayer les questions des grands – et on peut leur donner un indice 😉",
+   "À la fin, on compte les points – et le champion choisit qui reçoit le dessert en premier ! 🍮"
+  ],
+  "levels": [
+   {
+    "name": "Bourgeons",
+    "age": "Les tout-petits (5–6 ans) · 1 point par réponse"
+   },
+   {
+    "name": "Jeunes chercheurs",
+    "age": "6–7 ans · 2 points par réponse"
+   },
+   {
+    "name": "Détectives de la paracha",
+    "age": "7–8 ans · 3 points par réponse"
+   },
+   {
+    "name": "Les sages de la table",
+    "age": "8–9 ans · 4 points par réponse"
+   },
+   {
+    "name": "Champions de la paracha",
+    "age": "9–10 ans · 5 points par réponse"
+   }
+  ],
+  "bye": "Chabbat Chalom OuMévorakh ! 🕯️🕯️",
+  "questions": [
+   {
+    "q": "La paracha Chemot ouvre un nouveau livre de la Torah. Lequel, dans l'ordre ?",
+    "opts": [
+     "Le troisième",
+     "Le quatrième",
+     "Le deuxième"
+    ],
+    "a": "Le deuxième des cinq livres de la Torah",
+    "x": "Après Béréchit vient le livre de Chemot – le livre de l'exil en Égypte et de la délivrance. 📜 Le Ramban écrit : il ne se termine que lorsque la Présence divine réside dans le Michkan.",
+    "c": 2
+   },
+   {
+    "q": "Combien de personnes de la maison de Yaakov sont descendues en Égypte ?",
+    "opts": [
+     "70",
+     "66",
+     "12"
+    ],
+    "a": "Soixante-dix personnes",
+    "x": "« <he>וַיְהִי כָּל נֶפֶשׁ יֹצְאֵי יֶרֶךְ יַעֲקֹב שִׁבְעִים נָפֶשׁ</he> » – y compris Yossef et ses fils, qui étaient déjà en Égypte.",
+    "c": 0
+   },
+   {
+    "q": "Avec quelle plante Yokhéved a-t-elle fabriqué le petit panier de Moché ?",
+    "opts": [
+     "Du bois de cèdre",
+     "Des branches de palmier",
+     "Du jonc (gomé)"
+    ],
+    "a": "Du jonc (gomé) – une plante souple qui pousse dans l'eau",
+    "x": "« <he>וַתִּקַּח לוֹ תֵּבַת גֹּמֶא</he> » – un matériau souple et bon marché, mais malin : il ne se casse pas même quand l'eau coule fort. 🧺",
+    "c": 2
+   },
+   {
+    "q": "Comment s'appelait la fille de Pharaon qui a trouvé Moché dans le Nil ?",
+    "opts": [
+     "Bitya",
+     "Osnat",
+     "Timna"
+    ],
+    "a": "Bitya",
+    "x": "Elle a vu un bébé pleurer dans un panier entre les roseaux – et en a eu pitié. 👸 Le Midrach dit : comme elle l'a élevé comme son fils, elle a reçu un nom spécial : « Bat-Ya », la fille de Hachem.",
+    "c": 0
+   },
+   {
+    "q": "Près de quelle montagne Hachem s'est-il révélé à Moché pour la première fois ?",
+    "opts": [
+     "Le mont Moriya",
+     "Le mont Nevo",
+     "Le mont 'Horev – le Sinaï"
+    ],
+    "a": "Le mont 'Horev – c'est le mont Sinaï",
+    "x": "« <he>וַיָּבֹא אֶל הַר הָאֱלֹהִים חֹרֵבָה</he> » – et c'est justement sur cette montagne que Hachem donnera la Torah ! ⛰️",
+    "c": 2
+   },
+   {
+    "q": "Qu'est-ce que Hachem a demandé à Moché d'enlever, car l'endroit où il se tenait était saint ?",
+    "opts": [
+     "Son bâton",
+     "Ses chaussures",
+     "Son manteau"
+    ],
+    "a": "Ses chaussures",
+    "x": "« <he>שַׁל נְעָלֶיךָ מֵעַל רַגְלֶיךָ, כִּי הַמָּקוֹם אֲשֶׁר אַתָּה עוֹמֵד עָלָיו אַדְמַת קֹדֶשׁ הוּא</he> ». 👟",
+    "c": 1
+   },
+   {
+    "q": "Moché a jeté son bâton à terre. En quoi s'est-il transformé ?",
+    "opts": [
+     "En arbre en fleurs",
+     "En serpent",
+     "En flamme de feu"
+    ],
+    "a": "En serpent",
+    "x": "Moché s'est enfui de peur ! 🐍 Et quand il l'a attrapé par la queue – il est redevenu un bâton.",
+    "c": 1
+   },
+   {
+    "q": "Sur quel animal Moché a-t-il fait monter sa femme et ses fils, en retournant en Égypte ?",
+    "opts": [
+     "Sur un chameau",
+     "Sur un cheval",
+     "Sur un âne"
+    ],
+    "a": "Sur un âne",
+    "x": "Selon le Midrach, c'est le même âne qu'Avraham a monté pour la Akéda – et sur lui viendra le Machia'h ! 🫏",
+    "c": 2
+   },
+   {
+    "q": "Comment s'appelait la femme de Moché Rabbénou ?",
+    "opts": [
+     "Tsipora",
+     "Élichéva",
+     "Chifra"
+    ],
+    "a": "Tsipora",
+    "x": "Yitro a donné sa fille Tsipora pour épouse à Moché. 💍 Le Midrach dit : elle a purifié la maison de l'idolâtrie – comme un oiseau (tsipor).",
+    "c": 0
+   },
+   {
+    "q": "Comment Moché a-t-il appelé son premier fils ?",
+    "opts": [
+     "Élazar",
+     "Guerchom",
+     "Nadav"
+    ],
+    "a": "Guerchom",
+    "x": "« <he>כִּי אָמַר: גֵּר הָיִיתִי בְּאֶרֶץ נָכְרִיָּה</he> » – Moché voulait se souvenir toujours de la bonté de Hachem envers lui, quand il était étranger dans un pays qui n'était pas le sien.",
+    "c": 1
+   },
+   {
+    "q": "De quoi Pharaon avait-il peur, en voyant les Bné Israël se multiplier énormément ?",
+    "opts": [
+     "Qu'ils prennent les trésors d'or",
+     "Qu'ils quittent l'Égypte sans permission",
+     "Qu'ils rejoignent les ennemis en guerre"
+    ],
+    "a": "Qu'en cas de guerre – ils rejoignent les ennemis de l'Égypte",
+    "x": "« <he>וְנוֹסַף גַּם הוּא עַל שֹׂנְאֵינוּ וְנִלְחַם בָּנוּ</he> » – et le Baal HaTourim explique : les ennemis, ce sont les rois de Canaan.",
+    "c": 2
+   },
+   {
+    "q": "Quelles villes les Bné Israël ont-ils construites pour Pharaon ?",
+    "opts": [
+     "Nof et Ta'hpan'hès",
+     "Pitom et Ramssès",
+     "Tsoan et Ôn"
+    ],
+    "a": "Pitom et Ramssès",
+    "x": "« <he>וַיִּבֶן עָרֵי מִסְכְּנוֹת לְפַרְעֹה, אֶת פִּתֹם וְאֶת רַעַמְסֵס</he> » – des villes-entrepôts pour l'argent et l'or du royaume d'Égypte. 🧱",
+    "c": 1
+   },
+   {
+    "q": "Pharaon a convoqué les sages-femmes hébreues. Que leur a-t-il ordonné ?",
+    "opts": [
+     "Noter les noms de tous les bébés",
+     "Faire mourir en secret chaque garçon",
+     "Amener les bébés au palais"
+    ],
+    "a": "De faire mourir en secret chaque garçon nouveau-né – et de laisser vivre les filles",
+    "x": "Il voulait que ce soit fait discrètement, avant même que la maman sache qu'elle avait eu un fils. 😠 Mais les sages-femmes avaient d'autres plans…",
+    "c": 1
+   },
+   {
+    "q": "Myriam, la sœur de Moché, était aussi appelée « Poua ». Pourquoi ?",
+    "opts": [
+     "Elle parlait et faisait des bruits au bébé",
+     "Elle soignait les bébés avec des herbes",
+     "Elle chantait dans un temple égyptien"
+    ],
+    "a": "Car elle parlait au bébé et lui faisait des petits bruits, pour le calmer",
+    "x": "Myriam n'avait que cinq ans – mais elle était vive et sage ! 👶 Elle aidait sa maman à s'occuper des bébés.",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a de nouveau convoqué les sages-femmes et exigé une explication. Que lui ont-elles répondu ?",
+    "opts": [
+     "Les bébés sont cachés dans des grottes",
+     "Elles accouchent seules, avant la sage-femme",
+     "Aucun garçon n'est né"
+    ],
+    "a": "Les femmes hébreues accouchent seules – avant même que la sage-femme n'arrive",
+    "x": "« <he>כִּי חָיוֹת הֵנָּה, בְּטֶרֶם תָּבוֹא אֲלֵהֶן הַמְיַלֶּדֶת וְיָלָדוּ</he> ». Et la vérité ? Non seulement elles ne les ont pas tués – mais elles leur ont donné à manger et à boire ! 💪",
+    "c": 1
+   },
+   {
+    "q": "Quelle récompense Hachem a-t-il donnée aux sages-femmes ?",
+    "opts": [
+     "Un palais d'or au pays de Gochen",
+     "Des maisons de Kehouna, Léviim et royauté",
+     "Une exemption du travail des briques"
+    ],
+    "a": "« Il leur fit des maisons » – des maisons de Kehouna, de Léviim et de royauté",
+    "x": "De Yokhéved sont sortis Moché et Aharon – la Kehouna et les Léviim ; et de Myriam est sorti, selon Rachi, le roi David – la royauté. 👑",
+    "c": 1
+   },
+   {
+    "q": "Quel âge avait Yokhéved quand Moché est né ?",
+    "opts": [
+     "130",
+     "90",
+     "40"
+    ],
+    "a": "130 ans",
+    "x": "Un grand miracle ! 😮 Hachem lui a fait un miracle, et elle a eu un fils – à un âge où l'on n'a plus d'enfants.",
+    "c": 0
+   },
+   {
+    "q": "Combien de temps Yokhéved a-t-elle réussi à cacher Moché à la maison ?",
+    "opts": [
+     "7",
+     "3",
+     "12"
+    ],
+    "a": "Trois mois",
+    "x": "Les Égyptiens calculaient quand la femme devait accoucher, et venaient vérifier. Moché est né après six mois seulement – et elle a ainsi gagné trois mois. 🤫",
+    "c": 1
+   },
+   {
+    "q": "Que s'est-il passé dans la maison au moment où Moché est né ?",
+    "opts": [
+     "On a entendu un grand coup de tonnerre",
+     "Un arbre a fleuri dans la cour",
+     "La maison s'est remplie de lumière"
+    ],
+    "a": "Toute la maison s'est remplie d'une lumière précieuse",
+    "x": "« <he>וַתֵּרֶא אֹתוֹ כִּי טוֹב הוּא</he> » – tous ont vu et compris que c'était un enfant très spécial. ✨",
+    "c": 2
+   },
+   {
+    "q": "Pourquoi la fille de Pharaon a-t-elle appelé le bébé « Moché » ?",
+    "opts": [
+     "Car je l'ai retiré des eaux",
+     "En l'honneur de son grand-père paternel",
+     "Car il est né au mois d'Adar"
+    ],
+    "a": "« Car je l'ai retiré des eaux »",
+    "x": "« Mechitihou » – de la racine « retirer, tirer ». 🌊 Et dans le Midrach HaGadol : aussi parce qu'il allait « tirer » Israël hors d'Égypte.",
+    "c": 0
+   },
+   {
+    "q": "Moché est sorti vers ses frères et a vu un Égyptien frapper un Hébreu. Qu'a-t-il fait ?",
+    "opts": [
+     "Il s'est plaint de lui à Pharaon",
+     "Il a mis l'Hébreu à un travail facile",
+     "Il a frappé l'Égyptien et l'a enfoui"
+    ],
+    "a": "Il a frappé l'Égyptien et l'a enfoui dans le sable",
+    "x": "Il a d'abord vérifié qu'il n'y avait personne – et a vu par inspiration divine qu'aucun descendant de cet Égyptien ne se convertirait jamais. Selon le Midrach, il l'a tué par le Nom divin.",
+    "c": 2
+   },
+   {
+    "q": "Le lendemain, Moché a vu deux Hébreux se disputer. Qui étaient-ils ?",
+    "opts": [
+     "Kora'h et Ôn",
+     "Datan et Aviram",
+     "Nadav et Avihou"
+    ],
+    "a": "Datan et Aviram",
+    "x": "Moché a demandé à celui qui levait la main : « <he>לָמָּה תַכֶּה רֵעֶךָ?</he> » ✋ Même lever la main sur son prochain – c'est déjà être appelé méchant.",
+    "c": 1
+   },
+   {
+    "q": "Moché a demandé à Pharaon d'accorder aux esclaves un jour de repos par semaine. Quel jour Moché a-t-il choisi ?",
+    "opts": [
+     "Le premier jour",
+     "Le Chabbat",
+     "Le quatrième jour"
+    ],
+    "a": "Le jour du Chabbat",
+    "x": "C'est pourquoi on dit dans la prière du matin de Chabbat : « <he>יִשְׂמַח מֹשֶׁה בְּמַתְּנַת חֶלְקוֹ</he> » – quand Hachem a ordonné le Chabbat, Moché s'est réjoui d'avoir visé justement ce jour ! 🕯️",
+    "c": 1
+   },
+   {
+    "q": "Dans quel pays Moché s'est-il enfui pour échapper à Pharaon ?",
+    "opts": [
+     "Midyan",
+     "Aram Naharayim",
+     "Le pays des Philistins"
+    ],
+    "a": "Au pays de Midyan",
+    "x": "« <he>וַיִּבְרַח מֹשֶׁה מִפְּנֵי פַרְעֹה וַיֵּשֶׁב בְּאֶרֶץ מִדְיָן</he> » – et il s'est installé près du puits, comme Yaakov Avinou. 🏜️",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a ordonné de tuer Moché par l'épée – mais sans succès. Qu'est-il arrivé au cou de Moché ?",
+    "opts": [
+     "Il est devenu dur comme du marbre",
+     "L'épée s'est cassée en deux",
+     "Le bourreau s'est soudain endormi"
+    ],
+    "a": "Il est devenu dur comme du marbre",
+    "x": "On l'a frappé dix fois avec une épée puissante – et il ne lui est rien arrivé ! 🛡️ Puis Hachem a rendu les serviteurs de Pharaon aveugles, sourds et muets, et Moché s'est enfui.",
+    "c": 0
+   },
+   {
+    "q": "Les bergers ont chassé les filles de Yitro du puits. Pourquoi justement elles ?",
+    "opts": [
+     "Car elles ne payaient pas la taxe du puits",
+     "Car Yitro avait abandonné l'idolâtrie",
+     "Car c'étaient des filles d'un autre pays"
+    ],
+    "a": "Car Yitro avait abandonné l'idolâtrie – et les gens de sa ville l'avaient mis à l'écart",
+    "x": "Même ses bergers l'avaient quitté, et ses filles faisaient paître le troupeau seules. 🐑 Moché a vu la raison par inspiration divine – et s'est levé pour les sauver.",
+    "c": 1
+   },
+   {
+    "q": "Pourquoi Moché a-t-il demandé la permission à Yitro avant de retourner en Égypte ?",
+    "opts": [
+     "Il avait besoin d'argent pour la route",
+     "Il voulait emmener le troupeau",
+     "Il avait juré de ne pas partir sans permission"
+    ],
+    "a": "Car il lui avait juré de ne pas quitter Midyan sans sa permission",
+    "x": "Même quand c'est Hachem Lui-même qui t'envoie – on tient la parole donnée ! 🤝 Et Yitro a répondu : « <he>לֵךְ לְשָׁלוֹם</he> ».",
+    "c": 2
+   },
+   {
+    "q": "Où les femmes hébreues accouchaient-elles, pour que les Égyptiens ne prennent pas les bébés ?",
+    "opts": [
+     "Dans les champs, sous le pommier",
+     "Dans les grottes des montagnes",
+     "Dans les entrepôts de Pitom et Ramssès"
+    ],
+    "a": "Dans les champs, sous le pommier",
+    "x": "Elles laissaient les bébés dans les champs avec confiance en Hachem – et Hachem envoyait des anges pour s'occuper d'eux. 🍎 Et une fois grands, chaque enfant revenait exactement chez ses parents !",
+    "c": 0
+   },
+   {
+    "q": "Combien de temps Hachem a-t-il essayé de convaincre Moché d'accepter la mission ?",
+    "opts": [
+     "Un seul jour",
+     "Une semaine entière",
+     "Quarante jours"
+    ],
+    "a": "Une semaine entière",
+    "x": "Moché a essayé encore et encore de se dérober – par grande humilité. 🙏 Il ne pensait pas en être digne.",
+    "c": 1
+   },
+   {
+    "q": "Pourquoi Moché avait-il « la bouche lourde » – du mal à parler ?",
+    "opts": [
+     "Il a été très malade bébé",
+     "Il a eu peur d'un lion en gardant le troupeau",
+     "Il a mis un charbon dans sa bouche au palais"
+    ],
+    "a": "Enfant, au palais de Pharaon, il a mis un charbon ardent dans sa bouche",
+    "x": "Les conseillers de Pharaon l'ont testé : or ou charbons ? Un ange a dévié sa main vers les charbons – il a été sauvé, mais s'est brûlé la bouche. 🔥",
+    "c": 2
+   },
+   {
+    "q": "La Torah avait déjà compté ceux qui sont descendus en Égypte dans Vayigach – et dans Chemot elle les compte de nouveau. Pourquoi, selon Rachi ?",
+    "opts": [
+     "Car ils avaient changé de nom en Égypte",
+     "Pour savoir qui hériterait en Erets Israël",
+     "Pour montrer leur affection – comme les étoiles"
+    ],
+    "a": "Pour montrer combien ils sont chers – comme les étoiles, que Hachem compte et appelle par leur nom",
+    "x": "Chaque soir Hachem sort les étoiles et les compte, et le matin encore. ⭐ Ainsi Israël : Il les a comptés de leur vivant, et aussi après leur mort. 💡 Chacun de nous compte pour Hachem – par son nom !",
+    "c": 2
+   },
+   {
+    "q": "« Usons de ruse envers lui » – selon Rachi, comment Pharaon pensait-il ruser contre Hachem ?",
+    "opts": [
+     "Par l'eau – Hachem a juré : plus de déluge",
+     "Par le feu – le Nil protégerait l'Égypte",
+     "Par la faim – Yossef n'était plus en vie"
+    ],
+    "a": "Les tuer par l'eau – car Hachem avait juré de ne plus amener de déluge",
+    "x": "Pharaon pensait : Hachem punit mesure pour mesure, et par l'eau Il ne pourra pas me punir. Mais il ignorait que le serment ne concernait que le monde entier ! 🌊 Et à la fin – les Égyptiens se sont noyés dans la mer Rouge.",
+    "c": 0
+   },
+   {
+    "q": "« Les Égyptiens asservirent les Bné Israël avec dureté (befarekh) » – selon le Midrach, que signifie « befarekh » ?",
+    "opts": [
+     "D'une bouche douce – puis un travail écrasant",
+     "Un travail seulement la nuit",
+     "Un travail sans repos les jours de fête"
+    ],
+    "a": "« Bé-pé rakh » – d'une bouche douce : au début ils les ont convaincus par de belles paroles, puis les ont asservis par un travail écrasant",
+    "x": "Au début ils promettaient un salaire – une pièce d'argent par brique – et tous se pressaient de travailler. Ensuite ils ont exigé la même quantité chaque jour, sans salaire. 🧱 💡 Ainsi agit le yétser hara : il commence par des mots doux – et finit par l'esclavage. Mieux vaut le repérer dès le début !",
+    "c": 0
+   },
+   {
+    "q": "Pharaon a consulté trois conseillers : Bil'am, Iyov et Yitro. Lequel s'est enfui pour ne pas approuver le mauvais conseil – et qu'a-t-il mérité ?",
+    "opts": [
+     "Iyov – une richesse doublée",
+     "Bil'am – voir l'ange",
+     "Yitro – devenir le beau-père de Moché"
+    ],
+    "a": "Yitro – il a mérité de se convertir et de devenir le beau-père de Moché Rabbénou",
+    "x": "Bil'am qui a conseillé le mal – a été tué par l'épée ; Iyov qui s'est tu – a connu des souffrances ; et Yitro qui s'est enfui – a été récompensé. ⚖️ 💡 Parfois, se taire c'est comme approuver. Il faut du courage pour ne pas participer au mal !",
+    "c": 2
+   },
+   {
+    "q": "Amram, le grand de la génération, s'est séparé de sa femme – et tout Israël a fait comme lui. Que lui a dit sa fille Myriam ?",
+    "opts": [
+     "Si tu chasses maman, je pars aussi",
+     "Attends que Pharaon meure",
+     "Ton décret est plus dur – aussi sur les filles"
+    ],
+    "a": "« Ton décret est plus dur que celui de Pharaon – Pharaon n'a décrété que sur les garçons, et toi aussi sur les filles »",
+    "x": "Myriam était prophétesse dès son jeune âge, et savait que de ses parents naîtrait le sauveur d'Israël. Amram l'a écoutée – et tout Israël après lui. 💡 Même une petite fille peut changer toute une génération – quand elle dit la vérité avec courage !",
+    "c": 2
+   },
+   {
+    "q": "Yokhéved a enduit le panier de goudron à l'extérieur, et d'argile à l'intérieur. Pourquoi pas de goudron aussi à l'intérieur ?",
+    "opts": [
+     "Pour que le panier flotte plus vite",
+     "Pour qu'il ne sente pas l'odeur du goudron",
+     "Pour que les Égyptiens ne le reconnaissent pas"
+    ],
+    "a": "Pour que le bébé ne sente pas la mauvaise odeur du goudron",
+    "x": "Dehors – pour que l'eau n'entre pas ; dedans – pour que le fils tsadik ne souffre pas de l'odeur. 💛 Même au moment le plus effrayant, maman pensait au moindre détail pour son fils.",
+    "c": 1
+   },
+   {
+    "q": "Le bébé Moché a refusé d'être allaité par des Égyptiennes. Pourquoi, selon Rachi ?",
+    "opts": [
+     "Car il était malade et très faible",
+     "Car il n'aimait pas leur voix étrangère",
+     "Une bouche qui parlerait avec Hachem"
+    ],
+    "a": "Car une bouche sainte, qui parlerait avec la Présence divine, ne pouvait se nourrir d'un lait impur",
+    "x": "Et finalement il est revenu à sa maman – et la fille de Pharaon l'a même payée ! 🍼 💡 Ce qui entre dans la bouche et le corps d'un enfant l'influence. Moché a été gardé pur dès le début.",
+    "c": 2
+   },
+   {
+    "q": "Hachem s'est révélé à Moché justement depuis un buisson épineux et bas. Pourquoi, selon Rachi ?",
+    "opts": [
+     "Il n'y avait pas d'autre arbre dans le désert",
+     "Pour voir si Moché aurait peur du feu",
+     "Hachem aussi souffre avec Israël"
+    ],
+    "a": "Pour montrer que Hachem aussi souffre de la souffrance d'Israël – « Je suis avec lui dans la détresse »",
+    "x": "Hachem ne s'est pas révélé depuis un grand et bel arbre, mais depuis des épines – comme la détresse d'Israël. 🌿🔥 Et le Midrach ajoute : comme le buisson brûle sans se consumer – les Égyptiens ne pourront pas anéantir Israël.",
+    "c": 2
+   },
+   {
+    "q": "La main de Moché est soudain devenue lépreuse, blanche comme la neige. Selon Rachi, à quoi Hachem faisait-il allusion ?",
+    "opts": [
+     "Il avait dit du lachon hara sur Israël",
+     "Il n'avait pas prié pour ses frères",
+     "Il avait trop peur de Pharaon"
+    ],
+    "a": "Qu'il avait dit du lachon hara sur Israël, en disant « ils ne me croiront pas »",
+    "x": "Celui qui dit du lachon hara est puni par la lèpre. ✋ « Ce sont des croyants fils de croyants ! » a dit Hachem. 💡 Même quand on est sûr d'avoir raison – il est interdit de soupçonner les autres sans raison.",
+    "c": 0
+   },
+   {
+    "q": "Le troisième signe : l'eau du Nil se transformerait en sang – mais seulement en touchant la terre. Pourquoi justement à ce moment ?",
+    "opts": [
+     "Car la terre d'Égypte était sainte",
+     "Pour que l'eau ait le temps de refroidir",
+     "Pour qu'on ne pense pas à une teinture"
+    ],
+    "a": "Pour que personne ne pense que Moché cachait de la teinture rouge dans le récipient",
+    "x": "Si l'eau était devenue sang dans le récipient – on aurait dit « magie, teinture ». Mais quand elle coule limpide et ne devient sang que sur le sol – tous comprennent que c'est un miracle ! 🩸",
+    "c": 2
+   },
+   {
+    "q": "Un jour, un chevreau s'est échappé du troupeau de Moché. Moché a couru après lui, l'a trouvé en train de boire – et l'a porté sur ses épaules. Qu'a dit alors Hachem ?",
+    "opts": [
+     "Désormais tu seras le berger des rois",
+     "Grâce à toi le troupeau doublera",
+     "Tu feras paître Mon troupeau, Israël"
+    ],
+    "a": "« Tu as une telle pitié pour le troupeau d'un homme – par ta vie, tu feras paître Mon troupeau, Israël »",
+    "x": "Moché a dit au chevreau : « Je ne savais pas que tu avais soif… tu dois être fatigué. » 🐐 💡 Hachem n'a pas choisi Moché pour sa force ou sa richesse – mais pour son cœur plein de pitié. Celui qui s'occupe d'un petit chevreau saura s'occuper de tout un peuple !",
+    "c": 2
+   },
+   {
+    "q": "Moché craignait que son grand frère Aharon soit blessé en voyant son petit frère s'élever. Que lui a dit Hachem – et qu'a mérité Aharon ?",
+    "opts": [
+     "Il sera vexé – et ne sera qu'interprète",
+     "Il se réjouira – et méritera le Hochen",
+     "Il sera jaloux – mais pardonnera après les plaies"
+    ],
+    "a": "Aharon se réjouira de tout son cœur – et grâce à cette joie sincère, il a mérité le pectoral (Hochen) posé sur le cœur",
+    "x": "« <he>וְרָאֲךָ וְשָׂמַח בְּלִבּוֹ</he> » – pas seulement avec un visage souriant, mais vraiment, dans le cœur. 💎 💡 Le cœur qui s'est réjoui du succès de son frère a mérité de porter les noms de toutes les tribus au Temple !",
+    "c": 1
+   },
+   {
+    "q": "Les hommes travaillaient dur dans les champs et ne pouvaient pas rentrer. Les femmes leur apportaient du poisson et de l'eau chaude, et les réjouissaient. Selon nos Sages, qu'est-ce qui a été accompli grâce à elles ?",
+    "opts": [
+     "Grâce à elles, Israël a été délivré",
+     "Grâce à elles, le décret des briques a cessé",
+     "Grâce à elles, Pharaon est devenu lépreux"
+    ],
+    "a": "Grâce aux femmes justes, Israël a été délivré d'Égypte",
+    "x": "Hachem leur préparait des poissons dans la cruche quand elles puisaient l'eau au puits. 🐟 💡 Les femmes n'ont pas désespéré – elles ont tenu l'espoir et le foyer. Et grâce à leur joie et à leur foi, la délivrance est arrivée !",
+    "c": 0
+   },
+   {
+    "q": "Israël a passé de nombreuses années en Égypte – mais n'a pas changé trois choses, grâce auxquelles il a été délivré. Lesquelles ?",
+    "opts": [
+     "Le Chabbat, la Mila et les Téfilines",
+     "Les noms, la langue et l'habit",
+     "Le chant, la prière et la tsédaka"
+    ],
+    "a": "Les noms hébreux, la langue sainte et l'habillement",
+    "x": "Ils n'ont pas donné de noms égyptiens à leurs enfants, n'ont pas parlé la langue de l'Égypte et ne se sont pas habillés comme les autres peuples. 🧥 💡 Même quand tout le monde autour est différent – un Juif sait qui il est et d'où il vient !",
+    "c": 1
+   },
+   {
+    "q": "Selon la Guemara, pourquoi la fille de Pharaon est-elle descendue se baigner dans le Nil ?",
+    "opts": [
+     "Se purifier des idoles et se convertir",
+     "Chercher des bébés cachés dans les roseaux",
+     "Prier l'idole du Nil pour le roi"
+    ],
+    "a": "Pour se purifier des idoles de la maison de son père – elle avait abandonné l'idolâtrie et venait se convertir",
+    "x": "Juste au moment où elle a choisi la vérité – elle a trouvé le sauveur d'Israël ! 👸 Et Rachi dit qu'elle a vu la Présence divine avec le bébé. 💡 Celui qui cherche Hachem sincèrement – Hachem lui envoie la grande mission de sa vie.",
+    "c": 0
+   },
+   {
+    "q": "Myriam se tenait au loin et attendait de voir ce qui arriverait à son petit frère. Qu'a-t-elle reçu en récompense, selon la Guemara ?",
+    "opts": [
+     "Elle a chanté la première à la mer",
+     "Tout Israël l'a attendue sept jours",
+     "Elle a mérité le puits d'eau du désert"
+    ],
+    "a": "Quand elle a été atteinte de lèpre dans le désert – tout Israël l'a attendue sept jours",
+    "x": "« <he>בְּמִדָּה שֶׁאָדָם מוֹדֵד – מוֹדְדִין לוֹ</he> ». Et elle n'avait attendu qu'un court moment – et a reçu sept jours ! ⏳ 💡 Hachem paie plus que ce que l'on a fait. Chaque instant passé à s'inquiéter pour un autre est gardé au Ciel.",
+    "c": 1
+   },
+   {
+    "q": "En route vers l'Égypte, un ange a voulu frapper Moché, car il n'avait pas encore circoncis son fils. Moché avait reporté la Mila par crainte pour la vie du bébé – alors pourquoi a-t-il été puni, selon Rachi ?",
+    "opts": [
+     "Il s'est occupé de l'hébergement d'abord",
+     "Il est parti sans demander à Hachem",
+     "Il a emmené sa femme contre la volonté de Hachem"
+    ],
+    "a": "Car en arrivant à l'auberge, il s'est d'abord occupé de l'hébergement – et non de la mitsva de la Mila",
+    "x": "Il avait une bonne raison de ne pas voyager juste après la Mila – mais une fois arrêtés, la mitsva devait passer en premier. ⏰ 💡 « <he>זְרִיזִין מַקְדִּימִין לְמִצְוֹת</he> » – quand on peut faire une mitsva, on n'attend pas !",
+    "c": 0
+   },
+   {
+    "q": "« Un roi nouveau se leva... qui ne connaissait pas Yossef » – selon Rachi, il faisait semblant de ne pas connaître Yossef. Le Midrach dit que cela l'a mené à quelque chose de plus grave. Pourquoi ?",
+    "opts": [
+     "Aujourd'hui pas Yossef – demain pas Hachem",
+     "Aujourd'hui il oublie Yossef – demain ses pères",
+     "Aujourd'hui il méprise Yossef – demain ses sages"
+    ],
+    "a": "Aujourd'hui il « ne connaissait pas Yossef » – et demain il a dit « Je ne connais pas Hachem »",
+    "x": "Yossef avait sauvé l'Égypte de la famine et en avait fait le pays le plus riche du monde – et Pharaon faisait semblant d'oublier. 😔 💡 Celui qui n'a pas de reconnaissance envers les hommes – finit par ne plus en avoir envers Hachem. La reconnaissance commence par un petit « merci » !",
+    "c": 0
+   },
+   {
+    "q": "Moché a dit aux anciens d'Israël deux mots : « Pakod pakadti » – et ils l'ont cru aussitôt. Pourquoi justement ces mots ?",
+    "opts": [
+     "Ainsi commençait toujours chaque prophète",
+     "Le signe de Yossef pour le vrai libérateur",
+     "Ce sont les mots gravés sur le bâton"
+    ],
+    "a": "C'est le signe transmis par Yossef avant sa mort (reçu de Yaakov) : le vrai libérateur dira « Pakod pakadti »",
+    "x": "Yossef avait dit : « <he>וֵאלֹהִים פָּקֹד יִפְקֹד אֶתְכֶם</he> ». Quand les anciens ont entendu ces mots de la bouche de Moché – ils ont su que la délivrance était là ! 🔑 💡 La tradition des pères aux fils est comme une clé : elle garde la foi même dans les années les plus dures.",
+    "c": 1
+   },
+   {
+    "q": "🌟 Question en or : selon le Midrach, Hachem a vu quelque chose que faisaient les Bné Israël pendant le travail des briques – et a dit : « Ceux-là méritent qu'on ait pitié d'eux et qu'on les délivre ». Qu'est-ce qu'ils faisaient ?",
+    "opts": [
+     "Celui qui finissait aidait son ami",
+     "Ils chantaient ensemble des chants d'espoir",
+     "Ils priaient ensemble trois fois par jour"
+    ],
+    "a": "Celui qui finissait son quota de briques avant son ami – venait l'aider à finir",
+    "x": "Même fatigués, battus et asservis – ils avaient pitié les uns des autres. 🤝 💡 Quand nous avons pitié les uns des autres, Hachem a pitié de nous. C'est le secret de la délivrance – alors, et aujourd'hui aussi !",
+    "c": 0
+   }
+  ]
+ }
+}

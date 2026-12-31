@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "series": 13,
+   "slug": "shemot",
+   "date": "2027-01-02",
+   "he": "שמות",
+   "fr": "Chemot",
+   "file": "data/13-shemot.json",
+   "pdf": {
+    "he": "pdf/quiz-13-shemot-he.pdf?v=202612311200",
+    "fr": "pdf/quiz-13-shemot-fr.pdf?v=202612311200"
+   },
+   "pdf_mc": {
+    "he": "pdf/quiz-13-shemot-he-qcm.pdf?v=202612311200",
+    "fr": "pdf/quiz-13-shemot-fr-qcm.pdf?v=202612311200"
+   }
+  },
+  {
    "series": 12,
    "slug": "vayechi",
    "date": "2026-12-26",
